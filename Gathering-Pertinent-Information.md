@@ -42,3 +42,21 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 
 
 ### Cost Estimation:
+SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
+------|---------------------|------------|------------|
+1|Arduino UNO|700|550|
+2|H-bridge|350|250|
+3|Eletric heat shrienk|300|250
+4|Reachargeble battery of 700mAh 4.8V|2500|1722|
+5|PCB with solder|1580|980|
+6|ABS plastic|250|170|
+7|M3 and M4 nut and bolts|200|150|
+8|PVC pipes|400|500|
+9|TT balls|180|150|
+10|Wheels 3D light|725|600|
+11|Radium sticker|425|195|
+12|LED light|170|150|
+13|Joystick remote contller|2500|1750|
+||TOTAL|9680|7067|
+
+
