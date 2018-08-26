@@ -38,6 +38,7 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 10|Wheels 3d lights|---|---|---|
 11|Radium sticker|---|---|---|
 12|LED Lights|---|---|---|
+13|Joystick remote controller(Bluetooth)|---|---|---|
 
 
 ### Cost Estimation:
