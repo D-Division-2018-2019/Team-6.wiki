@@ -11,10 +11,14 @@ There are many products in the markets that sells various missile launcher toys 
 https://www.instructables.com/id/Wifi-Controlled-Tank/
 * instructable.com- RC-M483A3 Patton Tank
 https://www.instructables.com/id/RC-M48A3-Patton-tank/
+* instructable.com-Arduino controlled ping pong ball launcher
+https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
 * engineersgarage.com-Automatic missile launcher udm radar
 https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
 * YouTube- How to make an anti-aircraft missile launcher
 https://www.youtube.com/watch?v=P2BN2kDD0fI&list=PLEcxV0ykMlbzKGElMcd1qlZY39JC1xPQS
+* colvins.ca-DIY ping pong ball launcher
+https://www.colvins.ca/diy-ping-pong-ball-launcher/
 
 
 ###                 Table 1 Information Collected By Various Resources
