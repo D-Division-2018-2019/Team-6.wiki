@@ -58,7 +58,7 @@ We should design a missile launching toy with budget of Rs.4000,of the size 15/1
 
 ## Definition on functions
 
-We should design a missile launching for a toy which should entertain the child.
+We should design a missile launching for a toy which should entertain the children.
 
 # Problem definition
 
