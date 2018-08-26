@@ -1,4 +1,4 @@
-# Product definition 
+# Problem definition 
 
 ## Case study
 
