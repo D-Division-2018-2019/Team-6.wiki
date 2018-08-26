@@ -28,7 +28,7 @@
 |11|How should be the launcher to be controlled?|
 |12|How many launching pads should be included?|
 |13| Whether the battery should be internal or external.|
-|14|What entertainment should be expected for the child?|Establish functions|
+|14|What entertainment should be expected for the children?|Establish functions|
 
 ## Identify client's objectives
 
