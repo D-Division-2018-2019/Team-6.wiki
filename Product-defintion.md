@@ -16,7 +16,7 @@
 |sl.no|Questions such as| This question helps the designer to|
 |-----|-----------------|------------------------------------|
 |1|How should be the movement of the toy| Establish client's objectives|
-|2|What all materilas should be used in the making of the toy?|
+|2|What all materials should be used in the making of the toy?|
 |3|What should be the height of the missile launcher?| 
 |4|How many balls should be stored in the missile?|
 |5|What should be the speed of the launched missile?|
