@@ -116,13 +116,13 @@ An H bridge is an electronic circuit that switches the polarity of a voltage app
 
 H Bridge[3]
 
-
-
-
-
 * ### Print Circuit Board(PCB) 
 A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a nonconductive substrate. Components are generally soldered onto the PCB to both electrically 
 connect and mechanically fasten them to it. Alternatives to PCBs include wire wrap and point-to-point construction, both once popular but now rarely used. PCBs can be single-sided (one copper layer), double-sided (two copper layers on both sides of one substrate layer), or multi-layer (outer and inner layers of copper, alternating with layers of substrate). Multi-layer PCBs allow for much higher component density, because circuit traces on the inner layers would otherwise take up surface space between components. The rise in popularity of multilayer PCBs with more than two, and especially with more than four, copper planes was concurrent with the adoption of surface mount technology.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)
+
+Print Circuit Board[4]
 
 **Circuit** **properties** **of** **the** **PCB**
 
@@ -137,6 +137,10 @@ Acrylonitrile butadiene styrene (ABS) is a common thermoplastic polymer. Its gla
 
 * ###  Modulo Joystick 
 The joystick in the picture is nothing but two potentiometers that allow us to messure the movement of the stick in 2-D. Potentiometers are variable resistors and, in a way, they act as sensors providing us with a variable voltage depending on the rotation of the device around its shaft. The kind of program that we need to monitor the joystick has to make a polling to two of the analog pins. We can send these values back to the computer, but then we face the classic problem that the transmission over the communication port has to be made with 8bit values, while our DAC (Digital to Analog Converter - that is messuring the values from the potentiometers in the joystick) has a resolution of 10bits. In other words this means that our sensors are characterized with a value between 0 and 1024. 
+
+![](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg)
+
+Module Joystick[5]
 
 * ### Jumper wires
  
@@ -156,9 +160,19 @@ RCA connectors – are often used for audio, low-resolution composite video sign
 
 RF connectors – are used to carry radio frequency signals between circuits, test equipment, and antennas.
 
+![](https://i.ebayimg.com/images/g/q-sAAOSwTQtaIEqi/s-l300.jpg)
+
+Jumper Wires[6]
+
 * ### Arduino IDE
 The Arduino integrated development environment (IDE) is a cross-platform application (for Windows, macOS, Linux) that is written in the programming language Java. It originated from the IDE for the languages Processing and Wiring. It includes a code editor with features such as text cutting and pasting, searching and replacing text, automatic indenting, brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board. It also contains a message area, a text console, a toolbar with buttons for common functions and a hierarchy of operation menus. The source code for the IDE is released under the GNU General Public License, version 2.[57] 
 The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU toolchain, also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware. 
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
+
+Arduino IDE programming screenshot[7]
+
+
 
 
 ## Alternate Solutions
