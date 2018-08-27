@@ -28,17 +28,16 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 ------|---------------------|--------------------------------------|-----|
 1|Arduino UNO|AVR ATmega328 microcontroller|https://www.quora.com/What-is-the-working-principle-of-Arduino-Uno|
 2|H-bridge|allow DC motors to run forwards or backwards|https://en.wikipedia.org/wiki/H_bridge|
-3|Electric heat shrink|Covelence in thermodynamics|http://berrycpg.com/covalence/covalenceprinciples.aspx|
-4|Rechargeable battery of 700mAh 4.8V|electrochemistry|https://en.wikipedia.org/wiki/Rechargeable_battery|
-5|PCB with solder|---|---|---|
-6|ABS plastic|---|---|---|
-7|M3 and M4 nuts and bolts|---|---|---|
-8|PVC pipes|---|---|---|
-9|TT balls|---|---|---|
-10|Wheels 3d lights|---|---|---|
-11|Radium sticker|---|---|---|
-12|LED Lights|---|---|---|
-13|Joystick remote controller(Bluetooth)|---|---|---|
+3|Rechargeable battery of 700mAh 4.8V|electrochemistry|https://en.wikipedia.org/wiki/Rechargeable_battery|
+4|PCB with solder|---|---|---|
+5|ABS plastic|---|---|---|
+6|M3 and M4 nuts and bolts|---|---|---|
+7|PVC pipes|---|---|---|
+8|TT balls|---|---|---|
+9|Wheels 3d lights|---|---|---|
+10|Radium sticker|---|---|---|
+11|LED Lights|---|---|---|
+12|Joystick remote controller(Bluetooth)|---|---|---|
 
 
 ### Cost Estimation:
@@ -57,6 +56,6 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 11|Radium sticker|425|195|
 12|LED light|170|150|
 13|Joystick remote contller|2500|1750|
-||**TOTAL|9680|7067**|
+**||**TOTAL|9680|7067**|**
 
 
