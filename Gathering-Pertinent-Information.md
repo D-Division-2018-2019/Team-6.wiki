@@ -5,7 +5,7 @@ With this coming of the rocket age, the increasing interest in missiles, army ta
 
 ![](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)
 
- Missile Launcher Toys[1]
+Fig.1-Missile Launcher Toys
 
 
 ## The existing solution to the problem:
@@ -77,7 +77,7 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller.  The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.
 ![](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)
 
-Arduino UNO[2]
+Fig.2-Arduino UNO
 
 **Technical specifications of Arduino UNO:**
 
@@ -114,7 +114,7 @@ An H bridge is an electronic circuit that switches the polarity of a voltage app
 
 ![](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)
 
-H Bridge[3]
+Fig.3-H Bridge
 
 * ### Print Circuit Board(PCB) 
 A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a nonconductive substrate. Components are generally soldered onto the PCB to both electrically 
@@ -122,7 +122,7 @@ connect and mechanically fasten them to it. Alternatives to PCBs include wire wr
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)
 
-Print Circuit Board[4]
+Fig.4-Print Circuit Board
 
 **Circuit** **properties** **of** **the** **PCB**
 
@@ -140,7 +140,7 @@ The joystick in the picture is nothing but two potentiometers that allow us to m
 
 ![](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg)
 
-Module Joystick[5]
+Fig.5-Module Joystick
 
 * ### Jumper wires
  
@@ -162,7 +162,7 @@ RF connectors – are used to carry radio frequency signals between circuits, te
 
 ![](https://i.ebayimg.com/images/g/q-sAAOSwTQtaIEqi/s-l300.jpg)
 
-Jumper Wires[6]
+Fig.6-Jumper Wires
 
 * ### Arduino IDE
 The Arduino integrated development environment (IDE) is a cross-platform application (for Windows, macOS, Linux) that is written in the programming language Java. It originated from the IDE for the languages Processing and Wiring. It includes a code editor with features such as text cutting and pasting, searching and replacing text, automatic indenting, brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board. It also contains a message area, a text console, a toolbar with buttons for common functions and a hierarchy of operation menus. The source code for the IDE is released under the GNU General Public License, version 2.[57] 
@@ -170,7 +170,7 @@ The Arduino IDE supports the languages C and C++ using special rules of code str
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
 
-Arduino IDE programming screenshot[7]
+Fig.7-Arduino IDE programming screenshot
 
 
 
