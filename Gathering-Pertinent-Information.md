@@ -37,7 +37,10 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 9|Wheels 3d lights|---|---|---|
 10|Radium sticker|---|---|---|
 11|LED Lights|---|---|---|
-12|Joystick remote controller(Bluetooth)|---|---|---|
+12|Modulo Joystick|---|---|---|
+13|Jumper wires|---|---|---|
+14|Resistor 221ohms|---|---|---|
+15|Arduino IDE|---|---|---|
 
 
 ### Cost Estimation:
@@ -45,7 +48,7 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 ------|---------------------|------------|------------|
 1|Arduino UNO|700|550|
 2|H-bridge|350|250|
-3|Reachargeble battery of 700mAh 4.8V|2500|1722|
+3|Reachargeble battery of 700mAh 4.8V|1225|650|
 4|PCB with solder|1580|980|
 5|ABS plastic|250|170|
 6|M3 and M4 nut and bolts|200|150|
@@ -53,15 +56,17 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 8|TT balls|180|150|
 9|Wheels 3D light|725|600|
 10|Radium sticker|425|195|
-11|LED light|170|150|
-12|Joystick remote contller|2500|1750|
---|**TOTAL**|**7480**|**7167**|
+11|LED lights|150|100|
+12|Modulo Joystick|300|190|
+13|Jumper wires|159|199|
+14|Resistor 221 ohms|12|10|
+--|**TOTAL**|**6606**|**4694**|
 
 
 ## Materials Description:
 
 * ### Acrylonitrile butadiene styrene plastic
-Acrylonitrile butadiene styrene (ABS) (chemical formula (C8H8)x·(C4H6)y·(C3H3N)z) is a common thermoplastic polymer. Its glass transition temperature is approximately 105 °C (221 °F).[2] ABS is amorphous and therefore has no true melting point.ABS is a terpolymer made by polymerizing styrene and acrylonitrile in the presence of polybutadiene. The proportions can vary from 15 to 35% acrylonitrile, 5 to 30% butadiene and 40 to 60% styrene. The result is a long chain of polybutadiene criss-crossed with shorter chains of poly(styrene-co-acrylonitrile). The nitrile groups from neighboring chains, being polar, attract each other and bind the chains together, making ABS stronger than pure polystyrene. The styrene gives the plastic a shiny, impervious surface. The polybutadiene, a rubbery substance, provides toughness even at low temperatures. For the majority of applications, ABS can be used between −20 and 80 °C (−4 and 176 °F) as its mechanical properties vary with temperature.[3] The properties are created by rubber toughening, where fine particles of elastomer are distributed throughout the rigid matrix.
+Acrylonitrile butadiene styrene (ABS) is a common thermoplastic polymer. Its glass transition temperature is approximately 105 °C (221 °F). ABS is amorphous and therefore has no true melting point.ABS is a terpolymer made by polymerizing styrene and acrylonitrile in the presence of polybutadiene. The proportions can vary from 15 to 35% acrylonitrile, 5 to 30% butadiene and 40 to 60% styrene. The result is a long chain of polybutadiene criss-crossed with shorter chains of poly(styrene-co-acrylonitrile). The nitrile groups from neighboring chains, being polar, attract each other and bind the chains together, making ABS stronger than pure polystyrene. The styrene gives the plastic a shiny, impervious surface. The polybutadiene, a rubbery substance, provides toughness even at low temperatures. For the majority of applications, ABS can be used between −20 and 80 °C (−4 and 176 °F) as its mechanical properties vary with temperature. The properties are created by rubber toughening, where fine particles of elastomer are distributed throughout the rigid matrix.
 
 
 * ### Arduino UNO
