@@ -183,6 +183,8 @@ A ping pong(TT Balls) launcher is designed and build by using PVC pipe fittings,
 
 ![screenshot_2018-08-28-00-00-19-988_com google android youtube](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)
 
+Fig.8-Ping Pong Ball Shooter
+
 * https://www.youtube.com/watch?v=CRDmP69TYJ0
  
 
@@ -191,6 +193,8 @@ This model uses spring to launch the balls. It consists of a 1" PVC pipe, some w
 
 ![img_20180828_024200](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)
 
+Fig.9-Ball Launcher Model Using Spring
+
 * https://www.youtube.com/watch?v=P2BN2kDD0fI&index=1&list=PLEcxV0ykMlbzKGElMcd1qlZY39JC1xPQS 
 
 
@@ -198,6 +202,8 @@ This model uses spring to launch the balls. It consists of a 1" PVC pipe, some w
 This ping pong ball launcher is actually uses a K’nex wheel. It has a very wide rim and is very strong. While spinning at full speed the rubber would try to ‘walk off’ the rim. The ball limiter is pretty simple. A servo is used for continuous rotation and is attached to a mason jar canning lid. On the lid 1/3 of a 40mm circle is cut . This semi-circle that was cut out is the same diameter as a ping pong ball.  You can see the pictures in the link given below, but, what happens is a ball that is in the tube will touch the lid as it spins around. When the semi-circle opening gets to the ball, the ball will fall in, move with the lid, and be pushed out on the other side of the lid. Not only does it limit the flow of the balls to the launching head, it also forces the balls into it.
 
 ![img_20180828_024425](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg)
+
+Fig.10- Ping Pong Launcher Using K'nex Wheels
 
 
 * http://www.backroomworkdesk.com/2013/01/22/ping-pong-ball-launcher-ver-2/ 
@@ -214,10 +220,14 @@ This ping pong launcher propels a ping pong ball from a simple-to-make pvc launc
 ### 6. Knex Ping Pong Launcher Catapult
 ![img_20180828_024316](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
 
+Fig.11-Knex Ping Pong Launcher Catapult
+
 * https://www.youtube.com/watch?v=0PiTUQvaXOM
 
 ### 7. Anti-Aircraft Missile Launcher
 ![screenshot_2018-08-28-02-50-51-218_com google android youtube](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)
+
+Fig.12-Anti-Aircraft Missile Launcher
 
  * https://www.youtube.com/watch?v=Q_Ezlmnb5m4
 
