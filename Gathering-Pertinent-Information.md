@@ -233,24 +233,22 @@ Fig.12-Anti-Aircraft Missile Launcher
 
 
 ## References
-[[1]](https://en.wikipedia.org/wiki/Arduino)(April 4,2018).wikipedia-Arduino. Retreived from https://en.wikipedia.org/wiki/Arduino
+[[1]](https://en.wikipedia.org/wiki/Arduino)(April 4,2018).Arduino-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Arduino
 
 
-[[2]](https://en.wikipedia.org/wiki/H_bridge) 
+[[2]](https://en.wikipedia.org/wiki/H_bridge)(January 8,2006).H Bridge-Wikipedia. Retreived from https://en.wikipedia.org/wiki/H_bridge
 
 
-[[3]](https://en.wikipedia.org/wiki/Printed_circuit_board)
+[[3]](https://en.wikipedia.org/wiki/Printed_circuit_board)(November 2,2001).Printed circuit board-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Printed_circuit_board
 
 
-[[4]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)
+[[4]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)(May 25,2003).Acrylonitrile Butadiene Styrene-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene
 
 
-[[5]](https://www.arduino.cc/en/Tutorial/JoyStick/) 
+[[5]](https://www.arduino.cc/en/Tutorial/JoyStick/)(August 20,2005).Arduino-Joystick. Retreived from https://www.arduino.cc/en/Tutorial/JoyStick/
 
 
-
-
-[[6]](https://en.wikipedia.org/wiki/Arduino)
+[[6]](https://en.wikipedia.org/wiki/Arduino)(June 2,2006).Arduino-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Arduino
 
 
 
