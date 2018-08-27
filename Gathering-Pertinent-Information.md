@@ -21,7 +21,7 @@ https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
 * engineersgarage.com-Automatic missile launcher udm radar
 https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
 * YouTube- How to make an anti-aircraft missile launcher
-https://www.youtube.com/watch?v=P2BN2kDD0fI&list=PLEcxV0ykMlbzKGElMcd1qlZY39JC1xPQS
+https://www.youtube.com/watch?v=Q_Ezlmnb5m4
 * colvins.ca-DIY ping pong ball launcher
 https://www.colvins.ca/diy-ping-pong-ball-launcher/
 
@@ -195,6 +195,18 @@ This ping pong ball launcher is actually uses a K’nex wheel. It has a very wid
 ### 4.Remote Controlled Ping Pong Ball turret
 This ping pong ball launcher is controlled by the user using Arduino remote controller. The firing mechanism was constructed using a pair of foam wheels and motors, which is used to launch the ping pong balls. The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.When user is ready to release the turret’s payload, the user sends a command to his computer over VNC, which relays the command to the Arduino over a serial connection, triggering the flap. While the control scheme could certainly benefit from direct, wireless phone-to-Arduino communications.
 * https://hackaday.com/2012/02/02/rapid-fire-remote-controlled-ping-pong-ball-turret/
+
+### 5. The Ping Ponger Model
+This ping pong launcher propels a ping pong ball from a simple-to-make pvc launcher.
+* https://cdn.makezine.com/make/2010/11/WP115PingPonger.pdf
+* https://www.youtube.com/watch?v=bRBzmupOm3A
+
+### 6. Knex Ping Pong Launcher Catapult
+* https://www.youtube.com/watch?v=0PiTUQvaXOM
+
+### 7. Anti-Aircraft Missile Launcher
+ * https://www.youtube.com/watch?v=Q_Ezlmnb5m4
+
 
 
 
