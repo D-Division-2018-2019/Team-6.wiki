@@ -208,6 +208,10 @@ This ping pong launcher propels a ping pong ball from a simple-to-make pvc launc
 * https://www.youtube.com/watch?v=bRBzmupOm3A
 
 ### 6. Knex Ping Pong Launcher Catapult
+![img_20180828_024316](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
+
+
+
 * https://www.youtube.com/watch?v=0PiTUQvaXOM
 
 ### 7. Anti-Aircraft Missile Launcher
