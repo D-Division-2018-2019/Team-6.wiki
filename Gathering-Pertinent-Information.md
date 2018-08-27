@@ -4,7 +4,8 @@
 With this coming of the rocket age, the increasing interest in missiles, army tanks, missile launchers, warships, satellites has been very pronounced. Missiles symbolises instrument of power and terror and is considered to be the "ultimate weapon". With all this interest in rocketry, it is natural that the children of the world are also extremely interested in missiles and rocket toys. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the country. The popularity of toy rockets has even extended to adolescent and adult hobbies.
 
 ![](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)
-   Missile Launcher Toys[1]
+
+ Missile Launcher Toys[1]
 
 
 ## The existing solution to the problem:
@@ -74,6 +75,9 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 
 * ### Arduino UNO
 The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller.  The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.
+![](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)
+
+Arduino UNO[2]
 
 **Technical specifications of Arduino UNO:**
 
@@ -107,6 +111,14 @@ Weight: 25 g
 
 * ###  H bridge
 An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. H bridges are available as integrated circuits, or can be built from discrete components.The term H bridge is derived from the typical graphical representation of such a circuit. An H bridge is built with four switches (solid-state or mechanical). When the switches S1 and S4 (according to the first figure) are closed (and S2 and S3 are open) a positive voltage will be applied across the motor. By opening S1 and S4 switches and closing S2 and S3 switches, this voltage is reversed, allowing reverse operation of the motor. Using the nomenclature above, the switches S1 and S2 should never be closed at the same time, as this would cause a short circuit on the input voltage source. The same applies to the switches S3 and S4. This condition is known as shoot-through. 
+
+![](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)
+
+H Bridge[3]
+
+
+
+
 
 * ### Print Circuit Board(PCB) 
 A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a nonconductive substrate. Components are generally soldered onto the PCB to both electrically 
