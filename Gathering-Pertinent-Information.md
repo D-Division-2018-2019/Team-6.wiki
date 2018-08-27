@@ -233,7 +233,7 @@ Fig.12-Anti-Aircraft Missile Launcher
 
 
 ## References
-Fig.1-![](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)
+Fig.1-"![](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)"
 
 
 
