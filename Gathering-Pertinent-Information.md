@@ -34,18 +34,18 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 1|Arduino UNO|AVR ATmega328 microcontroller|https://www.quora.com/What-is-the-working-principle-of-Arduino-Uno|
 2|H-bridge|allow DC motors to run forwards or backwards|https://en.wikipedia.org/wiki/H_bridge|
 3|Rechargeable battery of 700mAh 4.8V|electrochemistry|https://en.wikipedia.org/wiki/Rechargeable_battery|
-4|PCB with solder|---|---|---|
-5|ABS plastic|---|---|---|
-6|M3 and M4 nuts and bolts|---|---|---|
-7|PVC pipes|---|---|---|
-8|TT balls|---|---|---|
-9|Wheels 3d lights|---|---|---|
-10|Radium sticker|---|---|---|
-11|LED Lights|---|---|---|
-12|Modulo Joystick|---|---|---|
-13|Jumper wires|---|---|---|
-14|Resistor 221ohms|---|---|---|
-15|Arduino IDE|---|---|---|
+4|PCB with solder|---|---|
+5|ABS plastic|---|---|
+6|M3 and M4 nuts and bolts|---|---|
+7|PVC pipes|---|---|
+8|TT balls|---|---|
+9|Wheels 3d lights|---|---|
+10|Radium sticker|---|---|
+11|LED Lights|---|---|
+12|Modulo Joystick|conversion of physical movement into a digital signal|http://www.thegeekcity.com/how_do_joysticks_work/|
+13|Jumper wires|---|---|
+14|Resistor 221ohms|---|---|
+15|Arduino IDE|---|---|
 
 
 ### Cost Estimation:
