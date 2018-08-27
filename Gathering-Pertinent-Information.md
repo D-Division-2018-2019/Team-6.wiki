@@ -166,7 +166,7 @@ Fig.6-Jumper Wires
 
 * ### Arduino IDE
 The Arduino integrated development environment (IDE) is a cross-platform application (for Windows, macOS, Linux) that is written in the programming language Java. It originated from the IDE for the languages Processing and Wiring. It includes a code editor with features such as text cutting and pasting, searching and replacing text, automatic indenting, brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board. It also contains a message area, a text console, a toolbar with buttons for common functions and a hierarchy of operation menus. The source code for the IDE is released under the GNU General Public License, version 2.[57] 
-The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU toolchain, also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.[[7]](https://en.wikipedia.org/wiki/Arduino)
+The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU toolchain, also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.[[6]](https://en.wikipedia.org/wiki/Arduino)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
 
@@ -234,6 +234,29 @@ Fig.12-Anti-Aircraft Missile Launcher
 
 ## References
 [[1]](https://en.wikipedia.org/wiki/Arduino)(April 4,2018).wikipedia-Arduino. Retreived from https://en.wikipedia.org/wiki/Arduino
+
+
+[[2]](https://en.wikipedia.org/wiki/H_bridge) 
+
+
+[[3]](https://en.wikipedia.org/wiki/Printed_circuit_board)
+
+
+[[4]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)
+
+
+[[5]](https://www.arduino.cc/en/Tutorial/JoyStick/) 
+
+
+
+
+[[6]](https://en.wikipedia.org/wiki/Arduino)
+
+
+
+
+
+
 
 
 
