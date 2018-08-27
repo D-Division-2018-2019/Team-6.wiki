@@ -233,8 +233,7 @@ Fig.12-Anti-Aircraft Missile Launcher
 
 
 ## References
-[1].[[1]](https://en.wikipedia.org/wiki/Arduino)
-![](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)
+[[1]](https://en.wikipedia.org/wiki/Arduino)(April 4,2018).wikipedia-Arduino. Retreived from https://en.wikipedia.org/wiki/Arduino
 
 
 
