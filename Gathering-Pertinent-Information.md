@@ -56,6 +56,6 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 11|Radium sticker|425|195|
 12|LED light|170|150|
 13|Joystick remote contller|2500|1750|
-**||**TOTAL|9680|7067**|**
+--|**TOTAL**|**9680**|**7067**
 
 
