@@ -196,6 +196,10 @@ This model uses spring to launch the balls. It consists of a 1" PVC pipe, some w
 
 ### 3. Ping Pong Launcher Using k'nex wheels
 This ping pong ball launcher is actually uses a K’nex wheel. It has a very wide rim and is very strong. While spinning at full speed the rubber would try to ‘walk off’ the rim. The ball limiter is pretty simple. A servo is used for continuous rotation and is attached to a mason jar canning lid. On the lid 1/3 of a 40mm circle is cut . This semi-circle that was cut out is the same diameter as a ping pong ball.  You can see the pictures in the link given below, but, what happens is a ball that is in the tube will touch the lid as it spins around. When the semi-circle opening gets to the ball, the ball will fall in, move with the lid, and be pushed out on the other side of the lid. Not only does it limit the flow of the balls to the launching head, it also forces the balls into it.
+
+![img_20180828_024425](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg)
+
+
 * http://www.backroomworkdesk.com/2013/01/22/ping-pong-ball-launcher-ver-2/ 
 
 ### 4.Remote Controlled Ping Pong Ball turret
