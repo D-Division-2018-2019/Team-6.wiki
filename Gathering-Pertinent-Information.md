@@ -41,11 +41,21 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 8|TT balls|---|---|
 9|Wheels 3d lights|---|---|
 10|Radium sticker|---|---|
-11|LED Lights|---|---|
+11|LED Lights| Semiconductors-pn junction diode|---|
 12|Modulo Joystick|conversion of physical movement into a digital signal|http://www.thegeekcity.com/how_do_joysticks_work/|
 13|Jumper wires|---|---|
-14|Resistor 221ohms|---|---|
-15|Arduino IDE|---|---|
+14|Resistor 221ohms|Ohm's Law|---|
+15|Arduino IDE| C-programming and coding|---|
+16|centrifugal Fan|uses the centrifugal power supplied from the rotation of impellers to increase the kinetic energy of air/gases| https://en.wikipedia.org/wiki/Centrifugal_fan|
+17|Relay Module| electromagnetic induction|=--|
+18|PIR Sensor| All objects with a temperature above absolute zero emit heat energy in the form of radiation| https://en.wikipedia.org/wiki/Passive_infrared_sensor|
+19|IR sensor|---|---|
+20|Stepper Motor|converts digital pulses into mechanical shaft rotations|https://www.circuitspecialists.com/stepper-motor|
+21|Geneva Wheel| "Maltese cross mechanism"| https://en.wikipedia.org/wiki/Geneva_drive|
+22|DC Geared Motor| electromagnetic induction|---|
+23|Servo Motor|  closed-loop servomechanism| https://en.wikipedia.org/wiki/Servomotor|
+24|HC-05 Bluetooth Module|---|---|
+25|ESP8266 Wifi Module|---|---|
 
 
 ### Cost Estimation:
@@ -67,7 +77,17 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 12|Modulo Joystick|300|190|
 13|Jumper wires|159|199|
 14|Resistor 221 ohms|12|10|
---|**TOTAL**|**6606**|**4694**|
+15|centrifugal Fan|3000|1200|
+16|Relay Module|100|98|
+17|PIR Sensor|92|80|
+18|IR sensor|60|51|
+19|Stepper Motor|250|263|
+20|Geneva Wheel|6673|5500|
+21|DC Geared Motor|82|65|
+22|Servo Motor|733|125|
+23|HC-05 Bluetooth Module|500|419|
+24|ESP8266 Wifi Module|195|169|
+--|**TOTAL**|**18,341**|**12,664**|
 
 
 ## Materials Description:
