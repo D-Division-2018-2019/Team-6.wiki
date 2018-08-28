@@ -13,15 +13,32 @@ There are many products in the markets that sells various missile launcher toys 
 
 ## DIY projects on missile launcher toys:
 * instructables.com- WIFI controlled tank
+
+![screenshot 5](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)
+
+
 https://www.instructables.com/id/Wifi-Controlled-Tank/
+
+
 * instructable.com- RC-M483A3 Patton Tank
+
+![screenshot 6](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)
+
 https://www.instructables.com/id/RC-M48A3-Patton-tank/
+
 * instructable.com-Arduino controlled ping pong ball launcher
+
+![screenshot 7](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)
+
+
 https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
+
 * engineersgarage.com-Automatic missile launcher udm radar
+
+![screenshot 8](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)
+
 https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
-* YouTube- How to make an anti-aircraft missile launcher
-https://www.youtube.com/watch?v=Q_Ezlmnb5m4
+
 * colvins.ca-DIY ping pong ball launcher
 https://www.colvins.ca/diy-ping-pong-ball-launcher/
 
@@ -180,7 +197,7 @@ RCA connectors – are often used for audio, low-resolution composite video sign
 
 RF connectors – are used to carry radio frequency signals between circuits, test equipment, and antennas.
 
-![](https://i.ebayimg.com/images/g/q-sAAOSwTQtaIEqi/s-l300.jpg)
+![screenshot 9](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
 
 Fig.6-Jumper Wires
 
@@ -196,6 +213,9 @@ Fig.7-Arduino IDE programming screenshot
 * ### Relay Module:
 
 The DFRobot Single Relay blocks the number of electronic modules. It can be used in interactive projects. This relay shield uses Omron G5LA high-quality relay. It can also be used to control the lighting, electrical and other equipments. The modular design makes it easy to expand with the Arduino board (not included). The Relay output state by a light-emitting diode. It can be controlled through the digital IO port, such as solenoid valves, lamps, motors and other high current or high voltage devices. 
+
+
+![screenshot 4](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)
 
 
 ### Specification
@@ -222,15 +242,15 @@ Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - g
 
 * ### PIR sensor
 
-A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit. 
+A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit. [[27]](https://en.wikipedia.org/wiki/Passive_infrared_sensor)
 
-[[27]](https://en.wikipedia.org/wiki/Passive_infrared_sensor)
+![screenshot 10](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)
+
+
 
  * ### Centrifugal Fan
 
-A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass. This means that the air velocity in a system is fixed even though the mass flow rate through the fan is not. 
-
-[[28]](https://en.wikipedia.org/wiki/Centrifugal_fan)
+A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass. This means that the air velocity in a system is fixed even though the mass flow rate through the fan is not. [[28(https://en.wikipedia.org/wiki/Centrifugal_fan)
 
 
 Main parts of a centrifugal fan are : 
@@ -240,26 +260,25 @@ Inlet and outlet ducts
 Drive shaft
 Drive mechanism
 
+![screenshot 11](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)
+
 
 * ### Computer-Aided Manufacturing mechanism
 
-A cam is a rotating or sliding piece in a mechanical linkage used especially in transforming rotary motion into linear motion. It is often a part of a rotating wheel (e.g. an eccentric wheel) or shaft (e.g. a cylinder with an irregular shape) that strikes a lever at one or more points on its circular path. The cam can be a simple tooth, as is used to deliver pulses of power to a steam hammer, for example, or an eccentric disc or other shape that produces a smooth reciprocating (back and forth) motion in the follower, which is a lever making contact with the cam. The cam can be seen as a device that rotates from circular to reciprocating (or sometimes oscillating) motion. A common example is the camshaft of an automobile, which takes the rotary motion of the engine and translates it into the reciprocating motion necessary to operate the intake and exhaust valves of the cylinders.
-
-[[29]](https://en.wikipedia.org/wiki/Cam)
-
+A cam is a rotating or sliding piece in a mechanical linkage used especially in transforming rotary motion into linear motion. It is often a part of a rotating wheel (e.g. an eccentric wheel) or shaft (e.g. a cylinder with an irregular shape) that strikes a lever at one or more points on its circular path. The cam can be a simple tooth, as is used to deliver pulses of power to a steam hammer, for example, or an eccentric disc or other shape that produces a smooth reciprocating (back and forth) motion in the follower, which is a lever making contact with the cam. The cam can be seen as a device that rotates from circular to reciprocating (or sometimes oscillating) motion. A common example is the camshaft of an automobile, which takes the rotary motion of the engine and translates it into the reciprocating motion necessary to operate the intake and exhaust valves of the cylinders.[[29]](https://en.wikipedia.org/wiki/Cam)
 
 * ### Stepper motor
 
-A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. The stepper motor is known by its property to convert a train of input pulses (typically square wave pulses) into a precisely defined increment in the shaft position. Each pulse moves the shaft through a fixed angle. Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller.
+A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. The stepper motor is known by its property to convert a train of input pulses (typically square wave pulses) into a precisely defined increment in the shaft position. Each pulse moves the shaft through a fixed angle. Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller.[[30]](https://en.wikipedia.org/wiki/Stepper_motor)
 
-[[30]](https://en.wikipedia.org/wiki/Stepper_motor)
+![screenshot 12](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)
 
 
 * ### Geneva drive
 
-The Geneva drive or Maltese cross is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion. The rotating drive wheel is usually equipped with a pin that reaches into a slot located in the other wheel (driven wheel) that advances it by one step at a time. The main wheel also has an elevated circular blocking disc that "locks" the rotating driven wheel in position between steps. One application of the Geneva drive is in film movie projectors and movie cameras, where the film is pulled through an exposure gate with periodic starts and stops. The film advances frame by frame, each frame standing still in front of the lens for a portion of the frame cycle (typically at a rate of 24 cycles per second), and rapidly accelerating, advancing, and decelerating during the rest of the cycle.
+The Geneva drive or Maltese cross is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion. The rotating drive wheel is usually equipped with a pin that reaches into a slot located in the other wheel (driven wheel) that advances it by one step at a time. The main wheel also has an elevated circular blocking disc that "locks" the rotating driven wheel in position between steps. One application of the Geneva drive is in film movie projectors and movie cameras, where the film is pulled through an exposure gate with periodic starts and stops. The film advances frame by frame, each frame standing still in front of the lens for a portion of the frame cycle (typically at a rate of 24 cycles per second), and rapidly accelerating, advancing, and decelerating during the rest of the cycle.[[31]](https://en.wikipedia.org/wiki/Geneva_drive)
 
-[[31]](https://en.wikipedia.org/wiki/Geneva_drive)
+![screenshot 13](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)
 
 
 * ### DC Geared Motor
@@ -267,10 +286,13 @@ The Geneva drive or Maltese cross is a gear mechanism that translates a continuo
 A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. 
 A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.[[32]](https://en.wikipedia.org/wiki/DC_motor)
 
+![screenshot 14](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
+
 * ### Servo Motor
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors .A servomotor is a closed-loop servomechanism that uses position feedback to control its motion and final position. The input to its control is a signal (either analogue or digital) representing the position commanded for the output shaft. 
 The motor is paired with some type of encoder to provide position and speed feedback. In the simplest case, only the position is measured. The measured position of the output is compared to the command position, the external input to the controller. If the output position differs from that required, an error signal is generated which then causes the motor to rotate in either direction, as needed to bring the output shaft to the appropriate position. As the positions approach, the error signal reduces to zero and the motor stops. The very simplest servomotors use position-only sensing via a potentiometer and bang-bang control of their motor; the motor always rotates at full speed (or is stopped). This type of servomotor is not widely used in industrial motion control, but it forms the basis of the simple and cheap servos used for radio-controlled models.[[33]](https://en.wikipedia.org/wiki/Servomotor)
 
+![screenshot 15](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)
 
 * ### IR Sensors
 An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.
@@ -284,9 +306,15 @@ Wein’s Displacement Law: Objects of different temperature emit spectra that pe
 All objects which have a temperature greater than absolute zero (0 Kelvin) posses thermal energy and are sources of infrared radiation as a result.
 Sources of infrared radiation include blackbody radiators, tungsten lamps and silicon carbide. Infrared sensors typically use infrared lasers and LEDs with specific infrared wavelengths as sources.[[34]](https://www.azosensors.com/Article.aspx?ArticleID=339)
 
+![screenshot 16](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)
+
 * ### Bluetooth Module
 HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). 
-The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc. 
+The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
+
+![screenshot 17](https://user-images.githubusercontent.com/42380787/44745846-7da6f200-ab26-11e8-88a0-58b26c7ee9f0.png)
+
+ 
 **Hardware Features**
 
 Typical ‐80dBm sensitivity.
@@ -329,6 +357,8 @@ As we know that Vcc and Gnd of the module goes to Vcc and Gnd of Arduino.The TXD
 * ### WIFI Module
 The ESP8266 is a low-cost Wi-Fi microchip with full TCP/IP stack and microcontroller capability produced by Shanghai-based Chinese manufacturer Espressif Systems. 
 Features[[35]](https://en.wikipedia.org/wiki/ESP8266)
+
+![screenshot 18](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)
 
 ESP-01 wireframe
 
