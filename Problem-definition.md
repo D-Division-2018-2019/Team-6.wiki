@@ -33,11 +33,15 @@
 |16|How many missiles should it launch simultaneously?|
 |17|What entertainment should be expected for the children?|Establish functions|
 
+
+### Following Was The Information Obtained Through Basic Research And Customer Interaction 
+
 sl no.|Observations and from lit.survey|  Requirements|
 ------|--------------------------------|--------------|
 1|Based on the weight of the other toys the weight that child can easily carry| The total weight should not exceed 900 gm|
 2|Based on the cost of competing products in the market| Cost of the toy should be within Rs.4000|
 3|Based on the length of the PVC pipe used in the launcher| It should store minimum  10 TT balls in the PVC pipe|
+4|Based on easy-use for the child| The Arduino mechanism is used|
 
 
 ## Identify client's objectives
