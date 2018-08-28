@@ -41,7 +41,6 @@ sl no.|Observations and from lit.survey|  Requirements|
 1|Based on the weight of the other toys the weight that child can easily carry| The total weight should not exceed 900 gm|
 2|Based on the cost of competing products in the market| Cost of the toy should be within Rs.4000|
 3|Based on the length of the PVC pipe used in the launcher| It should store minimum  10 TT balls in the PVC pipe|
-4|Based on easy-use for the child| The Arduino mechanism is used|
 
 ###  1.1 Prepare a list of design objectives
 
@@ -49,7 +48,7 @@ a. Toy must be made safe.
 b. Toy must be affordable.
 c. Toy must be child friendly.
 
-### # Identify client's objectives 
+###  Identify client's objectives 
 
 
 |sl.no.|Objectives|
@@ -58,6 +57,10 @@ c. Toy must be child friendly.
 |2|Portability|
 |3|Battery capacity|
 |4|Aesthetics|
+
+### version 1.1  Basic defnition
+
+Design a missile launching toy for a 10-12year old child which should be safe ,portable ,have good battery life and entertain the child
 
 ## 1.2 Pair wise copmarison chart (PCC)
 
@@ -68,27 +71,21 @@ c. Toy must be child friendly.
 |Battery capacity|0|0|***|1|1|
 |Aesthetics|0|0|0|***|0|
 
-### 1.3 Identify the constraints
+### 1.2 Identify the constraints
 
 a. The cost of the toy should not exceed Rs.4000.
 
 b. The toy should not exceed 900 grams.
 
-### version 1.1  Basic defnition
 
-We should design a missile launching toy for a 10-12year old child which should be safe ,portable ,have good battery life and entertain the child
+### Problem version 1.2
 
-### Version 1.2 Definition on constraints
+Design a missile launching toy for a 10-12year old child which should be safe,portable,have good battery life and entertain the child with budget of Rs.4000,of the size 15/10/15 inches(LBH),should be controlled by a joy stick and should contain at least 4 launching pads. It should be terrain movable and also should launch at least 4 missiles simultaneously.
 
-We should design a missile launching toy for a 10-12year old child which should be safe,portable,have good battery life and entertain the child with budget of Rs.4000,of the size 15/10/15 inches(LBH),should be controlled by a joy stick and should contain at least 4 launching pads. It should be terrain movable and also should launch at least 4 missiles simultaneously.
+### Problem version 1.3
 
-### Version 1.3 Definition on functions
+Design a missile launching toy for a 10-12year old child which should be safe ,portable ,have good battery life and entertain the child. We should also design a missile launching for a toy which should entertain the children.
 
-We should design a missile launching toy for a 10-12year old child which should be safe ,portable ,have good battery life and entertain the child. We should also design a missile launching for a toy which should entertain the children.
-
-## Version 1.4 Problem definition
-
-We should design a missile launching toy for a 10-12year child which should be safe ,portable and have good battery life.It should cost Rs.4000 ,should be made of size 15/10/15 inches (LBH),it should be controlled by a joy stick, should contain 4 launching pads, should be terrain movable and also launch at least 4 missiles simultaneously. It should use TT balls(Ping Pong Balls) as missiles in the toy. It should be made in such a way that the child should be entertained by it.
 
 
 
