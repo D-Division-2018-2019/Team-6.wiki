@@ -43,8 +43,14 @@ sl no.|Observations and from lit.survey|  Requirements|
 3|Based on the length of the PVC pipe used in the launcher| It should store minimum  10 TT balls in the PVC pipe|
 4|Based on easy-use for the child| The Arduino mechanism is used|
 
+###  1.1 prepare a list of design objectives
 
-## Identify client's objectives
+a. Toy must be made safe.
+b. Toy must be affordable.
+c. Toy must be child friendly.
+
+### # Identify client's objectives 
+
 
 |sl.no.|Objectives|
 |------|----------|
@@ -53,7 +59,7 @@ sl no.|Observations and from lit.survey|  Requirements|
 |3|Battery capacity|
 |4|Entertainment|
 
-## Pair wise copmarison chart (PCC)
+## 1.2 Pair wise copmarison chart (PCC)
 
 |Objectives|Safety|Portability|Battery capacity|Entertainment|Score|
 |----------|------|-----------|----------------|-------------|-----|
@@ -61,6 +67,12 @@ sl no.|Observations and from lit.survey|  Requirements|
 |Portabilty|0|***|1|1|2|
 |Battery capacity|0|0|***|1|1|
 |Entertainment|0|0|0|***|0|
+
+### 1.3 Identify the constraints
+
+a. The cost of the toy should not exceed Rs.4000.
+
+b. The toy should not exceed 900 grams.
 
 ## Basic defnition
 
