@@ -11,11 +11,14 @@ With this coming of the rocket age, the increasing interest in missiles, army ta
 There are many products in the markets that sells various missile launcher toys with various features. These missile launcher toys are made up of plastics which are not eco-friendly, uses external battery which does not come with the option of recharging the toy for further use. These toys are not movable on rough surfaces for long period of time. These toys have missiles that can be used only once and has 1-2 launching pads.These missile launching toys does not ensures the safety of the children as it has choking hazard warning to the users.
 
 ## DIY projects on missile launcher toys:
+
 * instructables.com- WIFI controlled tank
 
 ![[2]](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)Wifi Controlled Tank[[2]](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)
 
 https://www.instructables.com/id/Wifi-Controlled-Tank/
+
+
 
 * instructable.com- RC-M483A3 Patton Tank
 
@@ -23,17 +26,23 @@ https://www.instructables.com/id/Wifi-Controlled-Tank/
 
 https://www.instructables.com/id/RC-M48A3-Patton-tank/
 
+
+
 * instructable.com-Arduino controlled ping pong ball launcher
 
 ![[4]](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)Arduino controlled ping pong launcher[[4]](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)
 
 https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
 
+
+
 * engineersgarage.com-Automatic missile launcher udm radar
 
 ![[5]](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)Automatic missile launcher using IDM sensor[[5]](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)
 
 https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
+
+
 
 * colvins.ca-DIY ping pong ball launcher
 https://www.colvins.ca/diy-ping-pong-ball-launcher/
@@ -297,7 +306,9 @@ HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,des
 The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
 
 
- 
+![[37]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)Bluetooth Module[[37]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)
+
+
 **Hardware Features**
 
 Typical ‐80dBm sensitivity.
@@ -335,13 +346,13 @@ Arduino Uno
 Arduino IDE(1.0.6V)
 
 Hardware Connections
-As we know that Vcc and Gnd of the module goes to Vcc and Gnd of Arduino.The TXD pin goes to RXD pin of Arduino and RXD pin goes to TXD pin of Arduino i.e(digital pin 0 and 1).The user can use the on board Led.But here,Led is connected to digital pin 12 externally for betterment of the process.[[35]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05)
+As we know that Vcc and Gnd of the module goes to Vcc and Gnd of Arduino.The TXD pin goes to RXD pin of Arduino and RXD pin goes to TXD pin of Arduino i.e(digital pin 0 and 1).The user can use the on board Led.But here,Led is connected to digital pin 12 externally for betterment of the process.[[38]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05)
 
 * ### WIFI Module
 The ESP8266 is a low-cost Wi-Fi microchip with full TCP/IP stack and microcontroller capability produced by Shanghai-based Chinese manufacturer Espressif Systems. 
-Features[[35]](https://en.wikipedia.org/wiki/ESP8266)
+Features[[39]](https://en.wikipedia.org/wiki/ESP8266)
 
-![screenshot 18](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)
+![[40]](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)WIFI Module[[40]](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)
 
 ESP-01 wireframe
 
@@ -388,9 +399,8 @@ UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
 
 A ping pong(TT Balls) launcher is designed and build by using PVC pipe fittings, duct tape, and a leaf blower. This ping pong ball launcher uses blower to launch the TT balls for a minimum height and speed and two pvc pipes are used to launch maximum number of TT balls continuously.
 
-![screenshot_2018-08-28-00-00-19-988_com google android youtube](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)
+![[41]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)Ping Pong Ball Shooter[[41]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)
 
-Fig.8-Ping Pong Ball Shooter
 
 * https://www.youtube.com/watch?v=CRDmP69TYJ0
  
@@ -398,9 +408,7 @@ Fig.8-Ping Pong Ball Shooter
 ### 2. Ball Launcher Model Using Spring
 This model uses spring to launch the balls. It consists of a 1" PVC pipe, some wood scraps, a few miscellaneous brackets and clamps, a spring, and a hook. In this machine, a steel pinball can be launched at varying angles with the same energy. The launch height is roughly the same at any angle, ensuring range is only dependent upon the angle of launch.
 
-![img_20180828_024200](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)
-
-Fig.9-Ball Launcher Model Using Spring
+![[42]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)Ball Launcher Model Using Spring[[42]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)
 
 * https://www.youtube.com/watch?v=P2BN2kDD0fI&index=1&list=PLEcxV0ykMlbzKGElMcd1qlZY39JC1xPQS 
 
@@ -408,10 +416,7 @@ Fig.9-Ball Launcher Model Using Spring
 ### 3. Ping Pong Launcher Using k'nex wheels
 This ping pong ball launcher is actually uses a K’nex wheel. It has a very wide rim and is very strong. While spinning at full speed the rubber would try to ‘walk off’ the rim. The ball limiter is pretty simple. A servo is used for continuous rotation and is attached to a mason jar canning lid. On the lid 1/3 of a 40mm circle is cut . This semi-circle that was cut out is the same diameter as a ping pong ball.  You can see the pictures in the link given below, but, what happens is a ball that is in the tube will touch the lid as it spins around. When the semi-circle opening gets to the ball, the ball will fall in, move with the lid, and be pushed out on the other side of the lid. Not only does it limit the flow of the balls to the launching head, it also forces the balls into it.
 
-![img_20180828_024425](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg)
-
-Fig.10- Ping Pong Launcher Using K'nex Wheels
-
+![[43]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg) Ping Pong Launcher Using K'nex Wheels[[43]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg)
 
 * http://www.backroomworkdesk.com/2013/01/22/ping-pong-ball-launcher-ver-2/ 
 
@@ -425,16 +430,12 @@ This ping pong launcher propels a ping pong ball from a simple-to-make pvc launc
 * https://www.youtube.com/watch?v=bRBzmupOm3A
 
 ### 6. Knex Ping Pong Launcher Catapult
-![img_20180828_024316](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
-
-Fig.11-Knex Ping Pong Launcher Catapult
+![[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)Knex Ping Pong Launcher Catapult[[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
 
 * https://www.youtube.com/watch?v=0PiTUQvaXOM
 
 ### 7. Anti-Aircraft Missile Launcher
-![screenshot_2018-08-28-02-50-51-218_com google android youtube](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)
-
-Fig.12-Anti-Aircraft Missile Launcher
+![[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)Anti-Aircraft Missile Launcher[[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)
 
  * https://www.youtube.com/watch?v=Q_Ezlmnb5m4
 
