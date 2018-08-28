@@ -204,6 +204,16 @@ Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - g
 
 A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit.
 
+ * ### Centrifugal Fan
+
+A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass. This means that the air velocity in a system is fixed even though the mass flow rate through the fan is not. 
+
+Main parts of a centrifugal fan are : 
+Fan housing
+Impellers
+Inlet and outlet ducts
+Drive shaft
+Drive mechanism
 
 
 ## Alternate Solutions
