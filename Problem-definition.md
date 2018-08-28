@@ -20,18 +20,17 @@
 |3|What should be the height of the missile launcher?| 
 |4|How many balls should be stored in the missile?|
 |5|What should be the speed of the launched missile?|
-|6|What should be the speed of the launcher?|
-|7|What should be the cost of the toy?|Identify constraints|
-|8|What should be the size of the missile launcher?|
-|9|What should be the shape of the missile launched?|
-|10|What should be the battery capacity of the launcher?|
-|11|How should be the launcher to be controlled?|
-|12|How many launching pads should be included?|
-|13| Whether the battery should be internal or external.|
-|14|Where all should be the toy movable?|
-|15|what should be the missile made of?|
-|16|How many missiles should it launch simultaneously?|
-|17|What entertainment should be expected for the children?|Establish functions|
+|6|What should be the cost of the toy?|Identify constraints|
+|7|What should be the size of the missile launcher?|
+|8|What should be the shape of the missile launched?|
+|9|How should be the launcher to be controlled?|
+|10|How many launching pads should be included?|
+|11|What should be the battery life of the toy?|
+|12| Whether the battery should be internal or external.|
+|13|Where all should be the toy movable?|
+|14|what should be the missile made of?|
+|15|How many missiles should it launch simultaneously?|
+|16|What entertainment should be expected for the children?|Establish functions|
 
 
 ### Following Was The Information Obtained Through Basic Research And Customer Interaction 
@@ -55,7 +54,7 @@ c. Toy must be child friendly.
 |------|----------|
 |1|Safety|
 |2|Portability|
-|3|Battery capacity|
+|3|Distance travelled by the tt balls|
 |4|Aesthetics|
 
 ### version 1.1  Basic defnition
@@ -68,7 +67,7 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 |----------|------|-----------|----------------|-------------|-----|
 |Safety|***|1|1|1|3|
 |Portabilty|0|***|1|1|2|
-|Battery capacity|0|0|***|1|1|
+|Distance travelled but the tt ball|0|0|***|1|1|
 |Aesthetics|0|0|0|***|0|
 
 ### 1.2 Identify the constraints
