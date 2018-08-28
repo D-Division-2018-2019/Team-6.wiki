@@ -29,8 +29,9 @@
 |12|How many launching pads should be included?|
 |13| Whether the battery should be internal or external.|
 |14|Where all should be the toy movable?|
-|15|How many missiles should it launch simultaneously?|
-|16|What entertainment should be expected for the children?|Establish functions|
+|15|what should be the missile made of?|
+|16|How many missiles should it launch simultaneously?|
+|17|What entertainment should be expected for the children?|Establish functions|
 
 ## Identify client's objectives
 
@@ -64,7 +65,7 @@ We should design a missile launching for a toy which should entertain the childr
 
 # Problem definition
 
-We should design a missile launching toy for a 10-12year child which should be safe ,portable and have good battery life.It should cost Rs.4000 ,should be made of size 15/10/15 inches (LBH),it should be controlled by a joy stick, should contain 4 launching pads, should be terrain movable and also launch at least 4 missiles simultaneously. It should be made in such a way that the child should be entertained by it.
+We should design a missile launching toy for a 10-12year child which should be safe ,portable and have good battery life.It should cost Rs.4000 ,should be made of size 15/10/15 inches (LBH),it should be controlled by a joy stick, should contain 4 launching pads, should be terrain movable and also launch at least 4 missiles simultaneously. It should use TT balls(Ping Pong Balls) as missiles in the toy. It should be made in such a way that the child should be entertained by it.
 
 
 
