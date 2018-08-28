@@ -37,7 +37,7 @@ sl no.|Observations and from lit.survey|  Requirements|
 ------|--------------------------------|--------------|
 1|Based on the weight of the other toys the weight that child can easily carry| The total weight should not exceed 900 gm|
 2|Based on the cost of competing products in the market| Cost of the toy should be within Rs.4000|
-
+3|Based on the length of the PVC pipe used in the launcher| It should store minimum  10 TT balls in the PVC pipe|
 
 
 ## Identify client's objectives
