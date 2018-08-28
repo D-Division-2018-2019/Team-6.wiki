@@ -441,45 +441,45 @@ This ping pong launcher propels a ping pong ball from a simple-to-make pvc launc
 
 
 ## References
-[[1]](https://en.wikipedia.org/wiki/Arduino)(April 4,2018).Arduino-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Arduino
+
+[[1]](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)Missile launcher toys. Retrieved from https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg
 
 
-[[2]](https://en.wikipedia.org/wiki/H_bridge)(January 8,2006).H Bridge-Wikipedia. Retreived from https://en.wikipedia.org/wiki/H_bridge
+[[2]](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)Wifi Controlled Tank. Retrieved from https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png
 
 
-[[3]](https://en.wikipedia.org/wiki/Printed_circuit_board)(November 2,2001).Printed circuit board-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Printed_circuit_board
+[[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)Patton Tank. Retrieved from https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png
 
 
-[[4]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)(May 25,2003).Acrylonitrile Butadiene Styrene-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene
+[[4]](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)Arduino controlled ping pong launcher.Retrieved from https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png
+
+[[5]](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)Automatic missile launcher using IDM sensor.Retrieved from https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png
+
+[[6]](https://en.wikipedia.org/wiki/Arduino)(april 4,2018).Arduino-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Arduino
+
+[[7]](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)Arduino UNO. Retrieved from https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg
+
+[[8]](https://en.wikipedia.org/wiki/H_bridge)(January 8,2006).H bridge-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/H_bridge
+
+[[9]](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)H Bridge. Retrieved from http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png
+
+[[10]](https://en.wikipedia.org/wiki/Printed_circuit_board)(november 2,2001).Printed Circuit Board. Retrieved from https://en.wikipedia.org/wiki/Printed_circuit_board
+
+[[11]](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)Print Circuit Board. Retrieved from https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg
+
+[[12]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)(May 25,2003).Acrylonitrile Butadiene Styrene-wikipedia. Retrieved from https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene
+
+[[13]](https://www.arduino.cc/en/Tutorial/JoyStick/)(August 20,2005).Arduino-Joystick. Retrieved from https://www.arduino.cc/en/Tutorial/JoyStick/
+
+[[14]](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg) Joystick Module. Retrieved from http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg
 
 
-[[5]](https://www.arduino.cc/en/Tutorial/JoyStick/)(August 20,2005).Arduino-Joystick. Retreived from https://www.arduino.cc/en/Tutorial/JoyStick/
+[[15]](https://en.wikipedia.org/wiki/Jump_wire).(February 5,2009).Jumpwire-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Jump_wire 
 
 
-[[6]](https://en.wikipedia.org/wiki/Arduino)(June 2,2006).Arduino-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Arduino
 
-[[7]](https://en.wikipedia.org/wiki/Jump_wire)(February 5,2009).Jumpwire-Wikipedia. Retreived from https://en.wikipedia.org/wiki/Jump_wire  
 
-Fig.1-Missile Launcher Toys.Retreived from https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg
-
-Fig.2-Arduino UNO.Retreived from https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg
-
-Fig.3-H Bridge.Retreived from http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png
-
-Fig.4-Print Circuit Board. Retreived from https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg
-
-Fig.5-Module Joystick. Retreived from http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg
-
-Fig.6-Jumper Wires. Retreived from https://i.ebayimg.com/images/g/q-sAAOSwTQtaIEqi/s-l300.jpg
-
-Fig.7-Arduino IDE programming screenshot. Retreived from https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
-
-Fig.8-Ping Pong Ball Shooter. Retreived from https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png
-
-Fig.9-Ball Launcher Model Using Spring. Retreived from https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg
-
-Fig.10- Ping Pong Launcher Using K'nex Wheels. Retreived from https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg
-
-Fig.11-Knex Ping Pong Launcher Catapult. Retreived from https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg
  
-Fig.12-Anti-Aircraft Missile Launcher. Retreived from https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png
+
+
+
