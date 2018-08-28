@@ -61,7 +61,7 @@ c. Toy must be child friendly.
 
 ## 1.2 Pair wise copmarison chart (PCC)
 
-|Objectives|Safety|Portability|Battery capacity|Entertainment|Score|
+|Objectives|Safety|Portability|Battery capacity|Asthetics|Score|
 |----------|------|-----------|----------------|-------------|-----|
 |Safety|***|1|1|1|3|
 |Portabilty|0|***|1|1|2|
