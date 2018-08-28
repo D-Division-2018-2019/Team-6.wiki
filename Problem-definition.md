@@ -57,16 +57,16 @@ c. Toy must be child friendly.
 |1|Safety|
 |2|Portability|
 |3|Battery capacity|
-|4|Asthetics|
+|4|Aesthetics|
 
 ## 1.2 Pair wise copmarison chart (PCC)
 
-|Objectives|Safety|Portability|Battery capacity|Asthetics|Score|
+|Objectives|Safety|Portability|Battery capacity|Aesthetics|Score|
 |----------|------|-----------|----------------|-------------|-----|
 |Safety|***|1|1|1|3|
 |Portabilty|0|***|1|1|2|
 |Battery capacity|0|0|***|1|1|
-|Asthetics|0|0|0|***|0|
+|Aesthetics|0|0|0|***|0|
 
 ### 1.3 Identify the constraints
 
