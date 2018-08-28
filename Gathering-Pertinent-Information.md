@@ -202,11 +202,16 @@ Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - g
 
 * ### PIR sensor
 
-A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit.
+A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit. 
+
+[[27]](https://en.wikipedia.org/wiki/Passive_infrared_sensor)
 
  * ### Centrifugal Fan
 
 A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass. This means that the air velocity in a system is fixed even though the mass flow rate through the fan is not. 
+
+[[28]](https://en.wikipedia.org/wiki/Centrifugal_fan)
+
 
 Main parts of a centrifugal fan are : 
 Fan housing
@@ -220,13 +225,129 @@ Drive mechanism
 
 A cam is a rotating or sliding piece in a mechanical linkage used especially in transforming rotary motion into linear motion. It is often a part of a rotating wheel (e.g. an eccentric wheel) or shaft (e.g. a cylinder with an irregular shape) that strikes a lever at one or more points on its circular path. The cam can be a simple tooth, as is used to deliver pulses of power to a steam hammer, for example, or an eccentric disc or other shape that produces a smooth reciprocating (back and forth) motion in the follower, which is a lever making contact with the cam. The cam can be seen as a device that rotates from circular to reciprocating (or sometimes oscillating) motion. A common example is the camshaft of an automobile, which takes the rotary motion of the engine and translates it into the reciprocating motion necessary to operate the intake and exhaust valves of the cylinders.
 
+[[29]](https://en.wikipedia.org/wiki/Cam)
+
+
 * ### Stepper motor
 
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. The stepper motor is known by its property to convert a train of input pulses (typically square wave pulses) into a precisely defined increment in the shaft position. Each pulse moves the shaft through a fixed angle. Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller.
 
+[[30]](https://en.wikipedia.org/wiki/Stepper_motor)
+
+
 * ### Geneva drive
 
 The Geneva drive or Maltese cross is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion. The rotating drive wheel is usually equipped with a pin that reaches into a slot located in the other wheel (driven wheel) that advances it by one step at a time. The main wheel also has an elevated circular blocking disc that "locks" the rotating driven wheel in position between steps. One application of the Geneva drive is in film movie projectors and movie cameras, where the film is pulled through an exposure gate with periodic starts and stops. The film advances frame by frame, each frame standing still in front of the lens for a portion of the frame cycle (typically at a rate of 24 cycles per second), and rapidly accelerating, advancing, and decelerating during the rest of the cycle.
+
+[[31]](https://en.wikipedia.org/wiki/Geneva_drive)
+
+
+* ### DC Geared Motor
+ A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[[31]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).
+A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. 
+A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.[[32]](https://en.wikipedia.org/wiki/DC_motor)
+
+* ### Servo Motor
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors .A servomotor is a closed-loop servomechanism that uses position feedback to control its motion and final position. The input to its control is a signal (either analogue or digital) representing the position commanded for the output shaft. 
+The motor is paired with some type of encoder to provide position and speed feedback. In the simplest case, only the position is measured. The measured position of the output is compared to the command position, the external input to the controller. If the output position differs from that required, an error signal is generated which then causes the motor to rotate in either direction, as needed to bring the output shaft to the appropriate position. As the positions approach, the error signal reduces to zero and the motor stops. The very simplest servomotors use position-only sensing via a potentiometer and bang-bang control of their motor; the motor always rotates at full speed (or is stopped). This type of servomotor is not widely used in industrial motion control, but it forms the basis of the simple and cheap servos used for radio-controlled models.[[33]](https://en.wikipedia.org/wiki/Servomotor)
+
+
+* ### IR Sensors
+An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.
+The physics behind infrared sensors is governed by three laws:
+
+Planck’s radiation law: Every object at a temperature T not equal to 0 K emits radiation
+ 
+Stephan Boltzmann Law: The total energy emitted at all wavelengths by a black body is related to the absolute temperature
+ 
+Wein’s Displacement Law: Objects of different temperature emit spectra that peak at different wavelengths
+All objects which have a temperature greater than absolute zero (0 Kelvin) posses thermal energy and are sources of infrared radiation as a result.
+Sources of infrared radiation include blackbody radiators, tungsten lamps and silicon carbide. Infrared sensors typically use infrared lasers and LEDs with specific infrared wavelengths as sources.[[34]](https://www.azosensors.com/Article.aspx?ArticleID=339)
+
+* ### Bluetooth Module
+HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). 
+The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc. 
+**Hardware Features**
+
+Typical ‐80dBm sensitivity.
+
+Up to +4dBm RF transmit power.
+
+3.3 to 5 V I/O.
+
+PIO(Programmable Input/Output) control.
+
+UART interface with programmable baud rate.
+
+With integrated antenna.
+
+With edge connector.
+
+Software Features
+
+Slave default Baud rate: 9600, Data bits:8, Stop bit:1,Parity:No parity.
+
+Auto‐connect to the last device on power as default.
+
+Permit pairing device to connect as default.
+
+Auto‐pairing PINCODE:”1234” as default.
+
+**How to connect HC05 bluetooth module with Arduino Uno?**
+
+Hardware and Software Required
+
+HC-05 Bluetooth Module
+
+Arduino Uno
+
+Arduino IDE(1.0.6V)
+
+Hardware Connections
+As we know that Vcc and Gnd of the module goes to Vcc and Gnd of Arduino.The TXD pin goes to RXD pin of Arduino and RXD pin goes to TXD pin of Arduino i.e(digital pin 0 and 1).The user can use the on board Led.But here,Led is connected to digital pin 12 externally for betterment of the process.[[35]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05)
+
+* ### WIFI Module
+The ESP8266 is a low-cost Wi-Fi microchip with full TCP/IP stack and microcontroller capability produced by Shanghai-based Chinese manufacturer Espressif Systems. 
+Features[[35]](https://en.wikipedia.org/wiki/ESP8266)
+
+ESP-01 wireframe
+
+Processor: L106 32-bit RISC microprocessor core based on the Tensilica Xtensa Diamond Standard 106Micro running at 80 MHz
+
+Memory: 
+
+32 KiB instruction RAM
+
+32 KiB instruction cache RAM
+
+80 KiB user-data RAM
+
+16 KiB ETS system-data RAM
+
+External QSPI flash: up to 16 MiB is supported (512 KiB to 4 MiB typically included)
+
+IEEE 802.11 b/g/n Wi-Fi 
+
+Integrated TR switch, balun, LNA, power amplifier and matching network
+
+WEP or WPA/WPA2 authentication, or open networks
+
+16 GPIO pins
+
+SPI
+
+I²C (software implementation)[6]
+
+I²S interfaces with DMA (sharing pins with GPIO)
+
+UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
+
+10-bit ADC (successive approximation ADC)
+
+
+
+
+
 
 ## Alternate Solutions
 
