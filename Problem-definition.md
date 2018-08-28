@@ -63,7 +63,7 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 
 ## 1.2 Pair wise copmarison chart (PCC)
 
-|Objectives|Safety|Portability|Battery capacity|Aesthetics|Score|
+|Objectives|Safety|Portability|Easy to use|Aesthetics|Score|
 |----------|------|-----------|----------------|-------------|-----|
 |Safety|***|1|1|1|3|
 |Portabilty|0|***|1|1|2|
