@@ -177,7 +177,7 @@ Fig.7-Arduino IDE programming screenshot
 
 The DFRobot Single Relay blocks the number of electronic modules. It can be used in interactive projects. This relay shield uses Omron G5LA high-quality relay. It can also be used to control the lighting, electrical and other equipments. The modular design makes it easy to expand with the Arduino board (not included). The Relay output state by a light-emitting diode. It can be controlled through the digital IO port, such as solenoid valves, lamps, motors and other high current or high voltage devices. 
 
-Specification
+### Specification
 
 Type: Digital 
 
