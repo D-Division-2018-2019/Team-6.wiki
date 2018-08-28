@@ -43,7 +43,7 @@ sl no.|Observations and from lit.survey|  Requirements|
 3|Based on the length of the PVC pipe used in the launcher| It should store minimum  10 TT balls in the PVC pipe|
 4|Based on easy-use for the child| The Arduino mechanism is used|
 
-###  1.1 prepare a list of design objectives
+###  1.1 Prepare a list of design objectives
 
 a. Toy must be made safe.
 b. Toy must be affordable.
@@ -80,7 +80,7 @@ We should design a missile launching toy for a 10-12year old child which should 
 
 ### Version 1.2 Definition on constraints
 
-We should design a missile launching toy for a 10-12year old child which should be safe,portable,have good battery life and entertain the child with budget of Rs.4000,of the size 15/10/15 inches(LBH),should be controlled by a joy stick and should contain 4 launching pads. It should be terrain movable and also should launch at least 4 missiles simultaneously.
+We should design a missile launching toy for a 10-12year old child which should be safe,portable,have good battery life and entertain the child with budget of Rs.4000,of the size 15/10/15 inches(LBH),should be controlled by a joy stick and should contain at least 4 launching pads. It should be terrain movable and also should launch at least 4 missiles simultaneously.
 
 ### Version 1.3 Definition on functions
 
