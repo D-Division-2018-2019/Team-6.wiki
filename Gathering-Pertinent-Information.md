@@ -3,9 +3,8 @@
 ## Introduction:
 With this coming of the rocket age, the increasing interest in missiles, army tanks, missile launchers, warships, satellites has been very pronounced. Missiles symbolises instrument of power and terror and is considered to be the "ultimate weapon". With all this interest in rocketry, it is natural that the children of the world are also extremely interested in missiles and rocket toys. For decades, missile toy have been popular playthings for children of all ages. These missile toys motivate and also create enthusiasm in the children to join army and serve the country. The popularity of toy rockets has even extended to adolescent and adult hobbies.
 
-![](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)
+![[1]](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)Missile launcher toys[[1]](https://cdn.haertle.de/generated/product/1/650_240_80/carson-500406013-m270-rocket-launcher-forces-of-valor-1_p1.jpg)
 
-Fig.1-Missile Launcher Toys
 
 
 ## The existing solution to the problem:
@@ -14,28 +13,25 @@ There are many products in the markets that sells various missile launcher toys 
 ## DIY projects on missile launcher toys:
 * instructables.com- WIFI controlled tank
 
-![screenshot 5](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)
-
+![[2]](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)Wifi Controlled Tank[[2]](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)
 
 https://www.instructables.com/id/Wifi-Controlled-Tank/
 
-
 * instructable.com- RC-M483A3 Patton Tank
 
-![screenshot 6](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)
+![[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)Patton Tank[[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)
 
 https://www.instructables.com/id/RC-M48A3-Patton-tank/
 
 * instructable.com-Arduino controlled ping pong ball launcher
 
-![screenshot 7](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)
-
+![[4]](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)Arduino controlled ping pong launcher[[4]](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)
 
 https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
 
 * engineersgarage.com-Automatic missile launcher udm radar
 
-![screenshot 8](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)
+![[5]](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)Automatic missile launcher using IDM sensor[[5]](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)
 
 https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
 
@@ -111,10 +107,8 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 
 
 * ### Arduino UNO
-The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller.  The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.[[1]](https://en.wikipedia.org/wiki/Arduino)
-![](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)
-
-Fig.2-Arduino UNO
+The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller.  The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.[[6]](https://en.wikipedia.org/wiki/Arduino)
+![[7]](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)Arduino UNO[[7]](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)
 
 **Technical specifications of Arduino UNO:**
 
@@ -147,41 +141,32 @@ Width: 53.4 mm
 Weight: 25 g
 
 * ###  H bridge
-An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. H bridges are available as integrated circuits, or can be built from discrete components.The term H bridge is derived from the typical graphical representation of such a circuit. An H bridge is built with four switches (solid-state or mechanical). When the switches S1 and S4 (according to the first figure) are closed (and S2 and S3 are open) a positive voltage will be applied across the motor. By opening S1 and S4 switches and closing S2 and S3 switches, this voltage is reversed, allowing reverse operation of the motor. Using the nomenclature above, the switches S1 and S2 should never be closed at the same time, as this would cause a short circuit on the input voltage source. The same applies to the switches S3 and S4. This condition is known as shoot-through.[[2]](https://en.wikipedia.org/wiki/H_bridge) 
+An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. H bridges are available as integrated circuits, or can be built from discrete components.The term H bridge is derived from the typical graphical representation of such a circuit. An H bridge is built with four switches (solid-state or mechanical). When the switches S1 and S4 (according to the first figure) are closed (and S2 and S3 are open) a positive voltage will be applied across the motor. By opening S1 and S4 switches and closing S2 and S3 switches, this voltage is reversed, allowing reverse operation of the motor. Using the nomenclature above, the switches S1 and S2 should never be closed at the same time, as this would cause a short circuit on the input voltage source. The same applies to the switches S3 and S4. This condition is known as shoot-through.[[8]](https://en.wikipedia.org/wiki/H_bridge) 
 
-![](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)
-
-Fig.3-H Bridge
+![[9]](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)H Bridge[[9]](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)
 
 * ### Print Circuit Board(PCB) 
 A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a nonconductive substrate. Components are generally soldered onto the PCB to both electrically 
-connect and mechanically fasten them to it. Alternatives to PCBs include wire wrap and point-to-point construction, both once popular but now rarely used. PCBs can be single-sided (one copper layer), double-sided (two copper layers on both sides of one substrate layer), or multi-layer (outer and inner layers of copper, alternating with layers of substrate). Multi-layer PCBs allow for much higher component density, because circuit traces on the inner layers would otherwise take up surface space between components. The rise in popularity of multilayer PCBs with more than two, and especially with more than four, copper planes was concurrent with the adoption of surface mount technology.[[3]](https://en.wikipedia.org/wiki/Printed_circuit_board)
+connect and mechanically fasten them to it. Alternatives to PCBs include wire wrap and point-to-point construction, both once popular but now rarely used. PCBs can be single-sided (one copper layer), double-sided (two copper layers on both sides of one substrate layer), or multi-layer (outer and inner layers of copper, alternating with layers of substrate). Multi-layer PCBs allow for much higher component density, because circuit traces on the inner layers would otherwise take up surface space between components. The rise in popularity of multilayer PCBs with more than two, and especially with more than four, copper planes was concurrent with the adoption of surface mount technology.[[10]](https://en.wikipedia.org/wiki/Printed_circuit_board)
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)
-
-Fig.4-Print Circuit Board
+![[11]](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)Print Circuit Board[[11]](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)
 
 **Circuit** **properties** **of** **the** **PCB**
 
-Each trace consists of a flat, narrow part of the copper foil that remains after etching. Its resistance, determined by its width, thickness, and length, must be sufficiently low for the current the conductor will carry. Power and ground traces may need to be wider than signal traces. In a multi-layer board one entire layer may be mostly solid copper to act as a ground plane for shielding and power return. For microwave circuits, transmission lines can be laid out in a planar form such as stripline or microstrip with carefully controlled dimensions to assure a consistent impedance. In radio-frequency and fast switching circuits the inductance and capacitance of the printed circuit board conductors become significant circuit elements, usually undesired; conversely, they can be used as a deliberate part of the circuit design, obviating the need for additional discrete components.[[3]](https://en.wikipedia.org/wiki/Printed_circuit_board)
-
-
-
+Each trace consists of a flat, narrow part of the copper foil that remains after etching. Its resistance, determined by its width, thickness, and length, must be sufficiently low for the current the conductor will carry. Power and ground traces may need to be wider than signal traces. In a multi-layer board one entire layer may be mostly solid copper to act as a ground plane for shielding and power return. For microwave circuits, transmission lines can be laid out in a planar form such as stripline or microstrip with carefully controlled dimensions to assure a consistent impedance. In radio-frequency and fast switching circuits the inductance and capacitance of the printed circuit board conductors become significant circuit elements, usually undesired; conversely, they can be used as a deliberate part of the circuit design, obviating the need for additional discrete components.
 
 * ###  ABS Plastic- Acrylonitrile butadiene styrene plastic
-Acrylonitrile butadiene styrene (ABS) is a common thermoplastic polymer. Its glass transition temperature is approximately 105 °C (221 °F). ABS is amorphous and therefore has no true melting point. ABS is a terpolymer made by polymerizing styrene and acrylonitrile in the presence of polybutadiene. The proportions can vary from 15 to 35% acrylonitrile, 5 to 30% butadiene and 40 to 60% styrene. The result is a long chain of polybutadiene criss-crossed with shorter chains of poly(styrene-co-acrylonitrile). The nitrile groups from neighboring chains, being polar, attract each other and bind the chains together, making ABS stronger than pure polystyrene. The styrene gives the plastic a shiny, impervious surface. The polybutadiene, a rubbery substance, provides toughness even at low temperatures. For the majority of applications, ABS can be used between −20 and 80 °C (−4 and 176 °F) as its mechanical properties vary with temperature. The properties are created by rubber toughening, where fine particles of elastomer are distributed throughout the rigid matrix.A variety of modifications can be made to improve impact resistance, toughness, and heat resistance. The impact resistance can be amplified by increasing the proportions of polybutadiene in relation to styrene and also acrylonitrile, although this causes changes in other properties. Impact resistance does not fall off rapidly at lower temperatures. ABS can be recycled.[[4]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)
+Acrylonitrile butadiene styrene (ABS) is a common thermoplastic polymer. Its glass transition temperature is approximately 105 °C (221 °F). ABS is amorphous and therefore has no true melting point. ABS is a terpolymer made by polymerizing styrene and acrylonitrile in the presence of polybutadiene. The proportions can vary from 15 to 35% acrylonitrile, 5 to 30% butadiene and 40 to 60% styrene. The result is a long chain of polybutadiene criss-crossed with shorter chains of poly(styrene-co-acrylonitrile). The nitrile groups from neighboring chains, being polar, attract each other and bind the chains together, making ABS stronger than pure polystyrene. The styrene gives the plastic a shiny, impervious surface. The polybutadiene, a rubbery substance, provides toughness even at low temperatures. For the majority of applications, ABS can be used between −20 and 80 °C (−4 and 176 °F) as its mechanical properties vary with temperature. The properties are created by rubber toughening, where fine particles of elastomer are distributed throughout the rigid matrix.A variety of modifications can be made to improve impact resistance, toughness, and heat resistance. The impact resistance can be amplified by increasing the proportions of polybutadiene in relation to styrene and also acrylonitrile, although this causes changes in other properties. Impact resistance does not fall off rapidly at lower temperatures. ABS can be recycled.[[12]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)
 
 
 * ### Joystick Module
-The joystick in the picture is nothing but two potentiometers that allow us to messure the movement of the stick in 2-D. Potentiometers are variable resistors and, in a way, they act as sensors providing us with a variable voltage depending on the rotation of the device around its shaft. The kind of program that we need to monitor the joystick has to make a polling to two of the analog pins. We can send these values back to the computer, but then we face the classic problem that the transmission over the communication port has to be made with 8bit values, while our DAC (Digital to Analog Converter - that is messuring the values from the potentiometers in the joystick) has a resolution of 10bits. In other words this means that our sensors are characterized with a value between 0 and 1024.[[5]](https://www.arduino.cc/en/Tutorial/JoyStick/) 
+The joystick in the picture is nothing but two potentiometers that allow us to messure the movement of the stick in 2-D. Potentiometers are variable resistors and, in a way, they act as sensors providing us with a variable voltage depending on the rotation of the device around its shaft. The kind of program that we need to monitor the joystick has to make a polling to two of the analog pins. We can send these values back to the computer, but then we face the classic problem that the transmission over the communication port has to be made with 8bit values, while our DAC (Digital to Analog Converter - that is messuring the values from the potentiometers in the joystick) has a resolution of 10bits. In other words this means that our sensors are characterized with a value between 0 and 1024.[[13]](https://www.arduino.cc/en/Tutorial/JoyStick/) 
 
-![](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg)
-
-Fig.5-Module Joystick
+![[14]](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg) Joystick Module[[14]](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg)
 
 * ### Jumper wires
  
-A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering. Individual jump wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment.[[7]](https://en.wikipedia.org/wiki/Jump_wire)
+A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering. Individual jump wires are fitted by inserting their "end connectors" into the slots provided in a breadboard, the header connector of a circuit board, or a piece of test equipment.[[15]](https://en.wikipedia.org/wiki/Jump_wire)
 
 There are different types of jumper wires. Some have the same type of electrical connector at both ends, while others have different connectors. Some common connectors are: 
 
@@ -197,17 +182,13 @@ RCA connectors – are often used for audio, low-resolution composite video sign
 
 RF connectors – are used to carry radio frequency signals between circuits, test equipment, and antennas.
 
-![screenshot 9](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
-
-Fig.6-Jumper Wires
+![[16]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)Jumper Wires[[16]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
 
 * ### Arduino IDE
 The Arduino integrated development environment (IDE) is a cross-platform application (for Windows, macOS, Linux) that is written in the programming language Java. It originated from the IDE for the languages Processing and Wiring. It includes a code editor with features such as text cutting and pasting, searching and replacing text, automatic indenting, brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board. It also contains a message area, a text console, a toolbar with buttons for common functions and a hierarchy of operation menus. The source code for the IDE is released under the GNU General Public License, version 2.[57] 
-The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU toolchain, also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.[[6]](https://en.wikipedia.org/wiki/Arduino)
+The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU toolchain, also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.[[17]](https://en.wikipedia.org/wiki/Arduino)
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
-
-Fig.7-Arduino IDE programming screenshot
+![[18]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)Arduino IDE programming screenshot[[18]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
 
 
 * ### Relay Module:
@@ -215,7 +196,7 @@ Fig.7-Arduino IDE programming screenshot
 The DFRobot Single Relay blocks the number of electronic modules. It can be used in interactive projects. This relay shield uses Omron G5LA high-quality relay. It can also be used to control the lighting, electrical and other equipments. The modular design makes it easy to expand with the Arduino board (not included). The Relay output state by a light-emitting diode. It can be controlled through the digital IO port, such as solenoid valves, lamps, motors and other high current or high voltage devices. 
 
 
-![screenshot 4](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)
+![[19]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)Relay Module[[19]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)
 
 
 ### Specification
@@ -238,19 +219,19 @@ Maximum switching power: AC1200VA DC240W (NO) AC625VA DC120W (NC)
 
 Contact action time: 10ms 
 
-Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - ground[[26]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017))
+Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - ground[[20]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017))
 
 * ### PIR sensor
 
-A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit. [[27]](https://en.wikipedia.org/wiki/Passive_infrared_sensor)
+A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit. [[21]](https://en.wikipedia.org/wiki/Passive_infrared_sensor)
 
-![screenshot 10](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)
+![[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)PIR Sensors[[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)
 
 
+* ### Centrifugal Fan
 
- * ### Centrifugal Fan
-
-A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass. This means that the air velocity in a system is fixed even though the mass flow rate through the fan is not. [[28(https://en.wikipedia.org/wiki/Centrifugal_fan)
+A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass.
+[23](https://en.wikipedia.org/wiki/Centrifugal_fan)
 
 
 Main parts of a centrifugal fan are : 
@@ -260,39 +241,41 @@ Inlet and outlet ducts
 Drive shaft
 Drive mechanism
 
-![screenshot 11](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)
+![[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)Centrifugal fan[[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)
 
 
 * ### Computer-Aided Manufacturing mechanism
 
-A cam is a rotating or sliding piece in a mechanical linkage used especially in transforming rotary motion into linear motion. It is often a part of a rotating wheel (e.g. an eccentric wheel) or shaft (e.g. a cylinder with an irregular shape) that strikes a lever at one or more points on its circular path. The cam can be a simple tooth, as is used to deliver pulses of power to a steam hammer, for example, or an eccentric disc or other shape that produces a smooth reciprocating (back and forth) motion in the follower, which is a lever making contact with the cam. The cam can be seen as a device that rotates from circular to reciprocating (or sometimes oscillating) motion. A common example is the camshaft of an automobile, which takes the rotary motion of the engine and translates it into the reciprocating motion necessary to operate the intake and exhaust valves of the cylinders.[[29]](https://en.wikipedia.org/wiki/Cam)
+A cam is a rotating or sliding piece in a mechanical linkage used especially in transforming rotary motion into linear motion. It is often a part of a rotating wheel (e.g. an eccentric wheel) or shaft (e.g. a cylinder with an irregular shape) that strikes a lever at one or more points on its circular path. The cam can be a simple tooth, as is used to deliver pulses of power to a steam hammer, for example, or an eccentric disc or other shape that produces a smooth reciprocating (back and forth) motion in the follower, which is a lever making contact with the cam. The cam can be seen as a device that rotates from circular to reciprocating (or sometimes oscillating) motion. A common example is the camshaft of an automobile, which takes the rotary motion of the engine and translates it into the reciprocating motion necessary to operate the intake and exhaust valves of the cylinders.[[25]](https://en.wikipedia.org/wiki/Cam)
 
 * ### Stepper motor
 
-A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. The stepper motor is known by its property to convert a train of input pulses (typically square wave pulses) into a precisely defined increment in the shaft position. Each pulse moves the shaft through a fixed angle. Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller.[[30]](https://en.wikipedia.org/wiki/Stepper_motor)
+A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. The stepper motor is known by its property to convert a train of input pulses (typically square wave pulses) into a precisely defined increment in the shaft position. Each pulse moves the shaft through a fixed angle. Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller.[[26]](https://en.wikipedia.org/wiki/Stepper_motor)
 
-![screenshot 12](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)
+![[27]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)Stepper Motor[[27]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)
 
 
 * ### Geneva drive
 
-The Geneva drive or Maltese cross is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion. The rotating drive wheel is usually equipped with a pin that reaches into a slot located in the other wheel (driven wheel) that advances it by one step at a time. The main wheel also has an elevated circular blocking disc that "locks" the rotating driven wheel in position between steps. One application of the Geneva drive is in film movie projectors and movie cameras, where the film is pulled through an exposure gate with periodic starts and stops. The film advances frame by frame, each frame standing still in front of the lens for a portion of the frame cycle (typically at a rate of 24 cycles per second), and rapidly accelerating, advancing, and decelerating during the rest of the cycle.[[31]](https://en.wikipedia.org/wiki/Geneva_drive)
+The Geneva drive or Maltese cross is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion. The rotating drive wheel is usually equipped with a pin that reaches into a slot located in the other wheel (driven wheel) that advances it by one step at a time. The main wheel also has an elevated circular blocking disc that "locks" the rotating driven wheel in position between steps. One application of the Geneva drive is in film movie projectors and movie cameras, where the film is pulled through an exposure gate with periodic starts and stops. The film advances frame by frame, each frame standing still in front of the lens for a portion of the frame cycle (typically at a rate of 24 cycles per second), and rapidly accelerating, advancing, and decelerating during the rest of the cycle.[[28]](https://en.wikipedia.org/wiki/Geneva_drive)
 
-![screenshot 13](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)
+![[29]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)Geneva Wheel[[29]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)
 
 
 * ### DC Geared Motor
- A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[[31]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).
+ A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[[30]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).
 A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. 
-A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.[[32]](https://en.wikipedia.org/wiki/DC_motor)
+A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.[[31]](https://en.wikipedia.org/wiki/DC_motor)
 
-![screenshot 14](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
+![[32]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor[[32]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
 
 * ### Servo Motor
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors .A servomotor is a closed-loop servomechanism that uses position feedback to control its motion and final position. The input to its control is a signal (either analogue or digital) representing the position commanded for the output shaft. 
 The motor is paired with some type of encoder to provide position and speed feedback. In the simplest case, only the position is measured. The measured position of the output is compared to the command position, the external input to the controller. If the output position differs from that required, an error signal is generated which then causes the motor to rotate in either direction, as needed to bring the output shaft to the appropriate position. As the positions approach, the error signal reduces to zero and the motor stops. The very simplest servomotors use position-only sensing via a potentiometer and bang-bang control of their motor; the motor always rotates at full speed (or is stopped). This type of servomotor is not widely used in industrial motion control, but it forms the basis of the simple and cheap servos used for radio-controlled models.[[33]](https://en.wikipedia.org/wiki/Servomotor)
 
-![screenshot 15](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)
+![[34]](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)Servomotor
+[[34]](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)
+
 
 * ### IR Sensors
 An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.
@@ -304,15 +287,15 @@ Stephan Boltzmann Law: The total energy emitted at all wavelengths by a black bo
  
 Wein’s Displacement Law: Objects of different temperature emit spectra that peak at different wavelengths
 All objects which have a temperature greater than absolute zero (0 Kelvin) posses thermal energy and are sources of infrared radiation as a result.
-Sources of infrared radiation include blackbody radiators, tungsten lamps and silicon carbide. Infrared sensors typically use infrared lasers and LEDs with specific infrared wavelengths as sources.[[34]](https://www.azosensors.com/Article.aspx?ArticleID=339)
+Sources of infrared radiation include blackbody radiators, tungsten lamps and silicon carbide. Infrared sensors typically use infrared lasers and LEDs with specific infrared wavelengths as sources.[[35]](https://www.azosensors.com/Article.aspx?ArticleID=339)
 
-![screenshot 16](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)
+![[36]](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)IR Sensors[[36]](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)
+
 
 * ### Bluetooth Module
 HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). 
 The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
 
-![screenshot 17](https://user-images.githubusercontent.com/42380787/44745846-7da6f200-ab26-11e8-88a0-58b26c7ee9f0.png)
 
  
 **Hardware Features**
