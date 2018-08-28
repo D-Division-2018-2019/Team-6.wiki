@@ -178,15 +178,25 @@ Fig.7-Arduino IDE programming screenshot
 The DFRobot Single Relay blocks the number of electronic modules. It can be used in interactive projects. This relay shield uses Omron G5LA high-quality relay. It can also be used to control the lighting, electrical and other equipments. The modular design makes it easy to expand with the Arduino board (not included). The Relay output state by a light-emitting diode. It can be controlled through the digital IO port, such as solenoid valves, lamps, motors and other high current or high voltage devices. 
 
 Specification
+
 Type: Digital 
+
 Single relay board 
+
 Rated through-current: 10A (NO) 5A (NC) 
+
 Maximum switching voltage: 150VAC 24VDC 
+
 Digital interface 
+
 Control signal: TTL level 
+
 Rated load: 8A 150VAC (NO) 10A 24VDC (NO), 5A 250VAC (NO/NC) 5A 24VDC (NO/NC) 
+
 Maximum switching power: AC1200VA DC240W (NO) AC625VA DC120W (NC) 
+
 Contact action time: 10ms 
+
 Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - ground[[26]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017))
 
 
