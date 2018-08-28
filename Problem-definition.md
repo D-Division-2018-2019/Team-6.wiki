@@ -61,7 +61,7 @@ We should design a missile launching toy for a 10-12year old child which should 
 
 ## Definition on functions
 
-We should design a missile launching for a toy which should entertain the children.
+We should design a missile launching toy for a 10-12year old child which should be safe ,portable ,have good battery life and entertain the child. We should also design a missile launching for a toy which should entertain the children.
 
 # Problem definition
 
