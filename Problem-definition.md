@@ -53,7 +53,7 @@
 
 ## Basic defnition
 
-We should design a missile launching toy for a 10-12year old child which should be safe,portable,have good battery life and entertain the child
+We should design a missile launching toy for a 10-12year old child which should be safe ,portable ,have good battery life and entertain the child
 
 ## Definition on constraints
 
