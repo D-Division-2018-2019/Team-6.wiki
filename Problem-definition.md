@@ -11,7 +11,7 @@
 
 3. Clients: Prof.Sanjeev Kavale
 
-4. Users: Children
+4. Users: Children of age 10-12years.
 
 |sl.no|Questions such as| This question helps the designer to|
 |-----|-----------------|------------------------------------|
