@@ -61,7 +61,7 @@ We should design a missile launching toy for a 10-12year old child which should 
 
 ## Definition on functions
 
-We should design a missile launching for a toy for a 10-12year old child which should be safe,portable,have good battery life and entertain the child with budget of Rs.4000,of the size 15/10/15 inches(LBH),should be controlled by a joy stick and should contain 4 launching pads. It should be terrain movable and also should launch at least 4 missiles simultaneously.which should entertain the children.
+We should design a missile launching for a toy which should entertain the children.
 
 # Problem definition
 
