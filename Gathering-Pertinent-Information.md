@@ -216,6 +216,11 @@ Drive shaft
 Drive mechanism
 
 
+* ### Computer-Aided Manufacturing mechanism
+
+A cam is a rotating or sliding piece in a mechanical linkage used especially in transforming rotary motion into linear motion. It is often a part of a rotating wheel (e.g. an eccentric wheel) or shaft (e.g. a cylinder with an irregular shape) that strikes a lever at one or more points on its circular path. The cam can be a simple tooth, as is used to deliver pulses of power to a steam hammer, for example, or an eccentric disc or other shape that produces a smooth reciprocating (back and forth) motion in the follower, which is a lever making contact with the cam. The cam can be seen as a device that rotates from circular to reciprocating (or sometimes oscillating) motion. A common example is the camshaft of an automobile, which takes the rotary motion of the engine and translates it into the reciprocating motion necessary to operate the intake and exhaust valves of the cylinders.
+
+
 ## Alternate Solutions
 
 ### 1. Build A Ping Pong Ball Shooter
