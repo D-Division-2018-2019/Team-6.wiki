@@ -33,6 +33,12 @@
 |16|How many missiles should it launch simultaneously?|
 |17|What entertainment should be expected for the children?|Establish functions|
 
+sl no.|Observations and from lit.survey|  Requirements|
+------|--------------------------------|--------------|
+1|Based on the weight of the other toys the weight that child can easily carry| The total weight should not exceed 900 gms|
+
+
+
 ## Identify client's objectives
 
 |sl.no.|Objectives|
