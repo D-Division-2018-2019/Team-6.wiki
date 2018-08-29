@@ -45,6 +45,10 @@ https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
 
 * engineersgarage.com-Automatic missile launcher udm radar
 
+
+The frame of a tank is a structure whose function is to hold the wheels, the body, and the turret of the tank together. For this model, real measurements were scaled down to make the frame. The frame consists of two panels, held together by short planks, all corresponding to the real measurements. 
+
+
 ![[5]](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)Automatic missile launcher using IDM sensor[[5]](https://user-images.githubusercontent.com/42380787/44745139-7aab0200-ab24-11e8-9c07-824a9e6ad9af.png)
 
 https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-radar
