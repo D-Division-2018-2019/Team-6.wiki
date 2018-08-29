@@ -477,7 +477,67 @@ This ping pong launcher propels a ping pong ball from a simple-to-make pvc launc
 [[15]](https://en.wikipedia.org/wiki/Jump_wire).(February 5,2009).Jumpwire-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Jump_wire 
 
 [[16]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)Jumper Wires. 
-Retrieved from https://en.wikipedia.org/wiki/Jump_wire
+Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png
+
+
+[[17]](https://en.wikipedia.org/wiki/Arduino).(June 2,2006).Arduino-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Arduino
+
+[[18]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)Arduino IDE programming screenshot. Retrieved from (https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png
+
+[[19]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)Relay Module. Retrieved from https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png
+
+[[20]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)).Relay_Module_(Arduino_Compatible).Retrieved from https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
+
+[[21]](https://en.wikipedia.org/wiki/Passive_infrared_sensor).(May 8,2005).Retrieved from https://en.wikipedia.org/wiki/Passive_infrared_sensor
+
+[[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)PIR Sensors. Retrieved from  https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png
+
+
+[23](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
+
+[[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)Centrifugal fan. Retrieved from https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png
+
+[[25]](https://en.wikipedia.org/wiki/Cam).(February 22,2002).Retrieved from https://en.wikipedia.org/wiki/Cam
+
+[[26]](https://en.wikipedia.org/wiki/Stepper_motor).(January 17,2003). Retrieved from https://en.wikipedia.org/wiki/Stepper_motor
+
+[[27]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)Stepper Motor. Retrieved from https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png
+
+[[28]](https://en.wikipedia.org/wiki/Geneva_drive).(July 15,2004). Retrieved from https://en.wikipedia.org/wiki/Geneva_drive
+
+[[29]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)Geneva Wheel. Retrieved from https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png
+
+[[30]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).Retrieved from https://www.engineersgarage.com/insight/how-geared-dc-motor-works
+
+[[31]](https://en.wikipedia.org/wiki/DC_motor).(June 28,2004). Retrieved from https://en.wikipedia.org/wiki/DC_motor
+
+[[32]](https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.pngages.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
