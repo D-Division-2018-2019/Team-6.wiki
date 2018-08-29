@@ -23,7 +23,7 @@ https://www.instructables.com/id/Wifi-Controlled-Tank/
 
 * instructable.com- RC-M483A3 Patton Tank
 
-The spectacular “Tatton Tank”, constructed from recycled pallets and masterminded by Preston’s Dig In Northwest team has caught the eye of thousands of visitors to the annual show in Cheshire which opened this week. It is one of just two inspired projects designed by the team of military personnel and founder of Dig In horticultural therapist and wife of a veteran Donna Rowe-Green.
+The spectacular “Patton Tank”, constructed from recycled pallets 
 
 ![[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)Patton Tank[[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)
 
@@ -32,6 +32,10 @@ https://www.instructables.com/id/RC-M48A3-Patton-tank/
 
 
 * instructable.com-Arduino controlled ping pong ball launcher
+
+
+This is a ping pong balls launcher designed to be controlled by an arduino. It uses a servo to dispense the balls and two motors with wheels to give speed and shoot them. To control this device using an arduino, 2 digital ports for the servos and other two ports for the motors are used. Servo Supports,Servo extender,PVC Base,Servo motor ,Two hinges ,bolts and spacers are used to create this model.
+
 
 ![[4]](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)Arduino controlled ping pong launcher[[4]](https://user-images.githubusercontent.com/42380787/44745077-52230800-ab24-11e8-88c4-0d2b44e190ce.png)
 
