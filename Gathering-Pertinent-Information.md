@@ -21,9 +21,9 @@ In this model WIFI is used as the communication channel between the tank and lap
 
 https://www.instructables.com/id/Wifi-Controlled-Tank/
 
-
-
 * instructable.com- RC-M483A3 Patton Tank
+
+The spectacular “Tatton Tank”, constructed from recycled pallets and masterminded by Preston’s Dig In Northwest team has caught the eye of thousands of visitors to the annual show in Cheshire which opened this week. It is one of just two inspired projects designed by the team of military personnel and founder of Dig In horticultural therapist and wife of a veteran Donna Rowe-Green.
 
 ![[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)Patton Tank[[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)
 
