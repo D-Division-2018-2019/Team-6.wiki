@@ -44,7 +44,9 @@ sl no.|Observations and from lit.survey|  Requirements|
 ###  1.1 Prepare a list of design objectives
 
 a. Toy must be made safe.
+
 b. Toy must be affordable.
+
 c. Toy must be child friendly.
 
 ###  Identify client's objectives 
