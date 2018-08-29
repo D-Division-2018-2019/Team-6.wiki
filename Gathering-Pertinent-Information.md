@@ -250,7 +250,7 @@ A passive infrared sensor (PIR sensor) is an electronic sensor that measures inf
 * ### Centrifugal Fan
 
 A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass.
-[23](https://en.wikipedia.org/wiki/Centrifugal_fan)
+[[23]](https://en.wikipedia.org/wiki/Centrifugal_fan)
 
 
 Main parts of a centrifugal fan are : 
@@ -503,7 +503,7 @@ Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3
 [[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)PIR Sensors. Retrieved from  https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png
 
 
-[23](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Centrifugal_fan-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
+[[23]](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Centrifugal_fan-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
 
 [[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)Centrifugal fan. Retrieved from https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png
 
