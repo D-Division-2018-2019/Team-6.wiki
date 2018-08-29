@@ -94,7 +94,7 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 ### Cost Estimation:
 
 ###          Table 2 Cost of the components/materials used
-SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
+SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 ------|---------------------|------------|------------|
 1|Arduino UNO|700|550|
 2|H-bridge|350|250|
