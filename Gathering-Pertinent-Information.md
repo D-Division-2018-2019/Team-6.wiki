@@ -120,7 +120,6 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE|ONLINE PRICE|
 22|Servo Motor|733|125|
 23|HC-05 Bluetooth Module|500|419|
 24|ESP8266 Wifi Module|195|169|
---|**TOTAL**|**18,341**|**12,664**|
 
 
 ## Materials Description:
