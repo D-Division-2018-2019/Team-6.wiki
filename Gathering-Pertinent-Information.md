@@ -488,60 +488,56 @@ Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3
 
 [[20]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)).Relay_Module_(Arduino_Compatible).Retrieved from https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
 
-[[21]](https://en.wikipedia.org/wiki/Passive_infrared_sensor).(May 8,2005).Retrieved from https://en.wikipedia.org/wiki/Passive_infrared_sensor
+[[21]](https://en.wikipedia.org/wiki/Passive_infrared_sensor).(May 8,2005).Passive infrared sensor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Passive_infrared_sensor
 
 [[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)PIR Sensors. Retrieved from  https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png
 
 
-[23](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
+[23](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Centrifugal_fan-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
 
 [[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)Centrifugal fan. Retrieved from https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png
 
-[[25]](https://en.wikipedia.org/wiki/Cam).(February 22,2002).Retrieved from https://en.wikipedia.org/wiki/Cam
+[[25]](https://en.wikipedia.org/wiki/Cam).(February 22,2002).Cam-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Cam
 
-[[26]](https://en.wikipedia.org/wiki/Stepper_motor).(January 17,2003). Retrieved from https://en.wikipedia.org/wiki/Stepper_motor
+[[26]](https://en.wikipedia.org/wiki/Stepper_motor).(January 17,2003).Stepper_motor-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Stepper_motor
 
 [[27]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)Stepper Motor. Retrieved from https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png
 
-[[28]](https://en.wikipedia.org/wiki/Geneva_drive).(July 15,2004). Retrieved from https://en.wikipedia.org/wiki/Geneva_drive
+[[28]](https://en.wikipedia.org/wiki/Geneva_drive).(July 15,2004).Geneva_drive-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Geneva_drive
 
 [[29]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)Geneva Wheel. Retrieved from https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png
 
-[[30]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).Retrieved from https://www.engineersgarage.com/insight/how-geared-dc-motor-works
+[[30]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).how-geared-dc-motor-works-Wikipedia.Retrieved from https://www.engineersgarage.com/insight/how-geared-dc-motor-works
 
-[[31]](https://en.wikipedia.org/wiki/DC_motor).(June 28,2004). Retrieved from https://en.wikipedia.org/wiki/DC_motor
+[[31]](https://en.wikipedia.org/wiki/DC_motor).(June 28,2004).DC_motor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/DC_motor
 
-[[32]](https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png
+[[32]](https://user-https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png
 
+[[33]](https://en.wikipedia.org/wiki/Servomotor).(October 3,2005).Servomotor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Servomotor
 
+[[34]](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)Servomotor. Retrieved from https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png
 
-
-
-
-
-
+[[35]](https://www.azosensors.com/Article.aspx?ArticleID=339). Retrieved from https://www.azosensors.com/Article.aspx?ArticleID=339
 
 
+[[36]](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)IR Sensors. Retrieved from  https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png
 
+[[37]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)Bluetooth Module. Retrieved from https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png
 
+[[38]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05).Bluetooth_Module_HC-05-Wikipedia.(January 21,2016). Retrieved from https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05
 
+[[39]](https://en.wikipedia.org/wiki/ESP8266).ESP8266-Wikipedia.(June 24,2015). Retrieved from https://en.wikipedia.org/wiki/ESP8266
 
+[[40]](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)WIFI Module. Retrieved from https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png 
 
+[[41]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)Ping Pong Ball Shooter. Retrieved from https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png
 
+[[42]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)Ball Launcher Model Using Spring. Retrieved from https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg
 
+[[43]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg) Ping Pong Launcher Using K'nex Wheels. Retrieved from https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg
 
+[[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)Knex Ping Pong Launcher Catapult. Retrieved from https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg
 
-
-
-
-
-
-
-
-
-
-
- 
-
+[[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)Anti-Aircraft Missile Launcher. Retrieved from https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png
 
 
