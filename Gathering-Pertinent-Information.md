@@ -511,7 +511,7 @@ Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3
 
 [[31]](https://en.wikipedia.org/wiki/DC_motor).(June 28,2004). Retrieved from https://en.wikipedia.org/wiki/DC_motor
 
-[[32]](https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.pngages.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from 
+[[32]](https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png
 
 
 
