@@ -13,6 +13,8 @@ There are many products in the markets that sells various missile launcher toys 
 ## DIY projects on missile launcher toys:
 
 * instructables.com- WIFI controlled tank
+In this model WIFI is used as the communication channel between the tank and laptop/mobile to stream the video from the tank. This model uses GL-AR150 mini router as WIFI module and Arduino is connected via a level shifter to the wireless router GL-AR150. H-bridge is also used to power the motor and also control the motors which is connected to the Arduino Uno board.
+
 
 ![[2]](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)Wifi Controlled Tank[[2]](https://user-images.githubusercontent.com/42380787/44744921-e80a6300-ab23-11e8-9db4-65f208ec0ec0.png)
 
