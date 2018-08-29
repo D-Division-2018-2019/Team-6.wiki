@@ -12,7 +12,7 @@ There are many products in the markets that sells various missile launcher toys 
 
 ## DIY projects on missile launcher toys:
 
-* instructables.com- WIFI controlled tank
+* ### instructables.com- WIFI controlled tank
 
 In this model WIFI is used as the communication channel between the tank and laptop/mobile to stream the video from the tank. This model uses GL-AR150 mini router as WIFI module and Arduino is connected via a level shifter to the wireless router GL-AR150. H-bridge is also used to power the motor and also control the motors which is connected to the Arduino Uno board.
 
@@ -21,7 +21,7 @@ In this model WIFI is used as the communication channel between the tank and lap
 
 https://www.instructables.com/id/Wifi-Controlled-Tank/
 
-* instructable.com- RC-M483A3 Patton Tank
+* ### instructable.com- RC-M483A3 Patton Tank
 
 The spectacular “Patton Tank”, constructed from recycled pallets. The frame of a tank is a structure whose function is to hold the wheels, the body, and the turret of the tank together. For this model, real measurements were scaled down to make the frame. The frame consists of two panels, held together by short planks, all corresponding to the real measurements. 
 
@@ -31,7 +31,7 @@ https://www.instructables.com/id/RC-M48A3-Patton-tank/
 
 
 
-* instructable.com-Arduino controlled ping pong ball launcher
+* ### instructable.com-Arduino controlled ping pong ball launcher
 
 
 This is a ping pong balls launcher designed to be controlled by an arduino. It uses a servo to dispense the balls and two motors with wheels to give speed and shoot them. To control this device using an arduino, 2 digital ports for the servos and other two ports for the motors are used. Servo Supports,Servo extender,PVC Base,Servo motor ,Two hinges ,bolts and spacers are used to create this model.
@@ -43,7 +43,7 @@ https://www.instructables.com/id/Arduino-controlled-Ping-Pong-Balls-Launcher/
 
 
 
-* engineersgarage.com-Automatic missile launcher udm radar
+* ### engineersgarage.com-Automatic missile launcher UDM radar
 
 
 The frame of a tank is a structure whose function is to hold the wheels, the body, and the turret of the tank together. For this model, real measurements were scaled down to make the frame. The frame consists of two panels, held together by short planks, all corresponding to the real measurements. 
@@ -55,7 +55,7 @@ https://www.engineersgarage.com/contribution/automatic-missile-launcher-udm-rada
 
 
 
-* colvins.ca-DIY ping pong ball launcher
+*  ### colvins.ca-DIY ping pong ball launcher
 https://www.colvins.ca/diy-ping-pong-ball-launcher/
 
 
