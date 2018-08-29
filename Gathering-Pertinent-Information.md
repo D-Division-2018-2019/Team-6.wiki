@@ -23,7 +23,7 @@ https://www.instructables.com/id/Wifi-Controlled-Tank/
 
 * instructable.com- RC-M483A3 Patton Tank
 
-The spectacular “Patton Tank”, constructed from recycled pallets 
+The spectacular “Patton Tank”, constructed from recycled pallets. The frame of a tank is a structure whose function is to hold the wheels, the body, and the turret of the tank together. For this model, real measurements were scaled down to make the frame. The frame consists of two panels, held together by short planks, all corresponding to the real measurements. 
 
 ![[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)Patton Tank[[3]](https://user-images.githubusercontent.com/42380787/44745012-26078700-ab24-11e8-8264-66c99dbaf143.png)
 
