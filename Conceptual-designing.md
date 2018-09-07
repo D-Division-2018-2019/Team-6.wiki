@@ -19,7 +19,7 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 
 |sl.no|Function 1(moving)|Function 2(charging)|Function 3(launching)|
 |-----|----------|----------|----------|
-|1|Comand to move left|Indication of charge|Command to launch|
-|2|Command to move right|Charging the toy|Launching the ball|
-|3|Command to move front|
-|4|Command to move back|
+|1|Comand to move left.|Indication of charge.|Command to launch.|
+|2|Command to move right.|Charging the toy.|Launching the ball.|
+|3|Command to move front.|
+|4|Command to move back.|
