@@ -10,6 +10,8 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 INPUTS | OUTPUTS |
 -------|---------|
 TT balls | TT balls |
+Electrical energy| Sound Energy, Light Energy|
+Data| Mechanical energy|
 
 
 
