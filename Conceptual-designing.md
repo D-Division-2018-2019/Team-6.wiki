@@ -38,5 +38,11 @@ Data(Joystick signal) | Mechanical energy|
 ## INTERACTION OF USER AND THE MACHINE(TOY)
 
 ### 1)LOADING 
-User|Machine|
+
+
+User  |  Machine  |
+------|-----------|
+Open the Lid|sense the balls and beep if it is empty|
+Insert the balls|
+Close the balls|
 
