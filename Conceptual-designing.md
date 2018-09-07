@@ -66,6 +66,19 @@ Instruct the toy to launch|(1) Sense the balls|
 ----|(3) Perform the command|
 
 
+### 4) CHARGING 
+
+
+User |  Machine  |
+-----|-----------|
+----|Indicate the low battery|
+Plug in the charge| Start charging|
+----|Indicate the charge|
+----| Indicate the full charge|
+
+
+
+
 
 
 
