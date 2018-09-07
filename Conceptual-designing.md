@@ -47,11 +47,25 @@ Insert the balls|
 Close the balls|
 
 
-2) MOVING
+### 2) MOVING
 
 
 User |  Machine  |
 -----|-----------|
 Instruct the toy to move as per the requirement|(1)Accept the command|
 ----             |(2)Move according to the instructions|
+
+
+### 3) LAUNCHING
+
+
+User |  Machine  |
+-----|-----------|
+Instruct the toy to launch|(1) Sense the balls|
+----|(2) Accept the command|
+----|(3) Perform the command|
+
+
+
+
 
