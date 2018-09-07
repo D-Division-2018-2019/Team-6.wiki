@@ -36,7 +36,7 @@ Data(Joystick signal) | Mechanical energy|
 
 
 ## INTERACTION OF USER AND THE MACHINE(TOY)
-|loading|
-|-------|
+
+### 1)LOADING 
 User|Machine|
 
