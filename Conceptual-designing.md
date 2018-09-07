@@ -15,6 +15,8 @@ Data(Joystick signal) | Mechanical energy|
 
 
 
+
+
  ## BLACK BOX OF SYSTEM
 
 
@@ -31,3 +33,10 @@ Data(Joystick signal) | Mechanical energy|
 |2|Command to move right.|Charging the toy.|Launching the ball.|
 |3|Command to move front.|
 |4|Command to move back.|
+
+
+## INTERACTION OF USER AND THE MACHINE(TOY)
+|loading|
+|-------|
+User|Machine|
+
