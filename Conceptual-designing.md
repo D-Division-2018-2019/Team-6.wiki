@@ -25,7 +25,7 @@ Data(Joystick signal) | Mechanical energy|
   ## THE TASKS ASSOCIATED WITH THE FUNCTION
 
 
-|sl.no|Function 1(moving)|Function 2(charging)|Function 3(launching)|
+|sl.no|Function 1: MOVING|Function 2: CHARGING|Function 3: LAUNCHING|
 |-----|----------|----------|----------|
 |1|Comand to move left.|Indication of charge.|Command to launch.|
 |2|Command to move right.|Charging the toy.|Launching the ball.|
