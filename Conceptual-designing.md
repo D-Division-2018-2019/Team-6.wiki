@@ -11,7 +11,7 @@ INPUTS | OUTPUTS |
 -------|---------|
 TT balls | TT balls |
 Electrical energy| Sound Energy, Light Energy|
-Data| Mechanical energy|
+Data(Joystick signal) | Mechanical energy|
 
 
 
