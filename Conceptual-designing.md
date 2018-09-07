@@ -37,17 +37,7 @@ Data(Joystick signal) | Mechanical energy|
 
 ## INTERACTION OF USER AND THE MACHINE(TOY)
 
-### 1) LOADING 
-
-
-User  |  Machine  |
-------|-----------|
-Open the Lid|sense the balls and beep if it is empty|
-Insert the balls|
-Close the balls|
-
-
-### 2) MOVING
+### 1) MOVING
 
 
 User |  Machine  |
@@ -56,7 +46,7 @@ Instruct the toy to move as per the requirement|(1)Accept the command|
 ----             |(2)Move according to the instructions|
 
 
-### 3) LAUNCHING
+### 2) LAUNCHING
 
 
 User |  Machine  |
@@ -66,7 +56,7 @@ Instruct the toy to launch|(1) Sense the balls|
 ----|(3) Perform the command|
 
 
-### 4) CHARGING 
+### 3) CHARGING 
 
 
 User |  Machine  |
