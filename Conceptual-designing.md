@@ -53,5 +53,5 @@ Close the balls|
 User |  Machine  |
 -----|-----------|
 Instruct the toy to move as per the requirement|(1)Accept the command|
-                                               |(2)Move according to the instructions|
+----             |(2)Move according to the instructions|
 
