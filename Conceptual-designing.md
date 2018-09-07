@@ -11,3 +11,15 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 
 
 ![screenshot 4](https://user-images.githubusercontent.com/42494834/45212716-3a314e00-b2b3-11e8-9e5e-7bda0a31664b.png)
+
+
+
+ List the tasks associated with each of the function
+
+
+|sl.no|Function 1|Function 2|Function 3|
+|-----|----------|----------|----------|
+|1|comand to move left|indication of charge|command to launch|
+|2|command to move right|charging the toy|launching the ball|
+|3|command to move front|
+|4|command to move back|
