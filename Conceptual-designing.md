@@ -66,6 +66,13 @@ Plug in the charge| Start charging|
 ----|Indicate the charge|
 ----| Indicate the full charge|
 
+## Mean table
+
+]
+![screenshot 33](https://user-images.githubusercontent.com/42495197/45249295-c7b88080-b33b-11e8-8284-a3ea5a7cc8bd.png)
+
+## Galss box
+
 
 
 
