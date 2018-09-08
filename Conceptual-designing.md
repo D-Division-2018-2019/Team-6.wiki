@@ -21,7 +21,7 @@ Battery of the joystick| Battery|
  ## BLACK BOX OF SYSTEM
 
 
-![screenshot 4](https://user-images.githubusercontent.com/42494834/45212716-3a314e00-b2b3-11e8-9e5e-7bda0a31664b.png)
+
 
 
 
