@@ -3,7 +3,7 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 
 ##  USE CASE DIAGRAM
      
-![screenshot 7](https://user-images.githubusercontent.com/42494834/45212376-5da7c900-b2b2-11e8-9d9c-043ff6d06571.png)
+
 
  ## LIST OF INPUT AND OUTPUT IN THE SYSTEMS
 
