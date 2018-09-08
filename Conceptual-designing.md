@@ -64,6 +64,8 @@ Plug in the charge| Start charging|
 ## Mean table
 
 
+![screenshot 16](https://user-images.githubusercontent.com/42492320/45251658-660e0b80-b367-11e8-87b4-a6d95a9c34a9.png)
+
 
 
 
