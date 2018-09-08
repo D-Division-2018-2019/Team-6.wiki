@@ -89,6 +89,7 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 23|Servo Motor|  closed-loop servomechanism| https://en.wikipedia.org/wiki/Servomotor|
 24|HC-05 Bluetooth Module|---|---|
 25|ESP8266 Wifi Module|---|---|
+26|Limit Switch| solenoid| https://en.wikipedia.org/wiki/Limit_switch|
 
 
 ### Cost Estimation:
@@ -120,6 +121,7 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 22|Servo Motor|733|125|
 23|HC-05 Bluetooth Module|500|419|
 24|ESP8266 Wifi Module|195|169|
+25|Limit Switch|850|555|
 
 
 ## Materials Description:
@@ -397,6 +399,16 @@ I²S interfaces with DMA (sharing pins with GPIO)
 UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
 
 10-bit ADC (successive approximation ADC)
+
+
+* ### Limit Switch:
+
+In electrical engineering a limit switch is a switch operated by the motion of a machine part or presence of an object. 
+They are used for controlling machinery as part of a control system, as a safety interlocks, or to count objects passing a point. A limit switch is an electromechanical device that consists of an actuator mechanically linked to a set of contacts. When an object comes into contact with the actuator, the device operates the contacts to make or break an electrical connection. Limit switches are used in a variety of applications and environments because of their ruggedness, ease of installation, and reliability of operation. They can determine the presence or absence, passing, positioning, and end of travel of an object. They were first used to define the limit of travel of an object; hence the name "Limit Switch". 
+
+![screenshot 33](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png)
+
+
 
 
 
