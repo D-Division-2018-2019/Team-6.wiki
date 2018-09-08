@@ -12,6 +12,7 @@ INPUTS | OUTPUTS |
 TT balls | TT balls |
 Electrical energy| Sound Energy, Light Energy|
 Data(Joystick signal) | Mechanical energy|
+Battery of the joystick| Battery|
 
 
 
