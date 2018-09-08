@@ -445,7 +445,7 @@ UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
 * ### Limit Switch:
 
 In electrical engineering a limit switch is a switch operated by the motion of a machine part or presence of an object. 
-They are used for controlling machinery as part of a control system, as a safety interlocks, or to count objects passing a point. A limit switch is an electromechanical device that consists of an actuator mechanically linked to a set of contacts. When an object comes into contact with the actuator, the device operates the contacts to make or break an electrical connection. Limit switches are used in a variety of applications and environments because of their ruggedness, ease of installation, and reliability of operation. They can determine the presence or absence, passing, positioning, and end of travel of an object. They were first used to define the limit of travel of an object; hence the name "Limit Switch". 
+They are used for controlling machinery as part of a control system, as a safety interlocks, or to count objects passing a point. A limit switch is an electromechanical device that consists of an actuator mechanically linked to a set of contacts. When an object comes into contact with the actuator, the device operates the contacts to make or break an electrical connection. Limit switches are used in a variety of applications and environments because of their ruggedness, ease of installation, and reliability of operation. They can determine the presence or absence, passing, positioning, and end of travel of an object. They were first used to define the limit of travel of an object; hence the name "Limit Switch". [[46]](https://en.wikipedia.org/wiki/Limit_switch)
 
 ![[47]](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png)
 
@@ -615,6 +615,14 @@ Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3
 [[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)Knex Ping Pong Launcher Catapult. Retrieved from https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg
 
 [[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)Anti-Aircraft Missile Launcher. Retrieved from https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png
+
+[[46]](https://en.wikipedia.org/wiki/Limit_switch). Retrieved from https://en.wikipedia.org/wiki/Limit_switch
+
+[[47]](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png). Retrieved from https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png
+
+
+
+
 
 
 
