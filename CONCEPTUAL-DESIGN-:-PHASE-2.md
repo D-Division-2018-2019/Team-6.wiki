@@ -53,7 +53,8 @@ Design 1 - Because of presence of two foam wheels, the impact will be more and h
 
 Design 2 - Because of presence of spring, the total impact on the ball will be more
 
-Design 3 -  Because of presence of blower, the impact force on the ball will be very high. Hence it is not safe for the child.
+Design 3 -  Because of presence of blower, the impact force on the ball will be very high. Hence it is not safe for the 
+           child.
 
                  ### Portability
 
