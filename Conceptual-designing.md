@@ -73,7 +73,7 @@ Plug in the charge| Start charging|
 
 * ### Concept 1
 
-![1](https://user-images.githubusercontent.com/42380787/45262049-47be1380-b42c-11e8-8d0d-68686df6c472.jpg)
+![img_20180909_134748](https://user-images.githubusercontent.com/42380787/45262632-0e8ba080-b438-11e8-96c9-08c2d5d97903.jpg)
 
 
 
