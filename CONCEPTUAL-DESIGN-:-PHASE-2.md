@@ -3,9 +3,12 @@
 
 * ## OBJECTIVES 
 
-1)Safety 
-2)Portability
-3)Easy To use
+1)Safety.
+ 
+2)Portability.
+
+3)Easy to use.
+
 4)Aesthetics
 
 * ## WEIGHTAGE
