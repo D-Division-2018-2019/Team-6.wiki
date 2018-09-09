@@ -56,15 +56,29 @@ Plug in the charge| Start charging|
 ----|Indicate the charge|
 ----| Indicate the full charge|
 
-## Glass box
+## GLASS BOX
 
 ![screenshot 16](https://user-images.githubusercontent.com/42494834/45261466-c8771280-b420-11e8-83f2-c6c2ab80de21.png)
 
 
-## Mean table
+## MEAN TABLE
 
 
 ![screenshot 16](https://user-images.githubusercontent.com/42492320/45251658-660e0b80-b367-11e8-87b4-a6d95a9c34a9.png)
+
+
+
+## CONCEPT DESIGNS
+
+
+* ### Concept 1
+
+![1](https://user-images.githubusercontent.com/42380787/45262049-47be1380-b42c-11e8-8d0d-68686df6c472.jpg)
+
+
+
+
+
 
 
 
