@@ -64,7 +64,7 @@ Design 2 - The hexapod leg can be folded. Hence it is easily portable.
 Design 3 - Both the models are similar in the structure, which wont make much difference in portability.
 
 
-                ### Easy to Use
+                  ### Easy to Use
 
 Design 1 -Both are controlled by joy stick.Hence there is no difference.
 
