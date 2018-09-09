@@ -58,7 +58,8 @@ Plug in the charge| Start charging|
 
 ## Glass box
 
-![screenshot 14](https://user-images.githubusercontent.com/42494834/45249318-49a8a980-b33c-11e8-90ca-6bbe19836205.png)
+![screenshot 16](https://user-images.githubusercontent.com/42494834/45261466-c8771280-b420-11e8-83f2-c6c2ab80de21.png)
+
 
 ## Mean table
 
