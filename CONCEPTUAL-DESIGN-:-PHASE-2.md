@@ -3,8 +3,8 @@
 
 * ## OBJECTIVES 
 
-1) Safety 
-2) Portability
+1)Safety 
+2)Portability
 3)Easy To use
 4)Aesthetics
 
@@ -61,6 +61,21 @@ Design 2 - The hexapod leg can be folded. Hence it is easily portable.
 Design 3 - Both the models are similar in the structure, which wont make much difference in portability.
 
 
+                ### Easy to Use
 
+Design 1 -Both are controlled by joy stick.Hence there is no difference.
+
+Design 2 -Both are controlled by joy stick.Hence there is no difference.
+
+Design 3 -Both are controlled by joy stick.Hence there is no difference.
+
+
+                ### Aesthetics
+
+Design 1 -As complex structures looks more attractive for children of age 10-14 years,so conveyor belt is better.
+
+Design 2 -Hexapod is more attractive towards child than wheels.
+
+Design 3 -C shaped wheels looks more attractive for child.
 
 
