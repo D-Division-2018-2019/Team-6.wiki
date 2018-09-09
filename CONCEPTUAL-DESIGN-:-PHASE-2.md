@@ -42,6 +42,23 @@ Aesthetics |3|
 
 ![img_20180909_120854](https://user-images.githubusercontent.com/42380787/45262799-b060bc80-b43b-11e8-83de-fda14c54df2a.jpg)
 
+## Justification
+
+                    ### Safety
+
+Design 1 - Because of presence of two foam wheels, the impact will be more and hence not safe
+
+Design 2 - Because of presence of spring, the total impact on the ball will be more
+
+Design 3 -  Because of presence of blower, the impact force on the ball will be very high. Hence it is not safe for the child.
+
+                 ### Portability
+
+Design 1 - Because of presence of elongated tube in the datum, the cuboidal storage makes it easily portable.
+
+Design 2 - The hexapod leg can be folded. Hence it is easily portable.
+
+Design 3 - Both the models are similar in the structure, which wont make much difference in portability.
 
 
 
