@@ -47,6 +47,16 @@ Aesthetics |3|
 ![img_20180909_120935](https://user-images.githubusercontent.com/42380787/45262789-7e4f5a80-b43b-11e8-810c-bb52c5e006fb.jpg)
 
 
+* Uses Metal hexapod for moving in 
+  rough surface (terrain movable)
+* Helical pipe is used for storing 
+  TT balls
+* Geneva wheel mechanism is used 
+  for taking 1 ball at a time.
+* Snail drop cam mechanism with 
+  spring is used for launching the 
+  TT Balls
+
 
  ### DESIGN 3
 
