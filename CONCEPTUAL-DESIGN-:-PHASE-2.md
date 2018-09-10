@@ -77,7 +77,18 @@ Aesthetics |3|
 ![img_20180909_120854](https://user-images.githubusercontent.com/42380787/45262799-b060bc80-b43b-11e8-83de-fda14c54df2a.jpg)
 
 
-* For moving the toy traked  
+* For moving the toy traked wheels 
+  are used
+* The balls are stored in a 
+ cuboidal box.
+* For accepting the ball Slider CAM 
+  Mechanism is used.
+* For taking 1 ball at a time 
+  paddle wheel mechanism is used.
+* For launching the ball wheel 
+  roller mechanism is used
+
+
 
 * ## PUGH CHART
 
