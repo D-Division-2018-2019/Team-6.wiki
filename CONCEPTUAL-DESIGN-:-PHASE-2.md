@@ -29,6 +29,18 @@ Aesthetics |3|
 ![img_20180909_134748](https://user-images.githubusercontent.com/42380787/45262773-2d3f6680-b43b-11e8-9c4a-8f6ce30b15c8.jpg)
 
 
+* Uses general wheels for moving.
+* For launching the balls foam 
+  wheels mechanism is used.
+* The TT Balls are stored in the 
+  cylinderical container.
+* One ball is taken at a time from 
+  the container by using lift 
+  mechanism which is achieved by 
+  using pear shaped cam mechanism.
+
+
+
  ### DESIGN 2
 
 
