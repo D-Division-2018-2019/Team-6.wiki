@@ -63,9 +63,21 @@ Aesthetics |3|
 ![img_20180909_120919](https://user-images.githubusercontent.com/42380787/45262791-84ddd200-b43b-11e8-9dfa-970544499424.jpg)
 
 
+* Uses C Shaped wheels for moving.
+* The funnel shaped container is 
+  used for storing the balls.
+* For taking 1 ball at a time 3 
+  link CAM mechanism is used.
+* For launching the ball blower 
+  mechanism is used.
+
+
  ### DESIGN 4
 
 ![img_20180909_120854](https://user-images.githubusercontent.com/42380787/45262799-b060bc80-b43b-11e8-83de-fda14c54df2a.jpg)
+
+
+* For moving the toy traked  
 
 * ## PUGH CHART
 
