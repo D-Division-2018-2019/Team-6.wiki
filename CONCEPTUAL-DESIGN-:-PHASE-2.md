@@ -45,9 +45,21 @@ Aesthetics |3|
 
 ![img_20180909_120854](https://user-images.githubusercontent.com/42380787/45262799-b060bc80-b43b-11e8-83de-fda14c54df2a.jpg)
 
+## PUGH chart
+
+OBJECTIVE|DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3| DESIGN IDEA 4 |
+---------|----------------|-----------|--------------|---------------|
+Safety |-|-|--|Datum|
+Portability|++|+|0|Datum|
+Easy to use|0|0|0|Datum|
+Aesthetics|-|++|+|Datum|
+(+ve )|14|10|3|0|
+( -ve )|13|11|20|0|
+Total|1|-1|-17|0|
+
 ## Justification
 
-                    ### Safety
+### Safety
 
 Design 1 - Because of presence of two foam wheels, the impact will be more and hence not safe
 
@@ -56,7 +68,7 @@ Design 2 - Because of presence of spring, the total impact on the ball will be m
 Design 3 -  Because of presence of blower, the impact force on the ball will be very high. Hence it is not safe for the 
            child.
 
-                 ### Portability
+### Portability
 
 Design 1 - Because of presence of elongated tube in the datum, the cuboidal storage makes it easily portable.
 
@@ -65,20 +77,20 @@ Design 2 - The hexapod leg can be folded. Hence it is easily portable.
 Design 3 - Both the models are similar in the structure, which wont make much difference in portability.
 
 
-                  ### Easy to Use
+### Easy to Use
 
 Design 1 -Both are controlled by joy stick.Hence there is no difference.
 
-Design 2 -Both are controlled by joy stick.Hence there is no difference.
+Design 2 -Both are controlled by joy stick. Hence there is no difference.
 
 Design 3 -Both are controlled by joy stick.Hence there is no difference.
 
 
-                ### Aesthetics
+### Aesthetics
 
 Design 1 -As complex structures looks more attractive for children of age 10-14 years,so conveyor belt is better.
 
-Design 2 -Hexapod is more attractive towards child than wheels.
+Design 2 -Hexapod is more attractive towards child than wheels
 
 Design 3 -C shaped wheels looks more attractive for child.
 
