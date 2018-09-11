@@ -60,14 +60,15 @@ Aesthetics |3|
 
  ### DESIGN 3
 
-![img_20180909_120919](https://user-images.githubusercontent.com/42380787/45262791-84ddd200-b43b-11e8-9dfa-970544499424.jpg)
+![img_20180911_200529](https://user-images.githubusercontent.com/42380787/45367205-5cea9c00-b5fe-11e8-93cb-43434cb4bc38.jpg)
 
 
 * Uses C Shaped wheels for moving.
 * The funnel shaped container is 
   used for storing the balls.
-* For taking 1 ball at a time 3 
-  link CAM mechanism is used.
+* For taking 1 ball at a time 
+  paddle wheels with dc geared 
+  motor is used.
 * For launching the ball blower 
   mechanism is used.
 
