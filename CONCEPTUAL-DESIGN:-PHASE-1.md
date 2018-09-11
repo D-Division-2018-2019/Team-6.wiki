@@ -88,7 +88,7 @@ Plug in the charge| Start charging|
 
 * ### Concept 3
 
-![img_20180909_120919](https://user-images.githubusercontent.com/42380787/45262130-5279a800-b42e-11e8-937f-575e6b2f7e1f.jpg)
+![img_20180911_200529](https://user-images.githubusercontent.com/42380787/45367205-5cea9c00-b5fe-11e8-93cb-43434cb4bc38.jpg)
 
 
 
