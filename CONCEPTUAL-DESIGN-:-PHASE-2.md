@@ -111,24 +111,24 @@ Design 1 - Because of presence of two foam wheels, the impact will be more and h
 
 Design 2 - Because of presence of spring, the total impact on the ball will be more
 
-Design 3 -  There is presence of blower. it will be having its own protection and also the tank will coverit 
+Design 3 -  There is presence of blower. it will be having its own protection and also the tank will cover it, so there is less or no chance that it causes damage.
 
 ### Portability
 
-Design 1 - Because of presence of elongated tube in the datum, the cuboidal storage makes it easily portable.
+Design 1 - The storage box is attached to the system. Hence the size of the toy will become smaller.
 
-Design 2 - The hexapod leg can be folded. Hence it is easily portable.
+Design 2 - Because of presence of hexapod the chasis should be strong enough hence usually made of steel. And also      helical storage adds the weight.
 
-Design 3 - Both the models are similar in the structure, which wont make much difference in portability.
+Design 3 - Due to the presence of blower it will it will be heavier.
 
 
-### Easy to Use
+### Battery size
 
-Design 1 -Both are controlled by joy stick.Hence there is no difference.
+Design 1 - The battery needed is 4.5 AH of 12v (that of datum is 5.4 AH of 12v)
 
-Design 2 -Both are controlled by joy stick. Hence there is no difference.
+Design 2 - The battery needed is 3.6 AH of 12v. 
 
-Design 3 -Both are controlled by joy stick.Hence there is no difference.
+Design 3 - The battery needed is 3.6 AH pf 12v.  
 
 
 ### Aesthetics
