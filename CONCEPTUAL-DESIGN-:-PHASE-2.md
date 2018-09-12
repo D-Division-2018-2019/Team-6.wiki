@@ -95,13 +95,13 @@ Aesthetics |3|
 
 OBJECTIVE|DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3| DESIGN IDEA 4 |
 ---------|----------------|-----------|--------------|---------------|
-Safety |-|-|--|Datum|
-Portability|++|+|0|Datum|
-Easy to use|0|0|0|Datum|
-Aesthetics|-|++|+|Datum|
-(+ve )|14|10|3|0|
-( -ve )|13|11|20|0|
-Total|1|-1|-17|0|
+Safety |-|+|+|Datum|
+Portability|++|--|-|Datum|
+Battery sizing|+|++|++|Datum|
+Aesthetics|-|++|++|Datum|
+(+ve )|19|26|26|0|
+( -ve )|13|14|7|0|
+Total|6|12|19|0|
 
 * ## JUSTIFICATION 
 
