@@ -7,7 +7,7 @@
  
 2)Portability.
 
-3)Easy to use.
+3) Battery sizing.
 
 4)Aesthetics
 
