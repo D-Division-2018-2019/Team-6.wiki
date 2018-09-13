@@ -17,7 +17,7 @@ Objectives| weightage |
 ----------|-----------|
  Safety |10|
 Portability |7|
-Easy To use |5|
+Battery sizing|5|
 Aesthetics |3|
 
 * ## CONCEPTUAL DESIGN
