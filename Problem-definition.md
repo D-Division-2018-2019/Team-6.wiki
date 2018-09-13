@@ -56,7 +56,7 @@ c. Toy must be child friendly.
 |------|----------|
 |1|Safety|
 |2|Portability|
-|3|Easy to use|
+|3|Battery size|
 |4|Aesthetics|
 
 ### version 1.1  Basic defnition
@@ -65,11 +65,11 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 
 ## 1.2 Pair wise copmarison chart (PCC)
 
-|Objectives|Safety|Portability|Easy to use|Aesthetics|Score|
+|Objectives|Safety|Portability|Battery size|Aesthetics|Score|
 |----------|------|-----------|----------------|-------------|-----|
 |Safety|***|1|1|1|3|
 |Portabilty|0|***|1|1|2|
-|Easy to use|0|0|***|1|1|
+|Battery size|0|0|***|1|1|
 |Aesthetics|0|0|0|***|0|
 
 ### 1.2 Identify the constraints
