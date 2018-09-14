@@ -107,37 +107,37 @@ Total|6|12|19|0|
 
 ### Safety
 
-Design 1 - Because of presence of two foam wheels, the impact will be more and hence not safe
-
-Design 2 - Because of presence of spring, the total impact on the ball will be more
-
-Design 3 -  There is presence of blower. it will be having its own protection and also the tank will cover it, so there is less or no chance that it causes damage.
+|Design number|Score|Justification|
+|-------------|-----|-------------|
+|Design 1|-| Because of presence of two foam wheels, the impact will be more and hence not safe|
+|Design 2|+| Because of presence of spring, the total impact on the ball will be more|
+|Design 3|+| There is presence of blower. it will be having its own protection and also the tank will cover it, so there is less or no chance that it causes damage.|
 
 ### Portability
 
-Design 1 - The storage box is attached to the system. Hence the size of the toy will become smaller.
-
-Design 2 - Because of presence of hexapod the chasis should be strong enough hence usually made of steel. And also      helical storage adds the weight.
-
-Design 3 - Due to the presence of blower it will it will be heavier.
+|Design number|Score|Justification|
+|-------------|-----|-------------|
+|Design 1|++| The storage box is attached to the system. Hence the size of the toy will become smaller.|
+|Design 2|--| Because of presence of hexapod the chasis should be strong enough hence usually made of steel. And also      helical storage adds the weight.|
+|Design 3|-| Due to the presence of blower it will it will be heavier.|
 
 
 ### Battery size
 
-Design 1 - The battery needed is 4.5 AH of 12v (that of datum is 5.4 AH of 12v)
-
-Design 2 - The battery needed is 3.6 AH of 12v. 
-
-Design 3 - The battery needed is 3.6 AH pf 12v.  
+|Design number|Score|Justification|
+|-------------|-----|-------------|
+|Design 1|+| The battery needed is 4.5 AH of 12v (that of datum is 5.4 AH of 12v)|
+|Design 2|++| The battery needed is 3.6 AH of 12v.|
+|esign 3|++|The battery needed is 3.6 AH pf 12v.|  
 
 
 ### Aesthetics
 
-Design 1 -As complex structures looks more attractive for children of age 10-14 years,so conveyor belt is better.
-
-Design 2 -Hexapod is more attractive towards child than wheels
-
-Design 3 -C shaped wheels looks more attractive for child.
+|Design number|Score|Justification|
+|-------------|-----|-------------|
+|Design 1|-| As complex structures looks more attractive for children of age 10-14 years,so conveyor belt is better.|
+|Design 2|++| Hexapod is more attractive towards child than wheels.|
+|Design 3|++| C shaped wheels looks more attractive for child.|
 
 * ## CLUSTERING OF SUB SYSTEM
 
@@ -146,7 +146,7 @@ Design 3 -C shaped wheels looks more attractive for child.
 
 
 
-JOYSTICK UNIT|  |LAUNCHING UNIT|POWER SUPPLY UNIT |LOCOMOTORY UNIT|
+|JOYSTICK UNIT|  |LAUNCHING UNIT|POWER SUPPLY UNIT |LOCOMOTORY UNIT|
 |------------|--|--------------|------------------|---------------|
 | | MATERIAL |0|0|0|
 | |DATA|1|1|1|
@@ -160,3 +160,19 @@ JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between j
 JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commanded to move.
 
 
+|LAUNCHING UNIT|  |JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTORY UNIT|
+|--------------|---------------|------------------|----------------|
+| |MATERIAL|0|0|0|
+| |DATA|1|0|0|
+| |ENERGY|0|1|1|
+| |SPATIAL|0|1|1|
+
+### JUSTIFICATION
+
+LAUNCHING UNIT TO JOYSTICK UNIT (DATA) - Joystick commands the launching unit to launch. Hence there is data floow.
+
+LAUNCHING UNIT TO POWER SUPPLY UNIT (ENERGY) - Launching unit draws power (energy) from the power supply unit to launch.
+
+LAUNCHING UNIT TO POWER SUPPLY UNIT (SPATIAL) - Power supply unit and the launching unit are fixed besides.
+
+LAUNCHING UNIT TO LOCOMOTORY UNIT (SPATIAL) - Locomotory unit and the launching unit are fixed besides. 
