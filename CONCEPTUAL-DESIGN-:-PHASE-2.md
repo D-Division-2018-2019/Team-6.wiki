@@ -147,10 +147,10 @@ Total|6|12|19|0|
 
 ## SUB SYSTEMS LIST
 
-1)Launching unit                                                                                                            
- 2)Power supply unit
-  3)Joystick unit 
-   4)Locomotary Unit
+1)Joystick unit                                                                                                            
+2)Launching  unit                                                                                                  
+3)Power supply unit                                                                                                     
+4)Locomotary Unit                                                                                                      
 
 
 
@@ -197,10 +197,10 @@ LAUNCHING UNIT TO LOCOMOTARY UNIT (SPATIAL) - Locomotary unit and the launching 
 
 |POWER SUPPLY|   |LAUNCHING UNIT| JOYSTICK UNIT| LOCOMOTARY UNIT|
 |------------|---|--------------|--------------|----------------|
-|            |MATERIAL|0|0|0|
-|            |DATA|0|1|0|
-|            |ENERGY|1|0|1|
-|            |SPATIAL ARRANGEMENT|0|0|0|
+| |MATERIAL|0|0|0|
+| |DATA|0|1|0|
+| |ENERGY|1|0|1|
+| |SPATIAL ARRANGEMENT|0|0|0|
 
 ### JUSTIFICATION
 
@@ -218,10 +218,10 @@ POWER SUPPLY TO LOCOMOTARY UNIT(ENERGY) - The power supply unit supplies the pow
 
 |LOCOMOTARY UNIT|   |LAUNCHING UNIT| JOYSTICK UNIT| POWER SUPPLY UNIT|
 |---------------|---|--------------|---------------|-----------------|
-|               |MATERIAL|0|0|0|
-|               |DATA|0|1|0|
-|               |ENERGY|0|0|1|
-|               |SPATIAL ARRANGEMENT|1|0|1|
+| |MATERIAL|0|0|0|
+| |DATA|0|1|0|
+| |ENERGY|0|0|1|
+| |SPATIAL ARRANGEMENT|1|0|1|
 
 
 ### JUSTIFICATION
