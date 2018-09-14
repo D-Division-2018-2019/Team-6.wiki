@@ -139,4 +139,8 @@ Design 2 -Hexapod is more attractive towards child than wheels
 
 Design 3 -C shaped wheels looks more attractive for child.
 
+* ## CLUSTERING OF SUB SYSTEM
+
+
+![screenshot 20](https://user-images.githubusercontent.com/42494834/45549039-f951b000-b843-11e8-86a2-3e8665c76453.png)
 
