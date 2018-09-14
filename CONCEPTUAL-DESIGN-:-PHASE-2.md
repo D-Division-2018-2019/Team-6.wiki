@@ -161,7 +161,7 @@ JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joy
 
 
 |LAUNCHING UNIT| |JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTORY UNIT|
-|--------------|---------------|------------------|----------------|
+|--------------|-|---------------|------------------|----------------|
 |-- |MATERIAL|0|0|0|
 |-- |DATA|1|0|0|
 |-- |ENERGY|0|1|1|
