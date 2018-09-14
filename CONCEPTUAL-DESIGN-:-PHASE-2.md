@@ -160,7 +160,7 @@ JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between j
 JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commanded to move.
 
 
-|LAUNCHING UNIT| |JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTORY UNIT|
+|LAUNCHING UNIT| |JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTARY UNIT|
 |--------------|-|---------------|------------------|----------------|
 |-- |MATERIAL|0|0|0|
 |-- |DATA|1|0|0|
@@ -175,4 +175,4 @@ LAUNCHING UNIT TO POWER SUPPLY UNIT (ENERGY) - Launching unit draws power (energ
 
 LAUNCHING UNIT TO POWER SUPPLY UNIT (SPATIAL) - Power supply unit and the launching unit are fixed besides.
 
-LAUNCHING UNIT TO LOCOMOTORY UNIT (SPATIAL) - Locomotory unit and the launching unit are fixed besides. 
+LAUNCHING UNIT TO LOCOMOTARY UNIT (SPATIAL) - Locomotary unit and the launching unit are fixed besides.
