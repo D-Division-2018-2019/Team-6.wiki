@@ -144,3 +144,19 @@ Design 3 -C shaped wheels looks more attractive for child.
 
 ![screenshot 20](https://user-images.githubusercontent.com/42494834/45549039-f951b000-b843-11e8-86a2-3e8665c76453.png)
 
+
+
+JOYSTICK UNIT|  |LAUNCHING UNIT|POWER SUPPLY UNIT |LOCOMOTORY UNIT|
+|------------|--|--------------|------------------|---------------|
+| | MATERIAL |0|0|0|
+| |DATA|1|1|1|
+| |ENERGY|0|0|0|
+| |SPATIAL|0|0|0|
+
+### JUSTIFICATION
+
+JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between joystick unit and power supply unit  when the joy stick unit is commanded to do so.
+
+JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commanded to move.
+
+
