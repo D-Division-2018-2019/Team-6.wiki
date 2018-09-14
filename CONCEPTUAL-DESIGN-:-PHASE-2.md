@@ -160,12 +160,12 @@ JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between j
 JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commanded to move.
 
 
-|LAUNCHING UNIT|  |JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTORY UNIT|
+|LAUNCHING UNIT|JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTORY UNIT|
 |--------------|---------------|------------------|----------------|
-| |MATERIAL|0|0|0|
-| |DATA|1|0|0|
-| |ENERGY|0|1|1|
-| |SPATIAL|0|1|1|
+|-- |MATERIAL|0|0|0|
+|-- |DATA|1|0|0|
+|-- |ENERGY|0|1|1|
+|-- |SPATIAL|0|1|1|
 
 ### JUSTIFICATION
 
