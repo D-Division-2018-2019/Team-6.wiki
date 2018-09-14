@@ -147,10 +147,15 @@ Total|6|12|19|0|
 
 ## SUB SYSTEMS LIST
 
-1)Launching unit 
-2)Power supply unit
-3)Joystick unit 
-4)Locomotary Unit
+1)Launching unit                                                                                                            
+ 2)Power supply unit
+  3)Joystick unit 
+   4)Locomotary Unit
+
+
+
+## INTERACTIONS BETWEEN THE SUBSYSTEMS
+
 
 ### 1) JOYSTICK UNIT
 
