@@ -145,13 +145,22 @@ Total|6|12|19|0|
 ![screenshot 20](https://user-images.githubusercontent.com/42494834/45549039-f951b000-b843-11e8-86a2-3e8665c76453.png)
 
 
+## SUB SYSTEMS LIST
+
+1)Launching unit 
+2)Power supply unit
+3)Joystick unit 
+4)Locomotary Unit
+
+### 1) JOYSTICK UNIT
+
 
 |JOYSTICK UNIT|  |LAUNCHING UNIT|POWER SUPPLY UNIT |LOCOMOTORY UNIT|
 |------------|--|--------------|------------------|---------------|
 | | MATERIAL |0|0|0|
 | |DATA|1|1|1|
 | |ENERGY|0|0|0|
-| |SPATIAL|0|0|0|
+| |SPATIAL ARRANGEMENT|0|0|0|
 
 ### JUSTIFICATION
 
@@ -159,13 +168,14 @@ JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between j
 
 JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commanded to move.
 
+### 2) LAUNCHING UNIT 
 
 |LAUNCHING UNIT| |JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTARY UNIT|
 |--------------|-|---------------|------------------|----------------|
-|-- |MATERIAL|0|0|0|
-|-- |DATA|1|0|0|
-|-- |ENERGY|0|1|1|
-|-- |SPATIAL|0|1|1|
+| |MATERIAL|0|0|0|
+| |DATA|1|0|0|
+| |ENERGY|0|1|1|
+| |SPATIAL ARRANGEMENT|0|1|1|
 
 ### JUSTIFICATION
 
@@ -177,6 +187,48 @@ LAUNCHING UNIT TO POWER SUPPLY UNIT (SPATIAL) - Power supply unit and the launch
 
 LAUNCHING UNIT TO LOCOMOTARY UNIT (SPATIAL) - Locomotary unit and the launching unit are fixed besides.
 
-   
 
+### 3) POWER SUPPLY UNIT
+
+|POWER SUPPLY|   |LAUNCHING UNIT| JOYSTICK UNIT| LOCOMOTARY UNIT|
+|------------|---|--------------|--------------|----------------|
+|            |MATERIAL|0|0|0|
+|            |DATA|0|1|0|
+|            |ENERGY|1|0|1|
+|            |SPATIAL ARRANGEMENT|0|0|0|
+
+### JUSTIFICATION
+
+POWER SUPPLY UNIT TO JOYSTICK UNIT (DATA) - Command the system to move and launch the balls is done by joystick using the 
+                                            power supply.
+
+POWER SUPPLY UNIT TO LAUNCHING UNIT(ENERGY) - Power supply unit supplies the power to the launching unit to launch the TT 
+                                              balls.
+
+POWER SUPPLY TO LOCOMOTARY UNIT(ENERGY) - The power supply unit supplies the power to the locomotary unit to move the toy.
+
+
+### 4) LOCOMOTARY UNIT
+
+
+|LOCOMOTARY UNIT|   |LAUNCHING UNIT| JOYSTICK UNIT| POWER SUPPLY UNIT|
+|---------------|---|--------------|---------------|-----------------|
+|               |MATERIAL|0|0|0|
+|               |DATA|0|1|0|
+|               |ENERGY|0|0|1|
+|               |SPATIAL ARRANGEMENT|1|0|1|
+
+
+### JUSTIFICATION
+
+LOCOMOTARY UNIT TO JOYSTICK UNIT(DATA) - Command the system to move by joystick.
+
+LOCOMOTARY TO POWER SUPPLY UNIT (ENERGY) - Power supply unit supplies power to locomotary unit for moving.
+
+LOCOMOTARY UNIT TO LAUNCHING UNIT (SPATIAL ARRANGEMENT) - As launching unit is placed above the locomotary unit.
+
+LOCOMOTARY UNIT TO POWER SUPPLY UNIT(SPATIAL ARRANGEMENT) - As power supply unit(battery) is placed in the system.
+
+
+                                        
 
