@@ -169,9 +169,11 @@ Total|6|12|19|0|
 
 ### JUSTIFICATION
 
-JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between joystick unit and power supply unit  when the joy stick unit is commanded to do so.
+JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between joystick unit and power supply unit  when the joy stick unit is commands to do so.
 
-JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commanded to move.
+JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commands to move.
+
+JOYSTICK UNIT TO LAUNCHING UNIT (DATA) -  Data transfer take place between joystick unit and launching  unit  when the joy stick unit is commands to move.
 
 ### 2) LAUNCHING UNIT 
 
