@@ -6,7 +6,7 @@
 
 ## Bill of Material
 
-![screenshot 26](https://user-images.githubusercontent.com/42494834/47660622-6be0da00-dbbd-11e8-90c1-12fc3fb98ae1.png)
+![screenshot 40](https://user-images.githubusercontent.com/42494834/48296885-c08c2b00-e4c2-11e8-9d2a-5fbc017abfb5.png)
 
 ## Circuit Diagram
 
