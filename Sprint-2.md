@@ -11,5 +11,5 @@
 ## Circuit Diagram
 
 
-![screenshot 54](https://user-images.githubusercontent.com/42380787/47656860-fa515d80-dbb5-11e8-902d-b62aa343f5c0.png)
+![screenshot 110](https://user-images.githubusercontent.com/42495197/48296806-5e7ef600-e4c1-11e8-9fdb-94236f49d0cf.png)
 
