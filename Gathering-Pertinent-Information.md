@@ -263,6 +263,16 @@ Hardware Connections
 As we know that Vcc and Gnd of the module goes to Vcc and Gnd of Arduino.The TXD pin goes to RXD pin of Arduino and RXD pin goes to TXD pin of Arduino i.e(digital pin 0 and 1).The user can use the on board Led.But here,Led is connected to digital pin 12 externally for betterment of the process.[[38]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05)
 
 
+* ### Acrylic Sheet
+Cast acrylic sheet is a material with unique physical properties and performance characteristics. It weighs half as much as the finest optical glass, yet is equal to it in clarity and is up to 17 times more impact resistant. Cast acrylic sheet is made in over 250 colors, in thicknesses from .030" to 4.25' and can transmit ultraviolet light or filter it out, as required. Aircraft manufacturers use Cast Acrylic sheet in jets and helicopters. Because of its light and energy transmission properties architects find Cast acrylic sheet ideal for skylights, sun screens, fascia panels and dome structures.
+Expansion and Contraction:
+Cast acrylic sheet responds to temperature changes by expanding or contracting at a far greater rate than glass 
+Flexibility:
+Cast acrylic sheet is much more flexible than glass or many other building materials. When using large sheets for windows, it is important that rabbets or channels be deep enough to provide support against high winds.
+
+
+![screenshot 65](https://user-images.githubusercontent.com/42380787/49071746-ab4e2500-f254-11e8-8332-9d6190a83a40.png)
+                        
 
 
 
