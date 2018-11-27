@@ -292,7 +292,10 @@ A hinge is a mechanical bearing that connects two solid objects, typically allow
 
 ![screenshot 67](https://user-images.githubusercontent.com/42380787/49074709-4518d080-f25b-11e8-8979-d1d2d1def253.png)
 
-
+  
+* ### Aluminium Channels
+Aluminium Channels can be used as capping, edge protection and as sliding tracks. Aluminium channels are more rigid than the plastic channels which Tube way also supply, but the colour and size range of plastic channels is more extensive.
+Aluminium can be cut, drilled and fitted easily, and used with self adhesive tape. The channels have parallel walls and square edges, in a milled satin finish.
 
 
 
