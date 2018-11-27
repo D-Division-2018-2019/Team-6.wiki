@@ -298,6 +298,7 @@ Aluminium Channels can be used as capping, edge protection and as sliding tracks
 Aluminium can be cut, drilled and fitted easily, and used with self adhesive tape. The channels have parallel walls and square edges, in a milled satin finish.
 
 
+![image](https://user-images.githubusercontent.com/42380787/49075059-0df6ef00-f25c-11e8-9d80-0a5b3a85df9c.png)
 
 
 
