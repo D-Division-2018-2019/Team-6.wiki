@@ -285,6 +285,15 @@ EVA foam materials are of closed cell foam structure. They have lots of excellen
                         
 
 
+* ### Hinge
+
+A hinge is a mechanical bearing that connects two solid objects, typically allowing only a limited angle of rotation between them. Two objects connected by an ideal hinge rotate relative to each other about a fixed axis of rotation: all other translations or rotations being prevented, and thus a hinge has one degree of freedom. Hinges may be made of flexible material or of moving components. In biology, many joints function as hinges like the elbow joint
+
+
+![screenshot 67](https://user-images.githubusercontent.com/42380787/49074709-4518d080-f25b-11e8-8979-d1d2d1def253.png)
+
+
+
 
 
 
