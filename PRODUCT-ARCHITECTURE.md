@@ -6,7 +6,7 @@
 
 ## SUB SYSTEMS LIST
 
-1)Joystick unit                                                                                                            
+1)Controlling unit                                                                                                            
 2)Launching  unit                                                                                                  
 3)Power supply unit                                                                                                     
 4)Locomotary Unit                                                                                                      
