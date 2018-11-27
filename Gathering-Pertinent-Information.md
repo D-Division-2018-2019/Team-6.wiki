@@ -76,31 +76,16 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 ------|---------------------|--------------------------------------|-----|
 1|Arduino UNO|AVR ATmega328 microcontroller|https://www.quora.com/What-is-the-working-principle-of-Arduino-Uno|
 2|H-bridge|allow DC motors to run forwards or backwards|https://en.wikipedia.org/wiki/H_bridge|
-3|Rechargeable battery of 700mAh 4.8V|electrochemistry|https://en.wikipedia.org/wiki/Rechargeable_battery|
-4|PCB with solder|---|---|
-5|ABS plastic|---|---|
-6|M3 and M4 nuts and bolts|---|---|
-7|PVC pipes|---|---|
-8|TT balls|---|---|
-9|Wheels 3d lights|---|---|
-10|Radium sticker|---|---|
-11|LED Lights| Semiconductors-pn junction diode|---|
-12|Modulo Joystick|conversion of physical movement into a digital signal|http://www.thegeekcity.com/how_do_joysticks_work/|
-13|Jumper wires|---|---|
-14|Resistor 221ohms|Ohm's Law|---|
-15|Arduino IDE| C-programming and coding|---|
-16|centrifugal Fan|uses the centrifugal power supplied from the rotation of impellers to increase the kinetic energy of air/gases| https://en.wikipedia.org/wiki/Centrifugal_fan|
-17|Relay Module| electromagnetic induction|=--|
-18|PIR Sensor| All objects with a temperature above absolute zero emit heat energy in the form of radiation| https://en.wikipedia.org/wiki/Passive_infrared_sensor|
-19|IR sensor|---|---|
-20|Stepper Motor|converts digital pulses into mechanical shaft rotations|https://www.circuitspecialists.com/stepper-motor|
-21|Geneva Wheel| "Maltese cross mechanism"| https://en.wikipedia.org/wiki/Geneva_drive|
-22|DC Geared Motor| electromagnetic induction|---|
-23|Servo Motor|  closed-loop servomechanism| https://en.wikipedia.org/wiki/Servomotor|
-24|HC-05 Bluetooth Module|---|---|
-25|ESP8266 Wifi Module|---|---|
-26|Limit Switch| solenoid| https://en.wikipedia.org/wiki/Limit_switch|
-
+3|Rechargeable battery of 1.3Ah 12V|electrochemistry|https://en.wikipedia.org/wiki/Rechargeable_battery|
+4|M3 and M4 nuts and bolts|---|---|
+5|PVC pipes|---|---|
+6|TT balls|---|---|
+7|Wheels|---|---|
+8|Jumper wires|---|---|
+9|Arduino IDE| C-programming and coding|---|
+10|Relay Module| electromagnetic induction|---|
+11|DC Geared Motor| electromagnetic induction|---|
+12|HC-05 Bluetooth Module|---|---|
 
 ### Cost Estimation:
 
@@ -108,31 +93,14 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 ------|---------------------|------------|------------|
 1|Arduino UNO|700|550|
-2|H-bridge|350|250|
-3|Reachargeble battery of 700mAh 4.8V|1225|650|
-4|PCB with solder|1580|980|
-5|ABS plastic|250|170|
-6|M3 and M4 nut and bolts|200|150|
-7|PVC pipes|400|500|
-8|TT balls|180|150|
-9|Wheels 3D light|725|600|
-10|Radium sticker|425|195|
-11|LED lights|150|100|
-12|Modulo Joystick|300|190|
-13|Jumper wires|159|199|
-14|Resistor 221 ohms|12|10|
-15|centrifugal Fan|3000|1200|
-16|Relay Module|100|98|
-17|PIR Sensor|92|80|
-18|IR sensor|60|51|
-19|Stepper Motor|250|263|
-20|Geneva Wheel|6673|5500|
-21|DC Geared Motor|82|65|
-22|Servo Motor|733|125|
-23|HC-05 Bluetooth Module|500|419|
-24|ESP8266 Wifi Module|195|169|
-25|Limit Switch|850|555|
-
+2|Reachargeble battery of 1.3Ah 12V|1225|650|
+3|M3 and M4 nut and bolts|200|150|
+4|PVC pipes|400|500|
+5|TT balls|180|150|
+6|Jumper wires|159|199|
+7|Relay Module|100|98|
+8|DC Geared Motor|82|65|
+9|HC-05 Bluetooth Module|500|419|
 
 ## Materials Description:
 
@@ -172,37 +140,6 @@ Length: 68.6 mm
 Width: 53.4 mm
 
 Weight: 25 g
-
-* ###  H bridge
-An H bridge is an electronic circuit that switches the polarity of a voltage applied to a load. These circuits are often used in robotics and other applications to allow DC motors to run forwards or backwards.Most DC-to-AC converters (power inverters), most AC/AC converters, the DC-to-DC push–pull converter, most motor controllers, and many other kinds of power electronics use H bridges. In particular, a bipolar stepper motor is almost invariably driven by a motor controller containing two H bridges. H bridges are available as integrated circuits, or can be built from discrete components.The term H bridge is derived from the typical graphical representation of such a circuit. An H bridge is built with four switches (solid-state or mechanical). When the switches S1 and S4 (according to the first figure) are closed (and S2 and S3 are open) a positive voltage will be applied across the motor. By opening S1 and S4 switches and closing S2 and S3 switches, this voltage is reversed, allowing reverse operation of the motor. Using the nomenclature above, the switches S1 and S2 should never be closed at the same time, as this would cause a short circuit on the input voltage source. The same applies to the switches S3 and S4. This condition is known as shoot-through.[[8]](https://en.wikipedia.org/wiki/H_bridge) 
-
-![[9]](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)
-
-H Bridge[[9]](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)
-
-* ### Print Circuit Board(PCB) 
-A printed circuit board (PCB) mechanically supports and electrically connects electronic components or electrical components using conductive tracks, pads and other features etched from one or more sheet layers of copper laminated onto and/or between sheet layers of a nonconductive substrate. Components are generally soldered onto the PCB to both electrically 
-connect and mechanically fasten them to it. Alternatives to PCBs include wire wrap and point-to-point construction, both once popular but now rarely used. PCBs can be single-sided (one copper layer), double-sided (two copper layers on both sides of one substrate layer), or multi-layer (outer and inner layers of copper, alternating with layers of substrate). Multi-layer PCBs allow for much higher component density, because circuit traces on the inner layers would otherwise take up surface space between components. The rise in popularity of multilayer PCBs with more than two, and especially with more than four, copper planes was concurrent with the adoption of surface mount technology.[[10]](https://en.wikipedia.org/wiki/Printed_circuit_board)
-
-![[11]](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)
-
-Print Circuit Board[[11]](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)
-
-**Circuit** **properties** **of** **the** **PCB**
-
-Each trace consists of a flat, narrow part of the copper foil that remains after etching. Its resistance, determined by its width, thickness, and length, must be sufficiently low for the current the conductor will carry. Power and ground traces may need to be wider than signal traces. In a multi-layer board one entire layer may be mostly solid copper to act as a ground plane for shielding and power return. For microwave circuits, transmission lines can be laid out in a planar form such as stripline or microstrip with carefully controlled dimensions to assure a consistent impedance. In radio-frequency and fast switching circuits the inductance and capacitance of the printed circuit board conductors become significant circuit elements, usually undesired; conversely, they can be used as a deliberate part of the circuit design, obviating the need for additional discrete components.
-
-* ###  ABS Plastic- Acrylonitrile butadiene styrene plastic
-Acrylonitrile butadiene styrene (ABS) is a common thermoplastic polymer. Its glass transition temperature is approximately 105 °C (221 °F). ABS is amorphous and therefore has no true melting point. ABS is a terpolymer made by polymerizing styrene and acrylonitrile in the presence of polybutadiene. The proportions can vary from 15 to 35% acrylonitrile, 5 to 30% butadiene and 40 to 60% styrene. The result is a long chain of polybutadiene criss-crossed with shorter chains of poly(styrene-co-acrylonitrile). The nitrile groups from neighboring chains, being polar, attract each other and bind the chains together, making ABS stronger than pure polystyrene. The styrene gives the plastic a shiny, impervious surface. The polybutadiene, a rubbery substance, provides toughness even at low temperatures. For the majority of applications, ABS can be used between −20 and 80 °C (−4 and 176 °F) as its mechanical properties vary with temperature. The properties are created by rubber toughening, where fine particles of elastomer are distributed throughout the rigid matrix.A variety of modifications can be made to improve impact resistance, toughness, and heat resistance. The impact resistance can be amplified by increasing the proportions of polybutadiene in relation to styrene and also acrylonitrile, although this causes changes in other properties. Impact resistance does not fall off rapidly at lower temperatures. ABS can be recycled.[[12]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)
-
-
-* ### Joystick Module
-The joystick in the picture is nothing but two potentiometers that allow us to messure the movement of the stick in 2-D. Potentiometers are variable resistors and, in a way, they act as sensors providing us with a variable voltage depending on the rotation of the device around its shaft. The kind of program that we need to monitor the joystick has to make a polling to two of the analog pins. We can send these values back to the computer, but then we face the classic problem that the transmission over the communication port has to be made with 8bit values, while our DAC (Digital to Analog Converter - that is messuring the values from the potentiometers in the joystick) has a resolution of 10bits. In other words this means that our sensors are characterized with a value between 0 and 1024.[[13]](https://www.arduino.cc/en/Tutorial/JoyStick/) 
-
-![[14]](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg) 
-
-
-Joystick Module[[14]](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg)
 
 * ### Jumper wires
  
@@ -267,53 +204,6 @@ Contact action time: 10ms
 
 Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - ground[[20]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017))
 
-* ### PIR sensor
-
-A passive infrared sensor (PIR sensor) is an electronic sensor that measures infrared (IR) light radiating from objects in its field of view. They are most often used in PIR-based motion detectors. All objects with a temperature above absolute zero emit heat energy in the form of radiation. Usually this radiation isn't visible to the human eye because it radiates at infrared wavelengths, but it can be detected by electronic devices designed for such a purpose. The term passive in this instance refers to the fact that PIR devices do not generate or radiate energy for detection purposes. They work entirely by detecting infrared radiation emitted by or reflected from objects. They do not detect or measure "heat”. Infrared radiation enters through the front of the sensor, known as the 'sensor face'. At the core of a PIR sensor is a solid state sensor or set of sensors, made from pyroelectric materials—materials which generate energy when exposed to heat. Typically, the sensors are approximately 1/4 inch square (40 mm2), and take the form of a thin film. Materials commonly used in PIR sensors include gallium nitride (GaN), caesium nitrate (CsNO3), polyvinyl fluorides, derivatives of phenylpyridine, and cobalt phthalocyanine. The sensor is often manufactured as part of an integrated circuit. [[21]](https://en.wikipedia.org/wiki/Passive_infrared_sensor)
-
-![[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)
-
-PIR Sensors[[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)
-
-
-* ### Centrifugal Fan
-
-A centrifugal fan is a mechanical device for moving air or other gases. The terms "blower" and "squirrel cage fan", are frequently used as synonyms. These fans increase the speed and volume of an air stream with the rotating impellers. Centrifugal fans use the kinetic energy of the impellers to increase the volume of the air stream, which in turn moves them against the resistance caused by ducts, dampers and other components. Centrifugal fans displace air radially, changing the direction  of the airflow. They are sturdy, quiet, reliable, and capable of operating over a wide range of conditions. Centrifugal fans are constant displacement devices or constant volume devices, meaning that, at a constant fan speed, a centrifugal fan moves a relatively constant volume of air rather than a constant mass.
-[[23]](https://en.wikipedia.org/wiki/Centrifugal_fan)
-
-
-Main parts of a centrifugal fan are : 
-Fan housing
-Impellers
-Inlet and outlet ducts
-Drive shaft
-Drive mechanism
-
-![[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)
-
-Centrifugal fan[[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)
-
-
-* ### Computer-Aided Manufacturing mechanism
-
-A cam is a rotating or sliding piece in a mechanical linkage used especially in transforming rotary motion into linear motion. It is often a part of a rotating wheel (e.g. an eccentric wheel) or shaft (e.g. a cylinder with an irregular shape) that strikes a lever at one or more points on its circular path. The cam can be a simple tooth, as is used to deliver pulses of power to a steam hammer, for example, or an eccentric disc or other shape that produces a smooth reciprocating (back and forth) motion in the follower, which is a lever making contact with the cam. The cam can be seen as a device that rotates from circular to reciprocating (or sometimes oscillating) motion. A common example is the camshaft of an automobile, which takes the rotary motion of the engine and translates it into the reciprocating motion necessary to operate the intake and exhaust valves of the cylinders.[[25]](https://en.wikipedia.org/wiki/Cam)
-
-* ### Stepper motor
-
-A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. The stepper motor is known by its property to convert a train of input pulses (typically square wave pulses) into a precisely defined increment in the shaft position. Each pulse moves the shaft through a fixed angle. Stepper motors effectively have multiple "toothed" electromagnets arranged around a central gear-shaped piece of iron. The electromagnets are energized by an external driver circuit or a micro controller.[[26]](https://en.wikipedia.org/wiki/Stepper_motor)
-
-![[27]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)Stepper Motor[[27]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)
-
-
-* ### Geneva drive
-
-The Geneva drive or Maltese cross is a gear mechanism that translates a continuous rotation movement into intermittent rotary motion. The rotating drive wheel is usually equipped with a pin that reaches into a slot located in the other wheel (driven wheel) that advances it by one step at a time. The main wheel also has an elevated circular blocking disc that "locks" the rotating driven wheel in position between steps. One application of the Geneva drive is in film movie projectors and movie cameras, where the film is pulled through an exposure gate with periodic starts and stops. The film advances frame by frame, each frame standing still in front of the lens for a portion of the frame cycle (typically at a rate of 24 cycles per second), and rapidly accelerating, advancing, and decelerating during the rest of the cycle.[[28]](https://en.wikipedia.org/wiki/Geneva_drive)
-
-![[29]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)
-
-Geneva Wheel[[29]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)
-
-
 * ### DC Geared Motor
  A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[[30]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).
 A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. 
@@ -322,33 +212,6 @@ A simple DC motor has a stationary set of magnets in the stator and an armature 
 ![[32]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
 
 DC Geared Motor[[32]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
-
-* ### Servo Motor
-A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors .A servomotor is a closed-loop servomechanism that uses position feedback to control its motion and final position. The input to its control is a signal (either analogue or digital) representing the position commanded for the output shaft. 
-The motor is paired with some type of encoder to provide position and speed feedback. In the simplest case, only the position is measured. The measured position of the output is compared to the command position, the external input to the controller. If the output position differs from that required, an error signal is generated which then causes the motor to rotate in either direction, as needed to bring the output shaft to the appropriate position. As the positions approach, the error signal reduces to zero and the motor stops. The very simplest servomotors use position-only sensing via a potentiometer and bang-bang control of their motor; the motor always rotates at full speed (or is stopped). This type of servomotor is not widely used in industrial motion control, but it forms the basis of the simple and cheap servos used for radio-controlled models.[[33]](https://en.wikipedia.org/wiki/Servomotor)
-
-![[34]](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)
-
-Servomotor
-[[34]](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)
-
-
-* ### IR Sensors
-An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.
-The physics behind infrared sensors is governed by three laws:
-
-Planck’s radiation law: Every object at a temperature T not equal to 0 K emits radiation
- 
-Stephan Boltzmann Law: The total energy emitted at all wavelengths by a black body is related to the absolute temperature
- 
-Wein’s Displacement Law: Objects of different temperature emit spectra that peak at different wavelengths
-All objects which have a temperature greater than absolute zero (0 Kelvin) posses thermal energy and are sources of infrared radiation as a result.
-Sources of infrared radiation include blackbody radiators, tungsten lamps and silicon carbide. Infrared sensors typically use infrared lasers and LEDs with specific infrared wavelengths as sources.[[35]](https://www.azosensors.com/Article.aspx?ArticleID=339)
-
-![[36]](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)
-
-IR Sensors[[36]](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)
-
 
 * ### Bluetooth Module
 HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). 
@@ -399,57 +262,6 @@ Arduino IDE(1.0.6V)
 Hardware Connections
 As we know that Vcc and Gnd of the module goes to Vcc and Gnd of Arduino.The TXD pin goes to RXD pin of Arduino and RXD pin goes to TXD pin of Arduino i.e(digital pin 0 and 1).The user can use the on board Led.But here,Led is connected to digital pin 12 externally for betterment of the process.[[38]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05)
 
-* ### WIFI Module
-The ESP8266 is a low-cost Wi-Fi microchip with full TCP/IP stack and microcontroller capability produced by Shanghai-based Chinese manufacturer Espressif Systems. 
-Features[[39]](https://en.wikipedia.org/wiki/ESP8266)
-
-![[40]](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)
-
-WIFI Module[[40]](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)
-
-ESP-01 wireframe
-
-Processor: L106 32-bit RISC microprocessor core based on the Tensilica Xtensa Diamond Standard 106Micro running at 80 MHz
-
-Memory: 
-
-32 KiB instruction RAM
-
-32 KiB instruction cache RAM
-
-80 KiB user-data RAM
-
-16 KiB ETS system-data RAM
-
-External QSPI flash: up to 16 MiB is supported (512 KiB to 4 MiB typically included)
-
-IEEE 802.11 b/g/n Wi-Fi 
-
-Integrated TR switch, balun, LNA, power amplifier and matching network
-
-WEP or WPA/WPA2 authentication, or open networks
-
-16 GPIO pins
-
-SPI
-
-I²C (software implementation)[6]
-
-I²S interfaces with DMA (sharing pins with GPIO)
-
-UART on dedicated pins, plus a transmit-only UART can be enabled on GPIO2
-
-10-bit ADC (successive approximation ADC)
-
-
-* ### Limit Switch:
-
-In electrical engineering a limit switch is a switch operated by the motion of a machine part or presence of an object. 
-They are used for controlling machinery as part of a control system, as a safety interlocks, or to count objects passing a point. A limit switch is an electromechanical device that consists of an actuator mechanically linked to a set of contacts. When an object comes into contact with the actuator, the device operates the contacts to make or break an electrical connection. Limit switches are used in a variety of applications and environments because of their ruggedness, ease of installation, and reliability of operation. They can determine the presence or absence, passing, positioning, and end of travel of an object. They were first used to define the limit of travel of an object; hence the name "Limit Switch". [[46]](https://en.wikipedia.org/wiki/Limit_switch)
-
-![[47]](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png)
-
-limit switch[[47]](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png)
 
 
 
