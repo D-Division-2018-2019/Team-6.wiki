@@ -16,10 +16,10 @@
 ## INTERACTIONS BETWEEN THE SUBSYSTEMS
 
 
-### 1) JOYSTICK UNIT
+### 1) CONTROLLING UNIT
 
 
-|JOYSTICK UNIT|  |LAUNCHING UNIT|POWER SUPPLY UNIT |LOCOMOTORY UNIT|
+|CONTROLLING UNIT|  |LAUNCHING UNIT|POWER SUPPLY UNIT |LOCOMOTORY UNIT|
 |------------|--|--------------|------------------|---------------|
 | | MATERIAL |0|0|0|
 | |DATA|1|1|1|
@@ -28,15 +28,15 @@
 
 ### JUSTIFICATION
 
-JOYSTICK UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between joystick unit and power supply unit  when the joy stick unit is commands to do so.
+CONTROLLING UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between joystick unit and power supply unit  when the joy stick unit is commands to do so.
 
-JOYSTICK UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commands to move.
+CONTROLLING UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commands to move.
 
-JOYSTICK UNIT TO LAUNCHING UNIT (DATA) -  Data transfer take place between joystick unit and launching  unit  when the joy stick unit is commands to launch.
+CONTROLLING UNIT TO LAUNCHING UNIT (DATA) -  Data transfer take place between joystick unit and launching  unit  when the joy stick unit is commands to launch.
 
 ### 2) LAUNCHING UNIT 
 
-|LAUNCHING UNIT| |JOYSTICK UNIT| POWER SUPPLY UNIT| LOCOMOTARY UNIT|
+|LAUNCHING UNIT| |CONTROLLING UNIT| POWER SUPPLY UNIT| LOCOMOTARY UNIT|
 |--------------|-|---------------|------------------|----------------|
 | |MATERIAL|0|0|0|
 | |DATA|1|0|0|
@@ -45,7 +45,7 @@ JOYSTICK UNIT TO LAUNCHING UNIT (DATA) -  Data transfer take place between joyst
 
 ### JUSTIFICATION
 
-LAUNCHING UNIT TO JOYSTICK UNIT (DATA) - Joystick commands the launching unit to launch. Hence there is data floow.
+LAUNCHING UNIT TO CONTROLING UNIT (DATA) - Joystick commands the launching unit to launch. Hence there is data floow.
 
 LAUNCHING UNIT TO POWER SUPPLY UNIT (ENERGY) - Launching unit draws power (energy) from the power supply unit to launch.
 
@@ -56,7 +56,7 @@ LAUNCHING UNIT TO LOCOMOTARY UNIT (SPATIAL) - Locomotary unit and the launching 
 
 ### 3) POWER SUPPLY UNIT
 
-|POWER SUPPLY|   |LAUNCHING UNIT| JOYSTICK UNIT| LOCOMOTARY UNIT|
+|POWER SUPPLY|   |LAUNCHING UNIT| CONTROLLING UNIT| LOCOMOTARY UNIT|
 |------------|---|--------------|--------------|----------------|
 | |MATERIAL|0|0|0|
 | |DATA|0|1|0|
@@ -65,8 +65,8 @@ LAUNCHING UNIT TO LOCOMOTARY UNIT (SPATIAL) - Locomotary unit and the launching 
 
 ### JUSTIFICATION
 
-POWER SUPPLY UNIT TO JOYSTICK UNIT (DATA) - Command the system to move and launch the balls is done by joystick using the 
-                                            power supply.
+POWER SUPPLY UNIT TO CONTROLLING UNIT (DATA) - Command the system to move and launch the balls is done by joystick using
+                                              the power supply.
 
 POWER SUPPLY UNIT TO LAUNCHING UNIT(ENERGY) - Power supply unit supplies the power to the launching unit to launch the TT 
                                               balls.
@@ -77,7 +77,7 @@ POWER SUPPLY TO LOCOMOTARY UNIT(ENERGY) - The power supply unit supplies the pow
 ### 4) LOCOMOTARY UNIT
 
 
-|LOCOMOTARY UNIT|   |LAUNCHING UNIT| JOYSTICK UNIT| POWER SUPPLY UNIT|
+|LOCOMOTARY UNIT|   |LAUNCHING UNIT| CONTROLLING UNIT| POWER SUPPLY UNIT|
 |---------------|---|--------------|---------------|-----------------|
 | |MATERIAL|0|0|0|
 | |DATA|0|1|0|
@@ -87,7 +87,7 @@ POWER SUPPLY TO LOCOMOTARY UNIT(ENERGY) - The power supply unit supplies the pow
 
 ### JUSTIFICATION
 
-LOCOMOTARY UNIT TO JOYSTICK UNIT(DATA) - Command the system to move by joystick.
+LOCOMOTARY UNIT TO CONTROLLING UNIT(DATA) - Command the system to move by joystick.
 
 LOCOMOTARY TO POWER SUPPLY UNIT (ENERGY) - Power supply unit supplies power to locomotary unit for moving.
 
