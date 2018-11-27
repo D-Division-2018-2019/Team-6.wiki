@@ -272,6 +272,16 @@ Cast acrylic sheet is much more flexible than glass or many other building mater
 
 
 ![screenshot 65](https://user-images.githubusercontent.com/42380787/49071746-ab4e2500-f254-11e8-8332-9d6190a83a40.png)
+
+
+* ### Foam Sheets
+
+EVA (Ethylene-vinyl acetate) foam is made from blended copolymers of ethylene and vinyl acetate. In one sheet of EVA foam, The weight percentage of vinyl acetate usually ranges from 10 to 40%. Polyethylene material is another important element for EVA foaming production. The variation amount of foaming additives and catalysts in the molding process of EVA foam can affect its density, hardness, color, resilience and so on.
+EVA foam materials are of closed cell foam structure. They have lots of excellent performances including good water & moisture resistance, excellent cushioning & shock absorption, strong heat insulation and long term durability etc.. They are quite frequently used by various industries
+
+
+
+![Foam sheets](https://images-na.ssl-images-amazon.com/images/I/71FjaRG1V0L._SL500_.jpg)
                         
 
 
