@@ -28,11 +28,11 @@
 
 ### JUSTIFICATION
 
-CONTROLLING UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between joystick unit and power supply unit  when the joy stick unit is commands to do so.
+CONTROLLING UNIT to POWER SUPPLY UNIT (DATA) – Data transfer take place between controlling unit and power supply unit  when the joy stick unit is commands to do so.
 
-CONTROLLING UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between joystick unit and locomotory  unit  when the joy stick unit is commands to move.
+CONTROLLING UNIT to LOCOMOTARY UNIT (DATA) – Data transfer take place between controlling unit and locomotory  unit  when the joy stick unit is commands to move.
 
-CONTROLLING UNIT TO LAUNCHING UNIT (DATA) -  Data transfer take place between joystick unit and launching  unit  when the joy stick unit is commands to launch.
+CONTROLLING UNIT TO LAUNCHING UNIT (DATA) -  Data transfer take place between controlling unit and launching  unit  when the controlling unit is commands to launch.
 
 ### 2) LAUNCHING UNIT 
 
@@ -45,7 +45,7 @@ CONTROLLING UNIT TO LAUNCHING UNIT (DATA) -  Data transfer take place between jo
 
 ### JUSTIFICATION
 
-LAUNCHING UNIT TO CONTROLING UNIT (DATA) - Joystick commands the launching unit to launch. Hence there is data floow.
+LAUNCHING UNIT TO CONTROLING UNIT (DATA) - Controlling unit commands the launching unit to launch. Hence there is data floow.
 
 LAUNCHING UNIT TO POWER SUPPLY UNIT (ENERGY) - Launching unit draws power (energy) from the power supply unit to launch.
 
@@ -65,11 +65,11 @@ LAUNCHING UNIT TO LOCOMOTARY UNIT (SPATIAL) - Locomotary unit and the launching 
 
 ### JUSTIFICATION
 
-POWER SUPPLY UNIT TO CONTROLLING UNIT (DATA) - Command the system to move and launch the balls is done by joystick using
-                                              the power supply.
+POWER SUPPLY UNIT TO CONTROLLING UNIT (DATA) - Command the system to move and launch the balls is done by controlling    
+                                               using the power supply.
 
 POWER SUPPLY UNIT TO LAUNCHING UNIT(ENERGY) - Power supply unit supplies the power to the launching unit to launch the TT 
-                                              balls.
+                                               balls.
 
 POWER SUPPLY TO LOCOMOTARY UNIT(ENERGY) - The power supply unit supplies the power to the locomotary unit to move the toy.
 
@@ -87,7 +87,7 @@ POWER SUPPLY TO LOCOMOTARY UNIT(ENERGY) - The power supply unit supplies the pow
 
 ### JUSTIFICATION
 
-LOCOMOTARY UNIT TO CONTROLLING UNIT(DATA) - Command the system to move by joystick.
+LOCOMOTARY UNIT TO CONTROLLING UNIT(DATA) - Command the system to move by controlling unit.
 
 LOCOMOTARY TO POWER SUPPLY UNIT (ENERGY) - Power supply unit supplies power to locomotary unit for moving.
 
