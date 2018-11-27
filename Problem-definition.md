@@ -37,7 +37,7 @@
 
 sl no.|Observations and from lit.survey|  Requirements|
 ------|--------------------------------|--------------|
-1|Based on the weight of the other toys the weight that child can easily carry| The total weight should not exceed 900 gm|
+1|Based on the weight of the other toys the weight that child can easily carry| The total weight should not exceed 2.5 kg|
 2|Based on the cost of competing products in the market| Cost of the toy should be within Rs.4000|
 3|Based on the length of the PVC pipe used in the launcher| It should store minimum  10 TT balls in the PVC pipe|
 
@@ -61,7 +61,7 @@ c. Toy must be child friendly.
 
 ### version 1.1  Basic defnition
 
-Design a missile launching toy for a 10-12year old child which should be safe ,portable , should be easy to use and should be aesthetic the child
+Design a missile launching toy for a 10-12 year old child which should be safe ,portable , should be easy to use and should be aesthetic the child
 
 ## 1.2 Pair wise copmarison chart (PCC)
 
@@ -76,16 +76,16 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 
 a. The cost of the toy should not exceed Rs.4000.
 
-b. The toy should not exceed 900 grams.
+b. The toy should not exceed 2.5 kg.
 
 
 ### Problem version 1.2
 
-Design a missile launching toy for a 10-12year old child which should be safe,portable, should be easy to use and should be aesthetic to the child with budget of Rs.4000,of the size 15*10*15 inches ,should be controlled by a joy stick. It should be terrain movable and also should launch at least 4 missiles simultaneously.
+Design a missile launching toy for a 10-12year old child which should be safe,portable, should be easy to use and should be aesthetic to the child with budget of Rs.4000,of the size 15*10*15 inches ,should be controlled by a mobile app . It should be terrain movable and also should launch at least 4 missiles simultaneously.
 
 ### Problem version 1.3
 
-Design a missile launching toy for a 10-12year old child which should be safe ,portable , should be easy to use and should be aesthetic to the child, with budget of Rs.4000,of the size 15*10*15 inches,should be controlled by a joy stick . It should be terrain movable and also should launch 4 missiles simultaneously.
+Design a missile launching toy for a 10-12year old child which should be safe ,portable , should be easy to use and should be aesthetic to the child, with budget of Rs.4000,of the size 15*10*15 inches,should be controlled by a mobile app . It should be terrain movable and also should launch 4 missiles simultaneously.
 
 
                
