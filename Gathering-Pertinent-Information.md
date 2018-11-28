@@ -380,20 +380,7 @@ Anti-Aircraft Missile Launcher[[45]](https://user-images.githubusercontent.com/4
 
 [[7]](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)Arduino UNO. Retrieved from https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg
 
-[[8]](https://en.wikipedia.org/wiki/H_bridge)(January 8,2006).H bridge-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/H_bridge
-
-[[9]](http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png)H Bridge. Retrieved from http://modularcircuits.com/blog/wp-content/uploads/2011/10/image_thumb7.png
-
-[[10]](https://en.wikipedia.org/wiki/Printed_circuit_board)(november 2,2001).Printed Circuit Board. Retrieved from https://en.wikipedia.org/wiki/Printed_circuit_board
-
-[[11]](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg)Print Circuit Board. Retrieved from https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Raspberry-Pi-2-Bare-BR.jpg/330px-Raspberry-Pi-2-Bare-BR.jpg
-
 [[12]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)(May 25,2003).Acrylonitrile Butadiene Styrene-wikipedia. Retrieved from https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene
-
-[[13]](https://www.arduino.cc/en/Tutorial/JoyStick/)(August 20,2005).Arduino-Joystick. Retrieved from https://www.arduino.cc/en/Tutorial/JoyStick/
-
-[[14]](http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg) Joystick Module. Retrieved from http://www.nova.com.bo/199-large_default/modulo-joystick-palanca-de-control-para-arduino-y-robotica.jpg
-
 
 [[15]](https://en.wikipedia.org/wiki/Jump_wire).(February 5,2009).Jumpwire-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Jump_wire 
 
@@ -408,11 +395,6 @@ Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3
 [[19]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)Relay Module. Retrieved from https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png
 
 [[20]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)).Relay_Module_(Arduino_Compatible).Retrieved from https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
-
-[[21]](https://en.wikipedia.org/wiki/Passive_infrared_sensor).(May 8,2005).Passive infrared sensor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Passive_infrared_sensor
-
-[[22]](https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png)PIR Sensors. Retrieved from  https://user-images.githubusercontent.com/42380787/44745376-310ee700-ab25-11e8-98b9-058ff9bbd366.png
-
 
 [[23]](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Centrifugal_fan-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
 
@@ -435,14 +417,7 @@ Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3
 [[32]](https://user-https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png
 
 [[33]](https://en.wikipedia.org/wiki/Servomotor).(October 3,2005).Servomotor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Servomotor
-
-[[34]](https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png)Servomotor. Retrieved from https://user-images.githubusercontent.com/42380787/44745745-3ae51a00-ab26-11e8-852b-f733b80913bd.png
-
-[[35]](https://www.azosensors.com/Article.aspx?ArticleID=339). Retrieved from https://www.azosensors.com/Article.aspx?ArticleID=339
-
-
-[[36]](https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png)IR Sensors. Retrieved from  https://user-images.githubusercontent.com/42380787/44745791-5bad6f80-ab26-11e8-8c7b-154f7165f735.png
-
+ 
 [[37]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)Bluetooth Module. Retrieved from https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png
 
 [[38]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05).Bluetooth_Module_HC-05-Wikipedia.(January 21,2016). Retrieved from https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05
@@ -460,8 +435,6 @@ Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3
 [[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)Knex Ping Pong Launcher Catapult. Retrieved from https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg
 
 [[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)Anti-Aircraft Missile Launcher. Retrieved from https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png
-
-[[46]](https://en.wikipedia.org/wiki/Limit_switch). Retrieved from https://en.wikipedia.org/wiki/Limit_switch
 
 [[47]](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png). Retrieved from https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png
 
