@@ -8,8 +8,7 @@
 
 ##  Circuit diagram
 
-
-![screenshot 52](https://user-images.githubusercontent.com/42380787/46901133-787de680-cecb-11e8-80ff-bef7519416fb.png)
+![screenshot 71](https://user-images.githubusercontent.com/42380787/49153503-e70fea00-f33b-11e8-8926-8b5ccd12c5c8.png)
 
 
 
