@@ -1,4 +1,4 @@
-# Sprint 3- Controlling unit with Power unit
+# SPRINT 3- CONTROLLING UNIT with POWER UNIT
 
 * ## Circuit Daigram
 
