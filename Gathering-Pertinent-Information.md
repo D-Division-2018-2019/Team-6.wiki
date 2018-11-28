@@ -159,17 +159,17 @@ RCA connectors – are often used for audio, low-resolution composite video sign
 
 RF connectors – are used to carry radio frequency signals between circuits, test equipment, and antennas.
 
-![[16]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
+![[8]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
 
-Jumper Wires[[16]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
+Jumper Wires[[9]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
 
 * ### Arduino IDE
 The Arduino integrated development environment (IDE) is a cross-platform application (for Windows, macOS, Linux) that is written in the programming language Java. It originated from the IDE for the languages Processing and Wiring. It includes a code editor with features such as text cutting and pasting, searching and replacing text, automatic indenting, brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board. It also contains a message area, a text console, a toolbar with buttons for common functions and a hierarchy of operation menus. The source code for the IDE is released under the GNU General Public License, version 2.[57] 
 The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU toolchain, also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.[[17]](https://en.wikipedia.org/wiki/Arduino)
 
-![[18]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
+![[10]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
 
-Arduino IDE programming screenshot[[18]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
+Arduino IDE programming screenshot[[11]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
 
 
 * ### Relay Module:
@@ -177,9 +177,9 @@ Arduino IDE programming screenshot[[18]](https://upload.wikimedia.org/wikipedia/
 The DFRobot Single Relay blocks the number of electronic modules. It can be used in interactive projects. This relay shield uses Omron G5LA high-quality relay. It can also be used to control the lighting, electrical and other equipments. The modular design makes it easy to expand with the Arduino board (not included). The Relay output state by a light-emitting diode. It can be controlled through the digital IO port, such as solenoid valves, lamps, motors and other high current or high voltage devices. 
 
 
-![[19]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)
+![[12]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)
 
-Relay Module[[19]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)
+Relay Module[[13]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)
 
 
 ### Specification
@@ -202,25 +202,25 @@ Maximum switching power: AC1200VA DC240W (NO) AC625VA DC120W (NC)
 
 Contact action time: 10ms 
 
-Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - ground[[20]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017))
+Module pin definitions: Pin1 - control side, Pin2 - Power supply (VCC), Pin3 - ground[[14]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017))
 
 * ### DC Geared Motor
  A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[[30]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).
 A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. 
-A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.[[31]](https://en.wikipedia.org/wiki/DC_motor)
+A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.[[15]](https://en.wikipedia.org/wiki/DC_motor)
 
-![[32]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
+![[16]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
 
-DC Geared Motor[[32]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
+DC Geared Motor[[17]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
 
 * ### Bluetooth Module
 HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). 
 The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
 
 
-![[37]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)
+![[18]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)
 
-Bluetooth Module[[37]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)
+Bluetooth Module[[19]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)
 
 
 **Hardware Features**
@@ -271,7 +271,7 @@ Flexibility:
 Cast acrylic sheet is much more flexible than glass or many other building materials. When using large sheets for windows, it is important that rabbets or channels be deep enough to provide support against high winds.
 
 
-![screenshot 65](https://user-images.githubusercontent.com/42380787/49071746-ab4e2500-f254-11e8-8332-9d6190a83a40.png)
+![[20]](https://user-images.githubusercontent.com/42380787/49071746-ab4e2500-f254-11e8-8332-9d6190a83a40.png)
 
 
 * ### Foam Sheets
@@ -281,7 +281,7 @@ EVA foam materials are of closed cell foam structure. They have lots of excellen
 
 
 
-![Foam sheets](https://images-na.ssl-images-amazon.com/images/I/71FjaRG1V0L._SL500_.jpg)
+![21](https://images-na.ssl-images-amazon.com/images/I/71FjaRG1V0L._SL500_.jpg)
                         
 
 
@@ -290,7 +290,7 @@ EVA foam materials are of closed cell foam structure. They have lots of excellen
 A hinge is a mechanical bearing that connects two solid objects, typically allowing only a limited angle of rotation between them. Two objects connected by an ideal hinge rotate relative to each other about a fixed axis of rotation: all other translations or rotations being prevented, and thus a hinge has one degree of freedom. Hinges may be made of flexible material or of moving components. In biology, many joints function as hinges like the elbow joint
 
 
-![screenshot 67](https://user-images.githubusercontent.com/42380787/49074709-4518d080-f25b-11e8-8979-d1d2d1def253.png)
+![22](https://user-images.githubusercontent.com/42380787/49074709-4518d080-f25b-11e8-8979-d1d2d1def253.png)
 
   
 * ### Aluminium Channels
@@ -298,7 +298,7 @@ Aluminium Channels can be used as capping, edge protection and as sliding tracks
 Aluminium can be cut, drilled and fitted easily, and used with self adhesive tape. The channels have parallel walls and square edges, in a milled satin finish.
 
 
-![image](https://user-images.githubusercontent.com/42380787/49075059-0df6ef00-f25c-11e8-9d80-0a5b3a85df9c.png)
+![23](https://user-images.githubusercontent.com/42380787/49075059-0df6ef00-f25c-11e8-9d80-0a5b3a85df9c.png)
 
 
 
@@ -310,9 +310,9 @@ Aluminium can be cut, drilled and fitted easily, and used with self adhesive tap
 
 A ping pong(TT Balls) launcher is designed and build by using PVC pipe fittings, duct tape, and a leaf blower. This ping pong ball launcher uses blower to launch the TT balls for a minimum height and speed and two pvc pipes are used to launch maximum number of TT balls continuously.
 
-![[41]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)
+![[24]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)
 
-Ping Pong Ball Shooter[[41]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)
+Ping Pong Ball Shooter[[25]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)
 
 
 * https://www.youtube.com/watch?v=CRDmP69TYJ0
@@ -321,9 +321,9 @@ Ping Pong Ball Shooter[[41]](https://user-images.githubusercontent.com/42380787/
 ### 2. Ball Launcher Model Using Spring
 This model uses spring to launch the balls. It consists of a 1" PVC pipe, some wood scraps, a few miscellaneous brackets and clamps, a spring, and a hook. In this machine, a steel pinball can be launched at varying angles with the same energy. The launch height is roughly the same at any angle, ensuring range is only dependent upon the angle of launch.
 
-![[42]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)
+![[26]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)
 
-Ball Launcher Model Using Spring[[42]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)
+Ball Launcher Model Using Spring[[27]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)
 
 * https://www.youtube.com/watch?v=P2BN2kDD0fI&index=1&list=PLEcxV0ykMlbzKGElMcd1qlZY39JC1xPQS 
 
@@ -331,9 +331,9 @@ Ball Launcher Model Using Spring[[42]](https://user-images.githubusercontent.com
 ### 3. Ping Pong Launcher Using k'nex wheels
 This ping pong ball launcher is actually uses a K’nex wheel. It has a very wide rim and is very strong. While spinning at full speed the rubber would try to ‘walk off’ the rim. The ball limiter is pretty simple. A servo is used for continuous rotation and is attached to a mason jar canning lid. On the lid 1/3 of a 40mm circle is cut . This semi-circle that was cut out is the same diameter as a ping pong ball.  You can see the pictures in the link given below, but, what happens is a ball that is in the tube will touch the lid as it spins around. When the semi-circle opening gets to the ball, the ball will fall in, move with the lid, and be pushed out on the other side of the lid. Not only does it limit the flow of the balls to the launching head, it also forces the balls into it.
 
-![[43]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg) 
+![[28]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg) 
 
-Ping Pong Launcher Using K'nex Wheels[[43]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg)
+Ping Pong Launcher Using K'nex Wheels[[29]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg)
 
 * http://www.backroomworkdesk.com/2013/01/22/ping-pong-ball-launcher-ver-2/ 
 
@@ -347,16 +347,16 @@ This ping pong launcher propels a ping pong ball from a simple-to-make pvc launc
 * https://www.youtube.com/watch?v=bRBzmupOm3A
 
 ### 6. Knex Ping Pong Launcher Catapult
-![[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
+![[30]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
 
-Knex Ping Pong Launcher Catapult[[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
+Knex Ping Pong Launcher Catapult[[31]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)
 
 * https://www.youtube.com/watch?v=0PiTUQvaXOM
 
 ### 7. Anti-Aircraft Missile Launcher
 ![[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)
 
-Anti-Aircraft Missile Launcher[[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)
+Anti-Aircraft Missile Launcher[[32]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)
 
  * https://www.youtube.com/watch?v=Q_Ezlmnb5m4
 
@@ -380,63 +380,57 @@ Anti-Aircraft Missile Launcher[[45]](https://user-images.githubusercontent.com/4
 
 [[7]](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)Arduino UNO. Retrieved from https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg
 
-[[12]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)(May 25,2003).Acrylonitrile Butadiene Styrene-wikipedia. Retrieved from https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene
+[[8]](https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene)(May 25,2003).Acrylonitrile Butadiene Styrene-wikipedia. Retrieved from https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene
 
-[[15]](https://en.wikipedia.org/wiki/Jump_wire).(February 5,2009).Jumpwire-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Jump_wire 
+[[9]](https://en.wikipedia.org/wiki/Jump_wire).(February 5,2009).Jumpwire-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Jump_wire 
 
-[[16]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)Jumper Wires. 
+[[10]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)Jumper Wires. 
 Retrieved from https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png
 
 
-[[17]](https://en.wikipedia.org/wiki/Arduino).(June 2,2006).Arduino-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Arduino
+[[11]](https://en.wikipedia.org/wiki/Arduino).(June 2,2006).Arduino-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Arduino
 
-[[18]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)Arduino IDE programming screenshot. Retrieved from (https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png
+[[12]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)Arduino IDE programming screenshot. Retrieved from (https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png
 
-[[19]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)Relay Module. Retrieved from https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png
+[[13]](https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png)Relay Module. Retrieved from https://user-images.githubusercontent.com/42380787/44745334-0de43780-ab25-11e8-8d73-45e0c38d22a6.png
 
-[[20]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)).Relay_Module_(Arduino_Compatible).Retrieved from https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
+[[14]](https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)).Relay_Module_(Arduino_Compatible).Retrieved from https://www.dfrobot.com/wiki/index.php/Relay_Module_(Arduino_Compatible)_(SKU:_DFR0017)
 
-[[23]](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Centrifugal_fan-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
+[[15]](https://en.wikipedia.org/wiki/Centrifugal_fan).(April 5,2007).Centrifugal_fan-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Centrifugal_fan
 
-[[24]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)Centrifugal fan. Retrieved from https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png
+[[16]](https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png)Centrifugal fan. Retrieved from https://user-images.githubusercontent.com/42380787/44745456-687d9380-ab25-11e8-9392-5bdb0253412e.png
 
-[[25]](https://en.wikipedia.org/wiki/Cam).(February 22,2002).Cam-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Cam
+[[17]](https://en.wikipedia.org/wiki/Cam).(February 22,2002).Cam-Wikipedia.Retrieved from https://en.wikipedia.org/wiki/Cam
 
-[[26]](https://en.wikipedia.org/wiki/Stepper_motor).(January 17,2003).Stepper_motor-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Stepper_motor
+[[18]](https://en.wikipedia.org/wiki/Stepper_motor).(January 17,2003).Stepper_motor-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Stepper_motor
 
-[[27]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)Stepper Motor. Retrieved from https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png
+[[19]](https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png)Stepper Motor. Retrieved from https://user-images.githubusercontent.com/42380787/44745543-a4b0f400-ab25-11e8-859c-86c1d138cca1.png
 
-[[28]](https://en.wikipedia.org/wiki/Geneva_drive).(July 15,2004).Geneva_drive-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Geneva_drive
+[[20]](https://en.wikipedia.org/wiki/Geneva_drive).(July 15,2004).Geneva_drive-Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Geneva_drive
 
-[[29]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)Geneva Wheel. Retrieved from https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png
+[[21]](https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png)Geneva Wheel. Retrieved from https://user-images.githubusercontent.com/42380787/44745601-cd38ee00-ab25-11e8-94b3-baf508db3edd.png
 
-[[30]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).how-geared-dc-motor-works-Wikipedia.Retrieved from https://www.engineersgarage.com/insight/how-geared-dc-motor-works
+[[22]](https://www.engineersgarage.com/insight/how-geared-dc-motor-works).how-geared-dc-motor-works-Wikipedia.Retrieved from https://www.engineersgarage.com/insight/how-geared-dc-motor-works
 
-[[31]](https://en.wikipedia.org/wiki/DC_motor).(June 28,2004).DC_motor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/DC_motor
+[[23]](https://en.wikipedia.org/wiki/DC_motor).(June 28,2004).DC_motor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/DC_motor
 
-[[32]](https://user-https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png
-
-[[33]](https://en.wikipedia.org/wiki/Servomotor).(October 3,2005).Servomotor- Wikipedia. Retrieved from https://en.wikipedia.org/wiki/Servomotor
+[[24]](https://user-https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)DC Geared Motor. Retrieved from https://user-imhttps://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png
  
-[[37]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)Bluetooth Module. Retrieved from https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png
+[[25]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)Bluetooth Module. Retrieved from https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png
 
-[[38]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05).Bluetooth_Module_HC-05-Wikipedia.(January 21,2016). Retrieved from https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05
+[[26]](https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05).Bluetooth_Module_HC-05-Wikipedia.(January 21,2016). Retrieved from https://wiki.eprolabs.com/index.php?title=Bluetooth_Module_HC-05.
 
-[[39]](https://en.wikipedia.org/wiki/ESP8266).ESP8266-Wikipedia.(June 24,2015). Retrieved from https://en.wikipedia.org/wiki/ESP8266
+[[27]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)Ping Pong Ball Shooter. Retrieved from https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png
 
-[[40]](https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png)WIFI Module. Retrieved from https://user-images.githubusercontent.com/42380787/44745894-98796680-ab26-11e8-8e4c-fbf324416432.png 
+[[28]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)Ball Launcher Model Using Spring. Retrieved from https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg
 
-[[41]](https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png)Ping Pong Ball Shooter. Retrieved from https://user-images.githubusercontent.com/42380787/44687367-a4a1ed00-aa6e-11e8-96ec-96b135492b06.png
+[[29]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg) Ping Pong Launcher Using K'nex Wheels. Retrieved from https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg
 
-[[42]](https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg)Ball Launcher Model Using Spring. Retrieved from https://user-images.githubusercontent.com/42380787/44687642-5c36ff00-aa6f-11e8-9e06-30463a12ab3d.jpg
+[[30]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)Knex Ping Pong Launcher Catapult. Retrieved from https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg
 
-[[43]](https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg) Ping Pong Launcher Using K'nex Wheels. Retrieved from https://user-images.githubusercontent.com/42380787/44688346-973a3200-aa71-11e8-8c5c-7b8ba4d4d5ed.jpg
+[[31]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)Anti-Aircraft Missile Launcher. Retrieved from https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png
 
-[[44]](https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg)Knex Ping Pong Launcher Catapult. Retrieved from https://user-images.githubusercontent.com/42380787/44687845-f8610600-aa6f-11e8-9213-0304da26448a.jpg
-
-[[45]](https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png)Anti-Aircraft Missile Launcher. Retrieved from https://user-images.githubusercontent.com/42380787/44687970-55f55280-aa70-11e8-8de2-5fa867dc323e.png
-
-[[47]](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png). Retrieved from https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png
+[[32]](https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png). Retrieved from https://user-images.githubusercontent.com/42380787/45249279-98a20f00-b33b-11e8-857b-ee936f2cf189.png
 
 
 
