@@ -63,14 +63,13 @@ Aesthetics |3|
 ![img_20180911_200529](https://user-images.githubusercontent.com/42380787/45367205-5cea9c00-b5fe-11e8-93cb-43434cb4bc38.jpg)
 
 
-* Uses C Shaped wheels for moving.
-* The funnel shaped container is 
+* Uses wheels for moving.
+* The container is a linear pipe which is 
   used for storing the balls.
 * For taking 1 ball at a time 
-  paddle wheels with dc geared 
-  motor is used.
-* For launching the ball blower 
-  mechanism is used.
+  a pointer is used with ball shooting mechanism.
+* For launching the ball,ball shooting mechanism
+ is used.
 
 
  ### DESIGN 4
@@ -96,12 +95,12 @@ Aesthetics |3|
 OBJECTIVE|DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3| DESIGN IDEA 4 |
 ---------|----------------|-----------|--------------|---------------|
 Safety |-|+|+|Datum|
-Portability|++|--|-|Datum|
+Portability|++|--|+|Datum|
 Battery sizing|+|++|++|Datum|
 Aesthetics|-|++|++|Datum|
-(+ve )|19|26|26|0|
-( -ve )|13|14|7|0|
-Total|6|12|19|0|
+(+ve )|19|26|33|0|
+( -ve )|13|14|0|0|
+Total|6|12|33|0|
 
 * ## JUSTIFICATION 
 
@@ -111,7 +110,7 @@ Total|6|12|19|0|
 |-------------|-----|-------------|
 |Design 1|-| Because of presence of two foam wheels, the impact will be more and hence not safe|
 |Design 2|+| Because of presence of spring, the total impact on the ball will be more|
-|Design 3|+| There is presence of blower. it will be having its own protection and also the tank will cover it, so there is less or no chance that it causes damage.|
+|Design 3|+| As we are using a Torsion Spring that is enclosed with a mechanical hinge and it is attached to the base of the model .|
 
 ### Portability
 
@@ -119,7 +118,7 @@ Total|6|12|19|0|
 |-------------|-----|-------------|
 |Design 1|++| The storage box is attached to the system. Hence the size of the toy will become smaller.|
 |Design 2|--| Because of presence of hexapod the chasis should be strong enough hence usually made of steel. And also      helical storage adds the weight.|
-|Design 3|-| Due to the presence of blower it will it will be heavier.|
+|Design 3|+| Due to the presence of a simple spring with hinge it is light in weight.|
 
 
 ### Battery size
@@ -137,5 +136,5 @@ Total|6|12|19|0|
 |-------------|-----|-------------|
 |Design 1|-| As complex structures looks more attractive for children of age 10-14 years,so conveyor belt is better.|
 |Design 2|++| Hexapod is more attractive towards child than wheels.|
-|Design 3|++| C shaped wheels looks more attractive for child.|
+|Design 3|++| A simple  wheels looks less sophisticated.|
 
