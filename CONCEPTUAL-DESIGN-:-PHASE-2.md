@@ -60,7 +60,8 @@ Aesthetics |3|
 
  ### DESIGN 3
 
-![img_20180911_200529](https://user-images.githubusercontent.com/42380787/45367205-5cea9c00-b5fe-11e8-93cb-43434cb4bc38.jpg)
+![img_20181129_114237](https://user-images.githubusercontent.com/42380787/49203376-03f4fd80-f3ce-11e8-97b4-6ad88919a778.jpg)
+
 
 
 * Uses wheels for moving.
