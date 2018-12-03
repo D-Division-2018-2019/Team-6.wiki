@@ -101,6 +101,10 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 7|Relay Module|100|98|
 8|DC Geared Motor|82|65|
 9|HC-05 Bluetooth Module|500|419|
+10|Aluminium Hinge|30|45|
+11|Torsion Spring|5|10|
+12|Nylon rod|80|100|
+
 
 ## Materials Description:
 
@@ -221,6 +225,7 @@ The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setti
 ![[18]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)
 
 Bluetooth Module[[19]](https://user-images.githubusercontent.com/42380787/44748552-96ff6c80-ab2d-11e8-8ec4-b8d0f10fdd76.png)
+
 
 
 **Hardware Features**
