@@ -21,7 +21,8 @@ Data(Mobile App signal) | Mechanical energy|
  ## BLACK BOX OF SYSTEM
 
 
-![screenshot 41](https://user-images.githubusercontent.com/42380787/45251880-5db7cf80-b36b-11e8-9c4d-05fbd25dbaec.png)
+![screenshot 140 _li](https://user-images.githubusercontent.com/42495197/49423164-742fc480-f7bc-11e8-8a74-fb7862a01ecd.jpg)
+
 
 
 ## INTERACTION OF USER AND THE MACHINE(TOY)
