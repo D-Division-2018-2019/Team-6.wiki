@@ -93,8 +93,8 @@ SL.NO.|COMPONENTS/PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 ------|---------------------|------------|------------|
 1|Arduino UNO|700|550|
-2|Reachargeble battery of 1.3Ah 12V|1225|650|
-3|M3 and M4 nut and bolts|200|150|
+2|Reachargable battery of 1.3Ah 12V|1225|650|
+3|M3 and M4 nuts and bolts|200|150|
 4|PVC pipes|400|500|
 5|TT balls|180|150|
 6|Jumper wires|159|199|
@@ -110,14 +110,14 @@ SL.NO.|COMPONENTS/PARTS USED|RETAIL PRICE(Rs.)|ONLINE PRICE(Rs.)|
 
 
 * ### Arduino UNO
-The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller.  The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.[[6]](https://en.wikipedia.org/wiki/Arduino)
+The Arduino project started at the Interaction Design Institute Ivrea (IDII) in Ivrea, Italy. The Arduino UNO is a widely used open-source micro controller board based on the Microchip ATmega328P micro controller.  The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits. The Arduino Software (IDE) includes a serial monitor which allows simple textual data to be sent to and from the board.[[6]](https://en.wikipedia.org/wiki/Arduino)
 ![[7]](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)
 
 Arduino UNO[[7]](https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg)
 
 **Technical specifications of Arduino UNO:**
 
-Microcontroller: Microchip ATmega328P
+Micro controller: Microchip ATmega328P
 
 Operating Voltage: 5 Volt
 
@@ -131,7 +131,7 @@ DC Current per I/O Pin: 20 mA
 
 DC Current for 3.3V Pin: 50 mA
 
-Flash Memory: 32 KB of which 0.5 KB used by bootloader
+Flash Memory: 32 KB of which 0.5 KB used by boot loader
 
 SRAM: 2 KB
 
@@ -151,7 +151,7 @@ A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or Du
 
 There are different types of jumper wires. Some have the same type of electrical connector at both ends, while others have different connectors. Some common connectors are: 
 
-Solid tips – are used to connect on/with a breadboard or female header connector. The arrangement of the elements and ease of insertion on a breadboard allows increasing the mounting density of both components and jump wires without fear of short-circuits. The jump wires vary in size and colour to distinguish the different working signals.
+Solid tips – are used to connect on/with a breadboard or female header connector. The arrangement of the elements and ease of insertion on a breadboard allows increasing the mounting density of both components and jump wires without fear of short-circuits. The jump wires vary in size and color to distinguish the different working signals.
 
 Crocodile clips – are used, among other applications, to temporarily bridge sensors, buttons and other elements of prototypes with components or equipment that have arbitrary connectors, wires, screw terminals, etc.
 
@@ -168,8 +168,8 @@ RF connectors – are used to carry radio frequency signals between circuits, te
 Jumper Wires[[9]](https://user-images.githubusercontent.com/42380787/44745283-e55c3d80-ab24-11e8-9301-919f9e5338ee.png)
 
 * ### Arduino IDE
-The Arduino integrated development environment (IDE) is a cross-platform application (for Windows, macOS, Linux) that is written in the programming language Java. It originated from the IDE for the languages Processing and Wiring. It includes a code editor with features such as text cutting and pasting, searching and replacing text, automatic indenting, brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board. It also contains a message area, a text console, a toolbar with buttons for common functions and a hierarchy of operation menus. The source code for the IDE is released under the GNU General Public License, version 2.[57] 
-The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU toolchain, also included with the IDE distribution. The Arduino IDE employs the program avrdude to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.[[17]](https://en.wikipedia.org/wiki/Arduino)
+The Arduino integrated development environment (IDE) is a cross-platform application (for Windows, mac OS, Linux) that is written in the programming language Java. It originated from the IDE for the languages Processing and Wiring. It includes a code editor with features such as text cutting and pasting, searching and replacing text, automatic indenting, brace matching, and syntax highlighting, and provides simple one-click mechanisms to compile and upload programs to an Arduino board. It also contains a message area, a text console, a toolbar with buttons for common functions and a hierarchy of operation menus. The source code for the IDE is released under the GNU General Public License, version 2.[57] 
+The Arduino IDE supports the languages C and C++ using special rules of code structuring. The Arduino IDE supplies a software library from the Wiring project, which provides many common input and output procedures. User-written code only requires two basic functions, for starting the sketch and the main program loop, that are compiled and linked with a program stub main() into an executable cyclic executive program with the GNU tool chain, also included with the IDE distribution. The Arduino IDE employs the program to convert the executable code into a text file in hexadecimal encoding that is loaded into the Arduino board by a loader program in the board's firmware.[[17]](https://en.wikipedia.org/wiki/Arduino)
 
 ![[10]](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arduino_IDE_-_Blink.png/450px-Arduino_IDE_-_Blink.png)
 
@@ -218,7 +218,7 @@ A simple DC motor has a stationary set of magnets in the stator and an armature 
 DC Geared Motor[[17]](https://user-images.githubusercontent.com/42380787/44745697-17ba6a80-ab26-11e8-91d2-4b49a4d2f28c.png)
 
 * ### Bluetooth Module
-HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). 
+HC‐05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module,designed for transparent wireless serial connection setup. The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication. This serial port bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and base band. It uses CSR Bluecore 04‐External single chip bluetooth system with CMOS technology and with AFH (Adaptive Frequency Hopping Feature). 
 The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE. The Role of the module (Master or Slave) can be configured only by AT COMMANDS. The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections. Master module can initiate a connection to other devices. The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
 
 
@@ -281,7 +281,7 @@ Cast acrylic sheet is much more flexible than glass or many other building mater
 
 * ### Foam Sheets
 
-EVA (Ethylene-vinyl acetate) foam is made from blended copolymers of ethylene and vinyl acetate. In one sheet of EVA foam, The weight percentage of vinyl acetate usually ranges from 10 to 40%. Polyethylene material is another important element for EVA foaming production. The variation amount of foaming additives and catalysts in the molding process of EVA foam can affect its density, hardness, color, resilience and so on.
+EVA (Ethylene-vinyl acetate) foam is made from blended co-polymers of ethylene and vinyl acetate. In one sheet of EVA foam, The weight percentage of vinyl acetate usually ranges from 10 to 40%. Polyethylene material is another important element for EVA foaming production. The variation amount of foaming additives and catalysts in the molding process of EVA foam can affect its density, hardness, color, resilience and so on.
 EVA foam materials are of closed cell foam structure. They have lots of excellent performances including good water & moisture resistance, excellent cushioning & shock absorption, strong heat insulation and long term durability etc.. They are quite frequently used by various industries
 
 
