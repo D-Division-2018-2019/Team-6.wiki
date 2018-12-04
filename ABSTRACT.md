@@ -19,7 +19,7 @@ There are many products in the markets that sells various missile launcher toys 
 
 # HOW DOES OUR PROJECT OVERCOME THE DRAWBACK OF THE  EXISTING SOLUTION 
  
-‌The model that we have built can be easily controlled with an MIT app. The model uses a rechargeable lead acid battery that can at least run for 3 hours. The model uses Arduino mega board that can be controlled by its own software Arduino IDE. The missiles used are TT balls which are safe for the users. At the end, this prototype fulfills the needs of all the users of this missile launcher toy.
+‌The model that we have built can be easily controlled with an MIT app. The model uses a rechargeable lead acid battery that can run at least for 3 hours. The model uses Arduino mega board that can be controlled by its own software Arduino IDE. The missiles used are TT balls which are safe for the users. At the end, this prototype fulfills the needs of all the users of this missile launcher toy.
 
 
 
