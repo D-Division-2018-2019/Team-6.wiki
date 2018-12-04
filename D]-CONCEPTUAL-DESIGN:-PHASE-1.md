@@ -53,7 +53,8 @@ Instruct the toy to launch|(1) Accept the command|
 ## MEAN TABLE
 
 
-![screenshot 16](https://user-images.githubusercontent.com/42492320/45251658-660e0b80-b367-11e8-87b4-a6d95a9c34a9.png)
+![screenshot 37](https://user-images.githubusercontent.com/42492320/49422503-1e5a1d00-f7ba-11e8-8a88-1abe1cc14427.png)
+
 
 
 
