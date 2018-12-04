@@ -28,7 +28,7 @@
 |11|What should be the battery life of the toy?|
 |12| Whether the battery should be internal or external.|
 |13|Where all should be the toy movable?|
-|14|what should be the missile made of?|
+|14|What should be the missile made of?|
 |15|How many missiles should it launch simultaneously?|
 |16|What entertainment should be expected for the children?|Establish functions|
 
@@ -59,16 +59,16 @@ c. Toy must be child friendly.
 |3|Battery size|
 |4|Aesthetics|
 
-### version 1.1  Basic defnition
+### Problem Definition Version 1.1  Basic definition
 
 Design a missile launching toy for a 10-12 year old child which should be safe ,portable , should be easy to use and should be aesthetic the child
 
-## 1.2 Pair wise copmarison chart (PCC)
+## 1.2 Pair wise comparison chart (PCC)
 
 |Objectives|Safety|Portability|Battery size|Aesthetics|Score|
 |----------|------|-----------|----------------|-------------|-----|
 |Safety|***|1|1|1|3|
-|Portabilty|0|***|1|1|2|
+|Portability|0|***|1|1|2|
 |Battery size|0|0|***|1|1|
 |Aesthetics|0|0|0|***|0|
 
@@ -79,11 +79,11 @@ a. The cost of the toy should not exceed Rs.4000.
 b. The toy should not exceed 2.5 kg.
 
 
-### Problem version 1.2
+### Problem Definition Version 1.2
 
 Design a missile launching toy for a 10-12year old child which should be safe,portable, should be easy to use and should be aesthetic to the child with budget of Rs.4000,of the size 15X10X15 inches ,should be controlled by a mobile app . It should be terrain movable and also should launch at least 4 missiles simultaneously.
 
-### Problem version 1.3
+### Problem Definition Version 1.3
 
 Design a missile launching toy for a 10-12year old child which should be safe ,portable , should be easy to use and should be aesthetic to the child, with budget of Rs.4000,of the size 15X10X15 inches,should be controlled by a mobile app . It should be terrain movable and also should launch 4 missiles simultaneously.
 
