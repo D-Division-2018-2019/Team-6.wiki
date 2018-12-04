@@ -11,10 +11,8 @@ Design a missile launching toy for a 10-12year old child which should be safe ,p
 INPUTS | OUTPUTS |
 -------|---------|
 TT balls | TT balls |
-Electrical energy| Sound Energy, Light Energy|
-Data(Joystick signal) | Mechanical energy|
-Battery of the joystick| Battery|
-
+Electrical energy| Mechanical Energy|
+Data(Mobile App signal) | Mechanical energy|
 
 
 
@@ -41,20 +39,10 @@ Instruct the toy to move as per the requirement|(1)Accept the command|
 
 User |  Machine  |
 -----|-----------|
-Instruct the toy to launch|(1) Sense the balls|
-----|(2) Accept the command|
-----|(3) Perform the command|
+Instruct the toy to launch|(1) Accept the command|
+----|(2) Perform the command|
 
 
-### 3) CHARGING 
-
-
-User |  Machine  |
------|-----------|
-----|Indicate the low battery|
-Plug in the charge| Start charging|
-----|Indicate the charge|
-----| Indicate the full charge|
 
 ## GLASS BOX
 
