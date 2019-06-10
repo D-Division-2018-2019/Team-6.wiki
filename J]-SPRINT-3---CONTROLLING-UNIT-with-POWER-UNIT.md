@@ -1,7 +1,7 @@
 # SPRINT 3- CONTROLLING UNIT with POWER UNIT
 
 
-* ## Flow Chart Of CONTROLLING UNIT
+* ##Flow Chart Of CONTROLLING UNIT
 
 ![screenshot 80](https://user-images.githubusercontent.com/42380787/49158191-9900e380-f347-11e8-8299-609d87d742f4.png)
 
